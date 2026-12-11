@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PortuguêsApp — Portuguese Grammar Exercises</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- TOP NAVBAR -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" onclick="goHome(); return false;">
+        <span class="logo-mark">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect width="24" height="24" rx="6" fill="#F59E0B"/>
+            <path d="M7 7L12 17L17 7" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">Português<span class="logo-dot">.app</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#" class="nav-link active" id="navExercises" onclick="goHome(); return false;">Exercises</a>
+        <a href="#" class="nav-link" onclick="showToast('Próximamente en la Fase 2 ✨'); return false;">Reading</a>
+        <a href="#" class="nav-link" onclick="showToast('Próximamente en la Fase 2 ✨'); return false;">Vocabulary</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="authArea" class="auth-area">
+          <button class="btn-google" id="btnGoogleLogin" onclick="loginWithGoogle()">
+            <svg width="16" height="16" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+            <span>Entrar con Google</span>
+          </button>
+          <div class="user-chip hidden" id="userChip">
+            <img id="userAvatar" class="user-avatar" src="" alt="Avatar" referrerpolicy="no-referrer" />
+            <span id="userName" class="user-name"></span>
+            <button class="user-logout" onclick="logoutGoogle()" title="Cerrar sesión">Salir</button>
+          </div>
+        </div>
+        <button class="btn-tutor-pill" onclick="openTutor()">
+          <span class="tutor-pulse"></span>
+          <span>🤖 Profesora IA</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN APP CONTAINER -->
+  <main id="appRoot">
+    <!-- ==================== LEVEL 1: HOME / CATEGORIES ==================== -->
+    <section id="viewHome" class="view">
+      <div class="hero-band">
+        <div class="container hero-grid">
+          <div class="hero-left">
+            <div class="breadcrumb">
+              <span>Home</span> <span class="bc-sep">/</span> <span class="bc-current">Grammar</span>
+            </div>
+            <h1 class="hero-title">Portuguese Exercises</h1>
+            <p class="hero-subtitle">
+              Mejora tu gramática portuguesa (PT-PT) con ejercicios interactivos. Practica tiempos verbales, pronombres y clíticos, contracciones y conjugaciones a tu ritmo.
+            </p>
+          </div>
+
+          <div class="score-card">
+            <div class="ring-wrap ring-wrap--amber" id="homeScoreRing">
+              <svg viewBox="0 0 48 48">
+                <circle class="ring-track" cx="24" cy="24" r="20"/>
+                <circle class="ring-fill" cx="24" cy="24" r="20" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+              </svg>
+              <span class="ring-text" id="homeScorePct">0%</span>
+            </div>
+            <div class="score-card-body">
+              <div class="score-card-title">Grammar Score</div>
+              <div class="score-card-sub" id="homeSheetsDone">0 of 0 sheets done</div>
+              <div class="score-card-sub" id="homePoints">0 points reached</div>
+              <div class="score-badges">
+                <span class="pill-badge pill-badge--amber" id="homeBadgeTopics">0 topics</span>
+                <span class="pill-badge pill-badge--amber" id="homeBadgeQuestions">0 questions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- JUMP TO FILTER BAR -->
+        <div class="container">
+          <div class="jump-bar">
+            <span class="jump-label">Jump to:</span>
+            <button class="jump-pill jump-pill--purple active" onclick="filterHome('all', this)">All Categories</button>
+            <button class="jump-pill jump-pill--yellow" onclick="filterHome('popular', this)">Most Popular</button>
+            <button class="jump-pill jump-pill--green" onclick="filterHome('beginners', this)">Easy for Beginners</button>
+            <div class="jump-search">
+              <input type="text" id="homeSearch" placeholder="Buscar categoría o tema..." oninput="searchHome(this.value)" />
+            </div>
+          </div>
+          <div class="level-bar" id="homeLevelBar">
+            <span class="level-label">Level:</span>
+            <button type="button" class="level-pill active" data-level="all" onclick="filterLevel('all')">All</button>
+            <button type="button" class="level-pill" data-level="A1" onclick="filterLevel('A1')">A1</button>
+            <button type="button" class="level-pill" data-level="A2" onclick="filterLevel('A2')">A2</button>
+            <button type="button" class="level-pill" data-level="B1" onclick="filterLevel('B1')">B1</button>
+            <button type="button" class="level-pill" data-level="B2" onclick="filterLevel('B2')">B2</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container cards-section">
+        <div class="exams-section" id="levelExamsSection">
+          <div class="exams-section-header">
+            <div>
+              <h2 class="exams-section-title">Exámenes globales por nivel</h2>
+              <p class="exams-section-sub">Pon a prueba tus conocimientos de todas las categorías en un examen completo.</p>
+            </div>
+          </div>
+          <div class="exams-grid" id="levelExamsGrid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+        <div class="cat-grid" id="catGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LEVEL 2: CATEGORY TOPICS ==================== -->
+    <section id="viewCategory" class="view hidden">
+      <div class="hero-band hero-band--compact">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="#" onclick="goHome(); return false;">Home</a>
+            <span class="bc-sep">/</span>
+            <a href="#" onclick="goHome(); return false;">Grammar exercises</a>
+            <span class="bc-sep">/</span>
+            <span class="bc-current" id="catBreadcrumb">Category</span>
+          </div>
+          <h1 class="hero-title" id="catTitle">Portuguese tenses &amp; moods</h1>
+          <p class="hero-subtitle" id="catDesc">Description</p>
+        </div>
+      </div>
+
+      <div class="container topics-section">
+        <div class="level-bar level-bar--category" id="catLevelBar">
+          <span class="level-label">Level:</span>
+          <button type="button" class="level-pill active" data-level="all" onclick="filterLevel('all')">All</button>
+          <button type="button" class="level-pill" data-level="A1" onclick="filterLevel('A1')">A1</button>
+          <button type="button" class="level-pill" data-level="A2" onclick="filterLevel('A2')">A2</button>
+          <button type="button" class="level-pill" data-level="B1" onclick="filterLevel('B1')">B1</button>
+          <button type="button" class="level-pill" data-level="B2" onclick="filterLevel('B2')">B2</button>
+        </div>
+        <div class="cat-reviews-section hidden" id="catReviewsSection">
+          <div class="cat-reviews-header">Tests de repaso por nivel</div>
+          <div class="cat-reviews-grid" id="catReviewsGrid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+        <div class="topic-cards-list" id="topicCardsList">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LEVEL 3: EXERCISE WORKSHEET ==================== -->
+    <section id="viewExercise" class="view hidden">
+      <div class="hero-band hero-band--compact">
+        <div class="container">
+          <div class="breadcrumb">
+            <a href="#" onclick="goHome(); return false;">Home</a>
+            <span class="bc-sep">/</span>
+            <a href="#" id="exBreadcrumbCat" onclick="goBackToCategory(); return false;">Category</a>
+            <span class="bc-sep">/</span>
+            <span class="bc-current" id="exBreadcrumbTopic">Topic</span>
+          </div>
+          <h1 class="hero-title" id="exPageTitle">Pretérito perfeito simples</h1>
+        </div>
+      </div>
+
+      <div class="container theory-wrap" id="topicTheoryWrap" hidden>
+        <div class="theory-card" id="topicTheoryCard">
+          <div class="theory-header">
+            <div class="theory-title-group">
+              <span class="theory-badge">📖 Base teórica</span>
+              <span class="theory-level" id="topicTheoryLevel" hidden></span>
+            </div>
+            <button type="button" class="theory-toggle" id="topicTheoryToggle" aria-expanded="true">Ocultar</button>
+          </div>
+          <div class="theory-body" id="topicTheoryBody"></div>
+        </div>
+      </div>
+
+      <div class="container worksheet-layout">
+        <!-- LEFT SIDEBAR -->
+        <aside class="ws-sidebar">
+          <div class="ws-overall-card">
+            <div class="ring-wrap ring-wrap--slate" id="topicScoreRing">
+              <svg viewBox="0 0 48 48">
+                <circle class="ring-track" cx="24" cy="24" r="20"/>
+                <circle class="ring-fill" cx="24" cy="24" r="20" stroke-dasharray="125.66" stroke-dashoffset="125.66"/>
+              </svg>
+              <span class="ring-text" id="topicScorePct">0%</span>
+            </div>
+            <div>
+              <div class="ws-overall-title">Overall score</div>
+              <div class="ws-overall-sub" id="topicSheetsStarted">0 of 1 sheets done</div>
+            </div>
+          </div>
+
+          <div class="ws-sheets-card">
+            <div class="ws-sheets-header">SHEETS</div>
+            <div class="ws-sheets-list" id="wsSheetsList">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- RIGHT WORKSHEET -->
+        <div class="ws-main">
+          <div class="ws-top-bar">
+            <h2 class="ws-sheet-title" id="exSheetTitle">Sheet 1: Regular verbs</h2>
+            <div class="ws-top-actions">
+              <button class="btn btn-outline" id="btnTtsRate" onclick="toggleTtsRate()" title="Velocidad de audio al escuchar frases">🐇 1.0x</button>
+              <button class="btn btn-outline" id="btnCharKb" onclick="toggleCharKeyboard()" title="Teclado con caracteres especiales portugueses">⌨️ Teclado</button>
+              <button class="btn btn-outline" onclick="showSolutions()">👁️ Ver soluciones</button>
+              <button class="btn btn-outline" onclick="resetExercise()">↺ Reiniciar</button>
+              <button class="btn btn-ai-gen" id="btnGenerateNew" onclick="generateNewExercises()">✨ Nuevos ejercicios</button>
+              <button class="btn btn-amber" onclick="checkAnswers()">Comprobar ✓</button>
+            </div>
+          </div>
+
+          <!-- SLATE-BLUE WORKSHEET BOX -->
+          <div class="worksheet-box">
+            <form id="questionsForm" onsubmit="return false;">
+              <div id="questionsList"></div>
+            </form>
+            <div class="worksheet-footer">
+              <label class="ws-accents-toggle" title="Si se activa, acepta respuestas sin tildes (no recomendado)">
+                <input type="checkbox" id="ignoreAccentsToggle" onchange="onIgnoreAccentsChange(this.checked)" />
+                <span>Ignorar acentos</span>
+              </label>
+              <button class="btn btn-amber btn-lg" onclick="checkAnswers()">Check answers ✓</button>
+            </div>
+          </div>
+
+          <!-- RESULT PANEL -->
+          <div class="result-panel hidden" id="resultPanel">
+            <div class="result-score" id="resultScore"></div>
+            <div class="result-message" id="resultMessage"></div>
+            <div class="result-actions">
+              <button class="btn btn-outline" onclick="resetExercise()">Intentar de nuevo</button>
+              <button class="btn btn-ai-gen" id="btnAiReview" onclick="reviewWithAI()">🤖 Revisar con IA</button>
+              <button class="btn btn-amber" onclick="nextSheet()">Siguiente ejercicio →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- AI TUTOR SPLIT-SCREEN DRAWER -->
+  <aside class="tutor-drawer" id="tutorDrawer">
+    <div class="tutor-resize-handle" id="tutorResizeHandle" title="Arrastra para ajustar el ancho"></div>
+    <div class="tutor-header">
+      <div class="tutor-title">
+        <span class="tutor-avatar">🤖</span>
+        <div>
+          <div class="tutor-name">Profesora Inês</div>
+          <div class="tutor-subtitle">Tutora de portugués (PT-PT) con IA</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button class="tutor-icon-btn" title="Limpiar chat" onclick="clearTutorChat()">🗑️</button>
+        <button class="tutor-icon-btn" title="Configurar API y Prompt" onclick="toggleTutorSettings()">⚙️</button>
+        <button class="tutor-icon-btn" title="Cerrar panel" onclick="closeTutor()">✕</button>
+      </div>
+    </div>
+
+    <div class="tutor-api-note hidden" id="tutorApiNote">
+      <div style="margin-bottom:8px;">
+        <strong>⚙️ Configuración de la Profesora IA</strong>
+      </div>
+      <label class="tutor-label">Proveedor de IA:</label>
+      <select id="aiProviderSelect" onchange="onProviderChange()" class="tutor-select">
+        <option value="gemini">Google Gemini</option>
+        <option value="groq">Groq — Llama / Open Source (gratis)</option>
+        <option value="ollama">Ollama — Local en tu PC (sin API Key)</option>
+      </select>
+
+      <div id="apiKeyGroup">
+        <label class="tutor-label" id="apiKeyLabel">Gemini API Key (<a href="https://aistudio.google.com/app/apikey" target="_blank">obtener gratis</a>):</label>
+        <input type="password" id="apiKeyInput" placeholder="AIza..." />
+      </div>
+
+      <div id="ollamaGroup" class="hidden">
+        <label class="tutor-label">Modelo local de Ollama:</label>
+        <input type="text" id="ollamaModelInput" placeholder="llama3.2" value="llama3.2" />
+      </div>
+
+      <label class="tutor-label" style="margin-top:8px;">Instrucciones personalizadas (opcional):</label>
+      <textarea id="customPromptInput" rows="3" placeholder="Ej: Eres una profesora de portugués de Portugal paciente, corrige mis errores y dame ejemplos..."></textarea>
+      <button class="btn btn-amber" style="margin-top:8px;width:100%;justify-content:center;" onclick="saveTutorSettings()">Guardar configuración</button>
+    </div>
+
+    <div class="tutor-messages" id="tutorMessages">
+      <div class="message message-bot">
+        <div class="message-bubble markdown-body">
+          <p>👋 ¡Hola! Soy la <strong>Profesora Inês</strong>. Pregúntame cualquier duda de gramática, vocabulario o sobre el ejercicio que estás haciendo en pantalla.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tutor-input-wrap">
+      <input type="text" id="tutorInput" placeholder="Pregunta a Inês sobre el ejercicio..."
+             onkeydown="if(event.key==='Enter') sendTutorMessage()" />
+      <button class="btn btn-amber" onclick="sendTutorMessage()">Enviar</button>
+    </div>
+  </aside>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1754 @@
+{
+  "category": "Adverbs",
+  "slug": "adverbios",
+  "topics": [
+    {
+      "title": "Advérbios de lugar (aqui, aí, ali, cá, lá)",
+      "slug": "lugar",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Aqui, aí, ali, cá e lá",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Desculpe, pode vir ___ um segundo, por favor? Estou mesmo ao pé da porta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aqui",
+                    "ali",
+                    "lá",
+                    "além"
+                  ]
+                }
+              ],
+              "answers": [
+                "aqui"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Aqui» indica el lugar donde está quien habla."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Está muito calor ___ fora, no jardim; entra para a sala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "cá",
+                    "lá",
+                    "aqui",
+                    "aí"
+                  ]
+                }
+              ],
+              "answers": [
+                "lá"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Lá fora» indica un lugar alejado de quien habla (afuera, allí fuera)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Podes passar-me esse livro que está mesmo ___ ao teu lado?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aqui",
+                    "aí",
+                    "lá",
+                    "cá"
+                  ]
+                }
+              ],
+              "answers": [
+                "aí"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Aí» indica el lugar donde está el interlocutor («ao teu lado»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Olha para aquela montanha ao longe! O castelo fica mesmo ___ no alto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aqui",
+                    "aí",
+                    "ali",
+                    "cá"
+                  ]
+                }
+              ],
+              "answers": [
+                "ali"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Ali» señala un lugar visible pero lejano tanto del hablante como del oyente."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Anda ___! Quero mostrar-te uma coisa que encontrei na cozinha.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "cá",
+                    "lá",
+                    "ali",
+                    "aí"
+                  ]
+                }
+              ],
+              "answers": [
+                "cá"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT, «anda cá» / «vem cá» es la forma habitual para llamar a alguien hacia donde estás."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Os meus tios moram no Porto; vamos ___ passar o Natal todos os anos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "cá",
+                    "aqui",
+                    "lá",
+                    "aí"
+                  ]
+                }
+              ],
+              "answers": [
+                "lá"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Lá» se usa para un lugar lejano que no se está señalando con el dedo (como una ciudad)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Que tal está o tempo ___ em Lisboa hoje? Aqui no Funchal está sol.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aqui",
+                    "cá",
+                    "aí",
+                    "ali"
+                  ]
+                }
+              ],
+              "answers": [
+                "aí"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Cuando hablas con alguien en otra ciudad, usas «aí» para su lugar."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Quando chegares a casa, telefona-me; eu fico ___ à tua espera.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lá",
+                    "ali",
+                    "aqui",
+                    "aí"
+                  ]
+                }
+              ],
+              "answers": [
+                "aqui"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Aqui» se refiere al lugar donde permanece quien habla."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O supermercado não é longe; vira à esquerda e vê-lo logo ___ à frente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "cá",
+                    "ali",
+                    "aí",
+                    "aqui"
+                  ]
+                }
+              ],
+              "answers": [
+                "ali"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Ali à frente» indica un punto concreto a cierta distancia."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Está frio ___ dentro de casa; vou ligar o aquecedor.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lá",
+                    "ali",
+                    "cá",
+                    "aí"
+                  ]
+                }
+              ],
+              "answers": [
+                "cá"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Cá dentro» indica el interior donde se encuentra el hablante."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Deixei o guarda-chuva ___ em cima da tua secretária ontem à tarde.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aí",
+                    "cá",
+                    "aqui",
+                    "além"
+                  ]
+                }
+              ],
+              "answers": [
+                "aí"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Aí» apunta al espacio del interlocutor («da tua secretária»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Nunca fui ao Japão, mas gostaria muito de viajar até ___ um dia.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "cá",
+                    "aqui",
+                    "aí",
+                    "lá"
+                  ]
+                }
+              ],
+              "answers": [
+                "lá"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Para lugares distantes no visibles se usa «lá»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Se precisares de ajuda, senta-te ___ ao meu pé e fazemos o trabalho juntos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aqui",
+                    "lá",
+                    "ali",
+                    "aí"
+                  ]
+                }
+              ],
+              "answers": [
+                "aqui"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Aqui ao meu pé» = aquí junto a mí."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Já moro em Coimbra há cinco anos e sinto-me muito bem ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lá",
+                    "ali",
+                    "cá",
+                    "aí"
+                  ]
+                }
+              ],
+              "answers": [
+                "cá"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Cá» se usa con frecuencia en PT-PT para la ciudad o país donde vive el hablante."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los adverbios de lugar distinguen tres zonas, más el par «cá / lá» muy típico de PT-PT.",
+        "points": [
+          "«Aqui / cá» = lugar donde estoy yo («Anda cá!» = ¡Ven aquí!).",
+          "«Aí» = lugar donde estás tú; «ali» = lugar visible pero lejano de ambos; «lá» = lugar lejano no señalado o en general («lá fora», «lá no Porto»)."
+        ],
+        "table": {
+          "headers": [
+            "Advérbio",
+            "Referência espacial"
+          ],
+          "rows": [
+            [
+              "aqui / cá",
+              "Perto de quem fala"
+            ],
+            [
+              "aí",
+              "Perto de quem ouve"
+            ],
+            [
+              "ali",
+              "Longe de ambos (visível)"
+            ],
+            [
+              "lá",
+              "Longe / outro sítio (lá fora, lá em casa)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Fica aqui; eu vou ali buscar o carro.",
+            "es": "Quédate aquí; yo voy allí a buscar el coche."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Advérbios de tempo (já, ainda, nunca, sempre, agora)",
+      "slug": "tempo",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Já, ainda, nunca, sempre e agora",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O comboio ___ partiu há dez minutos; chegámos tarde à estação.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "já",
+                    "ainda",
+                    "nunca",
+                    "agora"
+                  ]
+                }
+              ],
+              "answers": [
+                "já"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Já» equivale a «ya» en español."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Não posso sair neste momento porque ___ não acabei o relatório.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "já",
+                    "sempre",
+                    "ainda",
+                    "nunca"
+                  ]
+                }
+              ],
+              "answers": [
+                "ainda"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Ainda não» significa «todavía no / aún no»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Ela ___ bebe café à noite porque depois não consegue dormir.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sempre",
+                    "já",
+                    "nunca",
+                    "ainda"
+                  ]
+                }
+              ],
+              "answers": [
+                "nunca"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Nunca» indica frecuencia cero."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Não faças barulho! O bebé está a dormir ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "agora",
+                    "nunca",
+                    "antes",
+                    "ontem"
+                  ]
+                }
+              ],
+              "answers": [
+                "agora"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Agora» significa «ahora», en este momento."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O João é muito pontual: chega ___ a horas às reuniões.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nunca",
+                    "sempre",
+                    "ainda",
+                    "tarde"
+                  ]
+                }
+              ],
+              "answers": [
+                "sempre"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Sempre» significa «siempre»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "São duas da tarde e o meu irmão ___ está na cama a dormir.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nunca",
+                    "já",
+                    "ainda",
+                    "logo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ainda"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Ainda» en afirmativa significa «todavía / aún»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ visitei muitos países da Europa, mas nunca fui à Grécia.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Ainda",
+                    "Já",
+                    "Nunca",
+                    "Agora"
+                  ]
+                }
+              ],
+              "answers": [
+                "Já"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Já» con pretérito perfeito expresa experiencia pasada («ya he visitado»)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Antes morava em Braga, mas ___ vivo em Setúbal.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "agora",
+                    "nunca",
+                    "antes",
+                    "ainda"
+                  ]
+                }
+              ],
+              "answers": [
+                "agora"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Contraste temporal entre el pasado («antes») y el presente («agora»)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Já não trabalho naquela empresa; saí de lá ___ faz dois meses.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ainda",
+                    "sempre",
+                    "já",
+                    "nunca"
+                  ]
+                }
+              ],
+              "answers": [
+                "já"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Já faz dois meses» = ya hace dos meses."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "O Manuel não gosta de peixe; ___ o come quando vai ao restaurante.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sempre",
+                    "já",
+                    "nunca",
+                    "agora"
+                  ]
+                }
+              ],
+              "answers": [
+                "nunca"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con «nunca» delante del verbo, el clítico pasa a próclisis («nunca o come»)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Aos domingos de manhã tomo ___ um café com leite e uma torrada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nunca",
+                    "sempre",
+                    "ainda",
+                    "agora"
+                  ]
+                }
+              ],
+              "answers": [
+                "sempre"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Sempre» expresa hábito repetido todos los domingos."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Espera um minuto, por favor; o médico ___ não chegou ao consultório.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "já",
+                    "sempre",
+                    "ainda",
+                    "agora"
+                  ]
+                }
+              ],
+              "answers": [
+                "ainda"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Ainda não chegou» = todavía no ha llegado."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Antigamente não gostava de azeitonas, mas ___ como-as com prazer.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "agora",
+                    "nunca",
+                    "antes",
+                    "ontem"
+                  ]
+                }
+              ],
+              "answers": [
+                "agora"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Antigamente..., mas agora...» marca el cambio al presente."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Vou desligar o computador ___ mesmo porque preciso de ir jantar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nunca",
+                    "ainda",
+                    "sempre",
+                    "agora"
+                  ]
+                }
+              ],
+              "answers": [
+                "agora"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Agora mesmo» significa «ahora mismo»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Adverbios temporales esenciales: já (ya), ainda (todavía/aún), nunca (nunca), sempre (siempre), agora (ahora).",
+        "points": [
+          "«Ainda não» = todavía no; «já não» = ya no (nunca *não já).",
+          "Recuerda que «já», «ainda», «nunca» y «sempre» delante del verbo atraen los pronombres clíticos («Já o vi», «Nunca se atrasa»)."
+        ],
+        "table": {
+          "headers": [
+            "Advérbio",
+            "Significado",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "já / já não",
+              "ya / ya no",
+              "O comboio já partiu. Já não moro lá."
+            ],
+            [
+              "ainda / ainda não",
+              "todavía / todavía no",
+              "Ainda está a dormir. Ainda não cheguei."
+            ],
+            [
+              "agora / sempre / nunca",
+              "ahora / siempre / nunca",
+              "Agora trabalho aqui. Nunca bebo café."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Ainda não acabei o relatório.",
+            "es": "Todavía no he terminado el informe."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Advérbios de modo e em -mente",
+      "slug": "modo",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Bem, mal, depressa, devagar e -mente",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Ela fala português muito ___; quase não tem sotaque.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "bom",
+                    "bem",
+                    "boa",
+                    "melhor"
+                  ]
+                }
+              ],
+              "answers": [
+                "bem"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Adverbio de modo: «bem» (no *bom, que es adjetivo)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Por favor, fale mais ___; ainda estou a aprender a língua.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "devagar",
+                    "lento",
+                    "rápido",
+                    "mal"
+                  ]
+                }
+              ],
+              "answers": [
+                "devagar"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Devagar» es el adverbio equivalente a «despacio»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Temos de andar ___ se não quisermos perder o comboio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "depressa",
+                    "devagar",
+                    "mal",
+                    "pouco"
+                  ]
+                }
+              ],
+              "answers": [
+                "depressa"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Depressa» = deprisa / rápido."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "O exame correu-me ___ porque estudei todos os temas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "bom",
+                    "bem",
+                    "boa",
+                    "ótimo"
+                  ]
+                }
+              ],
+              "answers": [
+                "bem"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Ele explicou o problema ___ e todos entenderam logo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "clara",
+                    "claramente",
+                    "claro",
+                    "claros"
+                  ]
+                }
+              ],
+              "answers": [
+                "claramente"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Los adverbios en -mente se forman sobre el femenino del adjetivo: «clara + mente»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Hoje sinto-me um pouco ___; acho que apanhei uma constipação.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mau",
+                    "mal",
+                    "má",
+                    "maus"
+                  ]
+                }
+              ],
+              "answers": [
+                "mal"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Adverbio de modo: «sentir-se mal» («mau» es adjetivo)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ chego ao escritório antes das nove, mas hoje houve trânsito.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Normal",
+                    "Normalmente",
+                    "Normais",
+                    "Normala"
+                  ]
+                }
+              ],
+              "answers": [
+                "Normalmente"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O médico pediu-me para respirar ___ durante o exame.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "profunda",
+                    "profundamente",
+                    "profundo",
+                    "profundos"
+                  ]
+                }
+              ],
+              "answers": [
+                "profundamente"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Eles resolveram a questão ___ e sem discussões.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "fácil",
+                    "facilmente",
+                    "fáceis",
+                    "facila"
+                  ]
+                }
+              ],
+              "answers": [
+                "facilmente"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Si el adjetivo tiene tilde («fácil»), el adverbio en -mente la pierde: «facilmente»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A avó caminha ___ porque lhe doem os joelhos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "depressa",
+                    "devagar",
+                    "bem",
+                    "alto"
+                  ]
+                }
+              ],
+              "answers": [
+                "devagar"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___, não vamos poder ir à festa porque temos outro compromisso.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Infeliz",
+                    "Infelizmente",
+                    "Infelizes",
+                    "Feliz"
+                  ]
+                }
+              ],
+              "answers": [
+                "Infelizmente"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O pianista tocou a peça ___ no concerto de ontem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "perfeita",
+                    "perfeitamente",
+                    "perfeito",
+                    "perfeitos"
+                  ]
+                }
+              ],
+              "answers": [
+                "perfeitamente"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Não conduzas tão ___; o limite nesta estrada é cinquenta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "devagar",
+                    "depressa",
+                    "bem",
+                    "baixo"
+                  ]
+                }
+              ],
+              "answers": [
+                "depressa"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Ele respondeu ___ a todas as perguntas da entrevista.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "calmo",
+                    "calmamente",
+                    "calma",
+                    "calmos"
+                  ]
+                }
+              ],
+              "answers": [
+                "calmamente"
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los adverbios de modo indican cómo ocurre la acción. Destacan «bem», «mal», «depressa», «devagar» y los acabados en «-mente».",
+        "points": [
+          "No confundas «bom / mau» (adjetivos) con «bem / mal» (adverbios): «Ela fala bem», «Sinto-me mal».",
+          "Los adverbios en -mente se forman sobre el femenino del adjetivo y pierden la tilde (clara → claramente; fácil → facilmente)."
+        ],
+        "table": {
+          "headers": [
+            "Advérbio",
+            "Equivalente",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "bem / mal",
+              "bien / mal",
+              "O exame correu bem."
+            ],
+            [
+              "depressa / devagar",
+              "deprisa / despacio",
+              "Fala mais devagar, por favor."
+            ],
+            [
+              "adj. fem. + -mente",
+              "-mente",
+              "normalmente, facilmente, calmamente"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Ele explicou tudo claramente e sem pressa.",
+            "es": "Él lo explicó todo claramente y sin prisa."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Frequência (às vezes, muitas vezes, raramente)",
+      "slug": "frequencia",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Expressões de frequência",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Não gosto muito de doces; só como bolo ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sempre",
+                    "raramente",
+                    "todos os dias",
+                    "muitas vezes"
+                  ]
+                }
+              ],
+              "answers": [
+                "raramente"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Raramente» = pocas veces / rara vez."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ vou ao cinema ao sábado, mas outras vezes fico em casa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Nunca",
+                    "Às vezes",
+                    "Sempre",
+                    "Raramente"
+                  ]
+                }
+              ],
+              "answers": [
+                "Às vezes"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Às vezes» (con acento grave) = a veces."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Escovo os dentes ___ depois das refeições.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "raramente",
+                    "nunca",
+                    "sempre",
+                    "às vezes"
+                  ]
+                }
+              ],
+              "answers": [
+                "sempre"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Como moro perto da praia, vou lá ___ no verão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nunca",
+                    "muitas vezes",
+                    "raramente",
+                    "jamais"
+                  ]
+                }
+              ],
+              "answers": [
+                "muitas vezes"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Eu ___ bebo refrigerantes porque prefiro água natural.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sempre",
+                    "nunca",
+                    "muitas vezes",
+                    "frequentemente"
+                  ]
+                }
+              ],
+              "answers": [
+                "nunca"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O meu avô lê o jornal ___, logo depois do pequeno-almoço.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "raramente",
+                    "nunca",
+                    "todos os dias",
+                    "às vezes"
+                  ]
+                }
+              ],
+              "answers": [
+                "todos os dias"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ almoço fora de casa, só quando tenho reuniões longe.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sempre",
+                    "Raramente",
+                    "Todos os dias",
+                    "Muitas vezes"
+                  ]
+                }
+              ],
+              "answers": [
+                "Raramente"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Eles viajam para o estrangeiro ___ por ano, no verão e no Natal.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "duas vezes",
+                    "sempre",
+                    "nunca",
+                    "raramente"
+                  ]
+                }
+              ],
+              "answers": [
+                "duas vezes"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Ela pratica desporto ___, às segundas, quartas e sextas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nunca",
+                    "três vezes por semana",
+                    "uma vez por ano",
+                    "raramente"
+                  ]
+                }
+              ],
+              "answers": [
+                "três vezes por semana"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ nos esquecemos de apagar a luz da cozinha, mas tentamos ter cuidado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Nunca",
+                    "Às vezes",
+                    "Jamais",
+                    "Raramente"
+                  ]
+                }
+              ],
+              "answers": [
+                "Às vezes"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O autocarro passa ___ por hora nesta paragem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sempre",
+                    "uma vez",
+                    "nunca",
+                    "muitas vezes"
+                  ]
+                }
+              ],
+              "answers": [
+                "uma vez"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ visito os meus tios no Alentejo porque tenho saudades deles.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Nunca",
+                    "Frequentemente",
+                    "Raramente",
+                    "Jamais"
+                  ]
+                }
+              ],
+              "answers": [
+                "Frequentemente"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Só nevou aqui ___ nos últimos dez anos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sempre",
+                    "uma vez",
+                    "todos os dias",
+                    "muitas vezes"
+                  ]
+                }
+              ],
+              "answers": [
+                "uma vez"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Costumo tomar café ___ às oito horas da manhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nunca",
+                    "diariamente",
+                    "raramente",
+                    "uma vez por mês"
+                  ]
+                }
+              ],
+              "answers": [
+                "diariamente"
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Expresan con qué periodicidad ocurre una acción: sempre, muitas vezes, frequentemente, às vezes, raramente, nunca.",
+        "points": [
+          "«Às vezes» (= a veces) lleva siempre acento grave en la À.",
+          "«Todos os dias» (= todos los días) y «uma vez / duas vezes por semana» indican frecuencia exacta."
+        ],
+        "table": {
+          "headers": [
+            "Frequência",
+            "Expressões"
+          ],
+          "rows": [
+            [
+              "100% – 70%",
+              "sempre, todos os dias, diariamente, muitas vezes"
+            ],
+            [
+              "50%",
+              "às vezes, de vez em quando"
+            ],
+            [
+              "20% – 0%",
+              "raramente, quase nunca, nunca"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Às vezes vou ao cinema, mas raramente como pipocas.",
+            "es": "A veces voy al cine, pero rara vez como palomitas."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Afirmação e negação (sim, não, também, tampouco)",
+      "slug": "afirmacao",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Sim, não, também, também não, nem",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Gostas de pastel de nata? ___, gosto imenso!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Não",
+                    "Sim",
+                    "Também não",
+                    "Nem"
+                  ]
+                }
+              ],
+              "answers": [
+                "Sim"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Sim» se escribe siempre con -m."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Eu gosto de chá verde. E tu? Eu ___!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "também não",
+                    "também",
+                    "não",
+                    "nem"
+                  ]
+                }
+              ],
+              "answers": [
+                "também"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Acuerdo con una frase afirmativa: «Eu também»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Não gosto de acordar cedo. E tu? Eu ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "também",
+                    "também não",
+                    "sim",
+                    "claro"
+                  ]
+                }
+              ],
+              "answers": [
+                "também não"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Acuerdo con una frase negativa: «Eu também não» (o «nem eu»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "___ tenho tempo para ir ao banco hoje.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sim",
+                    "Não",
+                    "Também",
+                    "Talvez"
+                  ]
+                }
+              ],
+              "answers": [
+                "Não"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Ele não come carne ___ peixe.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "e",
+                    "ou",
+                    "nem",
+                    "também"
+                  ]
+                }
+              ],
+              "answers": [
+                "nem"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Vais à festa do Pedro amanhã? ___, ainda não decidi.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sim",
+                    "Não",
+                    "Talvez",
+                    "Claro"
+                  ]
+                }
+              ],
+              "answers": [
+                "Talvez"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "A Maria não foi trabalhar hoje, e o João ___ foi.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "também",
+                    "também não",
+                    "sim",
+                    "nem"
+                  ]
+                }
+              ],
+              "answers": [
+                "também não"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Podes ajudar-me com estas caixas? ___, com todo o gosto!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Não",
+                    "Claro",
+                    "Nem",
+                    "Tampouco"
+                  ]
+                }
+              ],
+              "answers": [
+                "Claro"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O Pedro sabe falar inglês e ___ fala muito bem francês.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "também não",
+                    "também",
+                    "nem",
+                    "não"
+                  ]
+                }
+              ],
+              "answers": [
+                "também"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Não vi o filme ontem. — ___ eu.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Também",
+                    "Nem",
+                    "Sim",
+                    "Claro"
+                  ]
+                }
+              ],
+              "answers": [
+                "Nem"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Nem eu» equivale a «yo tampoco»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___ tenho a certeza se a loja está aberta ao domingo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sim",
+                    "Não",
+                    "Também",
+                    "Talvez"
+                  ]
+                }
+              ],
+              "answers": [
+                "Não"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ vais conseguir passar no exame; estudaste muito!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Nem",
+                    "Certamente",
+                    "Não",
+                    "Tampouco"
+                  ]
+                }
+              ],
+              "answers": [
+                "Certamente"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Não conheço Lisboa, e a minha irmã ___ conhece.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "também",
+                    "tampouco",
+                    "sim",
+                    "claro"
+                  ]
+                }
+              ],
+              "answers": [
+                "tampouco"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Tampouco» (sin «não» detrás) también equivale a «tampoco», aunque en uso oral es más frecuente «também não»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Já acabaste o relatório? ___, ainda me falta a conclusão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sim",
+                    "Não",
+                    "Também",
+                    "Claro"
+                  ]
+                }
+              ],
+              "answers": [
+                "Não"
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Formas para afirmar, negar y mostrar acuerdo o desacuerdo en portugués.",
+        "points": [
+          "«Sim» termina en -m (nunca *si). Para responder a preguntas totales, lo más natural es repetir el verbo («Gostas? — Gosto»).",
+          "Acuerdo afirmativo: «Eu também». Acuerdo negativo: «Eu também não» o «Nem eu»."
+        ],
+        "table": {
+          "headers": [
+            "Função",
+            "Expressão"
+          ],
+          "rows": [
+            [
+              "Afirmação",
+              "sim, claro, certamente, também"
+            ],
+            [
+              "Negação",
+              "não, nem, também não, tampouco"
+            ],
+            [
+              "Dúvida",
+              "talvez (+ conjuntivo)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Não gosto de frio. — Eu também não.",
+            "es": "No me gusta el frío. — A mí tampoco."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2654 @@
+{
+  "category": "Pronouns and Determiners",
+  "slug": "pronomes",
+  "topics": [
+    {
+      "title": "Possessivos (meu, teu, seu, nosso)",
+      "slug": "possessivos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: O meu, a tua, o nosso, a vossa",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Tu já arrumaste ___ quarto hoje?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o teu",
+                    "a tua",
+                    "o seu",
+                    "a sua"
+                  ]
+                }
+              ],
+              "answers": [
+                "o teu"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT se usa el artículo definido antes del posesivo («o teu quarto») y «teu» para «tu»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "A Maria e o Pedro vão passar o fim de semana em casa ___ avós.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dos seus",
+                    "das suas",
+                    "dos teus",
+                    "do seu"
+                  ]
+                }
+              ],
+              "answers": [
+                "dos seus"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«De + os + seus» se contrae en «dos seus» y concuerda con «avós» (masculino plural)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Nós comprámos os bilhetes de comboio para ___ viagem ao Porto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a nossa",
+                    "o nosso",
+                    "as nossas",
+                    "a vossa"
+                  ]
+                }
+              ],
+              "answers": [
+                "a nossa"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Viagem» es femenino en portugués («a viagem»), por lo que se dice «a nossa viagem»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Desculpa, deixei ___ óculos em cima da mesa da cozinha.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "os meus",
+                    "as minhas",
+                    "o meu",
+                    "os teus"
+                  ]
+                }
+              ],
+              "answers": [
+                "os meus"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Óculos» es masculino plural en portugués («os meus óculos»), a diferencia de «las gafas» en español."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Vocês já mostraram ___ casa nova aos vizinhos?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a vossa",
+                    "o vosso",
+                    "a tua",
+                    "a nossa"
+                  ]
+                }
+              ],
+              "answers": [
+                "a vossa"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT, para «vocês» (2.ª persona del plural) se usa «vosso/vossa»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O Tiago esqueceu-se ___ guarda-chuva no autocarro ontem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "do seu",
+                    "da sua",
+                    "do teu",
+                    "dos seus"
+                  ]
+                }
+              ],
+              "answers": [
+                "do seu"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Tu e o teu irmão podem trazer ___ bicicletas amanhã para o parque?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "as vossas",
+                    "os vossos",
+                    "as tuas",
+                    "as nossas"
+                  ]
+                }
+              ],
+              "answers": [
+                "as vossas"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Eu ainda não encontrei ___ chaves de casa dentro da mala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "as minhas",
+                    "os meus",
+                    "a minha",
+                    "as tuas"
+                  ]
+                }
+              ],
+              "answers": [
+                "as minhas"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O senhor Silva estacionou ___ carro mesmo à frente da padaria.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o seu",
+                    "a sua",
+                    "o teu",
+                    "o vosso"
+                  ]
+                }
+              ],
+              "answers": [
+                "o seu"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Nós gostamos muito de convidar ___ amigos para jantar cá em casa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "os nossos",
+                    "as nossas",
+                    "o nosso",
+                    "os vossos"
+                  ]
+                }
+              ],
+              "answers": [
+                "os nossos"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Rita, ___ café já está frio em cima do balcão!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o teu",
+                    "a tua",
+                    "o seu",
+                    "o meu"
+                  ]
+                }
+              ],
+              "answers": [
+                "o teu"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Eles estão muito orgulhosos ___ filhas, que entraram na universidade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "das suas",
+                    "dos seus",
+                    "da sua",
+                    "das vossas"
+                  ]
+                }
+              ],
+              "answers": [
+                "das suas"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Eu e a minha mulher levamos sempre ___ cão a passear antes do pequeno-almoço.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o nosso",
+                    "a nossa",
+                    "o meu",
+                    "os nossos"
+                  ]
+                }
+              ],
+              "answers": [
+                "o nosso"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Tu já lavaste ___ ténis depois da corrida?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "os teus",
+                    "as tuas",
+                    "os seus",
+                    "o teu"
+                  ]
+                }
+              ],
+              "answers": [
+                "os teus"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Os ténis» (las deportivas) es masculino plural en PT-PT."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los posesivos en portugués concuerdan en género y número con la cosa poseída y en PT-PT suelen ir precedidos de artículo definido («o meu livro», «a tua casa»).",
+        "points": [
+          "1.ª sg.: meu/minha/meus/minhas. 2.ª sg.: teu/tua/teus/tuas. 3.ª sg. y «você»: seu/sua/seus/suas.",
+          "1.ª pl.: nosso/nossa/nossos/nossas. Para evitar ambigüedad de «seu», se usa «dele, dela, deles, delas»."
+        ],
+        "table": {
+          "headers": [
+            "Possuidor",
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "eu",
+              "o meu / os meus",
+              "a minha / as minhas"
+            ],
+            [
+              "tu",
+              "o teu / os teus",
+              "a tua / as tuas"
+            ],
+            [
+              "ele/ela/você",
+              "o seu / dele / dela",
+              "a sua / dele / dela"
+            ],
+            [
+              "nós",
+              "o nosso / os nossos",
+              "a nossa / as nossas"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Onde está a tua mala? — Está no meu carro.",
+            "es": "¿Dónde está tu bolso? — Está en mi coche."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Demonstrativos (este, esse, aquele; isto, isso, aquilo)",
+      "slug": "demonstrativos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Variáveis e invariáveis no espaço",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Olha para ___ chávena que tenho aqui na mão: foi feita à mão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "esta",
+                    "essa",
+                    "aquela",
+                    "isto"
+                  ]
+                }
+              ],
+              "answers": [
+                "esta"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Esta» indica cercanía al hablante («aqui») y concuerda con «chávena» (taza)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Podes passar-me ___ sal que está aí mesmo ao teu lado?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "esse",
+                    "este",
+                    "aquele",
+                    "isso"
+                  ]
+                }
+              ],
+              "answers": [
+                "esse"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Esse» se usa para lo que está cerca del oyente («aí»). Además, «o sal» es masculino."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Vês ___ prédio alto lá ao fundo da avenida? É o novo hospital.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aquele",
+                    "esse",
+                    "este",
+                    "aquilo"
+                  ]
+                }
+              ],
+              "answers": [
+                "aquele"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Aquele» indica lejanía respecto a ambos interlocutores («lá ao fundo»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "___ que estou a segurar agora é um bilhete antigo do metro de Lisboa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Isto",
+                    "Isso",
+                    "Aquilo",
+                    "Este"
+                  ]
+                }
+              ],
+              "answers": [
+                "Isto"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Isto» es invariable (como «esto» en español) y se refiere a algo cercano al hablante sin nombrar el sustantivo."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Não acredito! O que é ___ que tens aí dentro da mochila?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "isso",
+                    "isto",
+                    "aquilo",
+                    "esse"
+                  ]
+                }
+              ],
+              "answers": [
+                "isso"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Lembras-te de olhar para lá? O que será ___ ali no meio do jardim?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aquilo",
+                    "isso",
+                    "isto",
+                    "aquele"
+                  ]
+                }
+              ],
+              "answers": [
+                "aquilo"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Adoro ___ sapatos que estou a experimentar agora na loja.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "estes",
+                    "esses",
+                    "aqueles",
+                    "este"
+                  ]
+                }
+              ],
+              "answers": [
+                "estes"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "¡Atención! En portugués el plural es «estes», «esses», «aqueles» (nunca *estos, *esos, *aquelos)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Podes fechar ___ janela aí atrás de ti? Está a entrar muito vento.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "essa",
+                    "esta",
+                    "aquela",
+                    "esse"
+                  ]
+                }
+              ],
+              "answers": [
+                "essa"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "___ crianças que estão a brincar lá longe no parque são os filhos da Ana.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Aquelas",
+                    "Essas",
+                    "Estas",
+                    "Aqueles"
+                  ]
+                }
+              ],
+              "answers": [
+                "Aquelas"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Aqui na minha secretária tenho vários documentos, mas ___ papéis aqui são os mais urgentes.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "estes",
+                    "esses",
+                    "aqueles",
+                    "isto"
+                  ]
+                }
+              ],
+              "answers": [
+                "estes"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Adoro ___ camisola azul que tens aí vestida hoje! Fica-te muito bem!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "essa",
+                    "esta",
+                    "aquela",
+                    "esse"
+                  ]
+                }
+              ],
+              "answers": [
+                "essa"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Olha lá para cima da montanha: ___ casas brancas lá no alto têm uma vista incrível.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aquelas",
+                    "essas",
+                    "estas",
+                    "aquela"
+                  ]
+                }
+              ],
+              "answers": [
+                "aquelas"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Toma, prova ___ bolos de arroz que acabei de tirar do forno aqui em casa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "estes",
+                    "esses",
+                    "aqueles",
+                    "isto"
+                  ]
+                }
+              ],
+              "answers": [
+                "estes"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Aí na tua mesa há várias canetas; empresta-me ___ marcadores amarelos, se faz favor.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "esses",
+                    "estes",
+                    "aqueles",
+                    "isso"
+                  ]
+                }
+              ],
+              "answers": [
+                "esses"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El portugués distingue tres grados de distancia (este = aquí cerca de mí; esse = ahí cerca de ti; aquele = allí lejos de ambos) más las formas invariables neutras (isto, isso, aquilo).",
+        "points": [
+          "Variables (acompañan a sustantivos): este/esta/estes/estas; esse/essa/esses/essas; aquele/aquela/aqueles/aquelas.",
+          "Invariables (sin sustantivo detrás, para ideas o cosas no nombradas): isto, isso, aquilo."
+        ],
+        "table": {
+          "headers": [
+            "Distância",
+            "Variável (masc./fem.)",
+            "Invariável (neutro)"
+          ],
+          "rows": [
+            [
+              "Perto de mim (aqui)",
+              "este / esta / estes / estas",
+              "isto"
+            ],
+            [
+              "Perto de ti (aí)",
+              "esse / essa / esses / essas",
+              "isso"
+            ],
+            [
+              "Longe de ambos (ali)",
+              "aquele / aquela / aqueles / aquelas",
+              "aquilo"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O que é isto aqui? E aquele prédio ali?",
+            "es": "¿Qué es esto de aquí? ¿Y aquel edificio de allí?"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Contrações com demonstrativos (nisto, daquele, nessa)",
+      "slug": "contracoes-dem",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Preposição de / em + demonstrativo",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Estávamos a jantar em silêncio e, ___, começou a chover torrencialmente.",
+              "hints": [
+                "em + isto"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nisto"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Em + isto» se contrae en «nisto», muy usado con el sentido de «en ese preciso momento»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Já não me lembro do nome ___ restaurante onde jantámos no ano passado.",
+              "hints": [
+                "de + aquele"
+              ],
+              "blanks": 1,
+              "answers": [
+                "daquele"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En portugués «de + aquele» se contrae obligatoriamente en «daquele»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Não deixes o telemóvel ___ cadeira, que alguém se pode sentar em cima dele.",
+              "hints": [
+                "em + essa"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nessa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Depois de tanto tempo, já nem me recordo ___ que falámos na reunião.",
+              "hints": [
+                "de + aquilo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "daquilo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "___ altura do ano costuma fazer muito frio no norte de Portugal.",
+              "hints": [
+                "em + esta"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Nesta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O cheiro ___ pão acabado de fazer é maravilhoso.",
+              "hints": [
+                "de + este"
+              ],
+              "blanks": 1,
+              "answers": [
+                "deste"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Se fores ao centro hoje, passa ___ supermercado aí da tua rua para comprar leite.",
+              "hints": [
+                "em + esse"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nesse"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Gosto muito ___ música que está a tocar na rádio lá fora.",
+              "hints": [
+                "de + aquela"
+              ],
+              "blanks": 1,
+              "answers": [
+                "daquela"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Tens toda a razão: não tinha pensado ___ antes de aceitar o convite.",
+              "hints": [
+                "em + isso"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nisso"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Pensar em + isso» forma «pensar nisso» (en español: pensar en eso)."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Podes escolher uma ___ chávenas que estão aqui em cima da mesa.",
+              "hints": [
+                "de + estas"
+              ],
+              "blanks": 1,
+              "answers": [
+                "destas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Quando éramos crianças, passávamos o verão inteiro ___ campos lá perto do rio.",
+              "hints": [
+                "em + aqueles"
+              ],
+              "blanks": 1,
+              "answers": [
+                "naqueles"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Tira as mãos ___ bolo aí na bancada antes do jantar!",
+              "hints": [
+                "de + esse"
+              ],
+              "blanks": 1,
+              "answers": [
+                "desse"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Não te preocupes ___ que aconteceu ontem; já está resolvido.",
+              "hints": [
+                "em + aquilo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "naquilo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Ainda tens o contacto ___ senhoras que nos ajudaram na feira?",
+              "hints": [
+                "de + aquelas"
+              ],
+              "blanks": 1,
+              "answers": [
+                "daquelas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Las preposiciones «de», «em» y «a» se contraen obligatoriamente con los demostrativos.",
+        "points": [
+          "de + este/esse/aquele → deste, desse, daquele (y con isto/isso/aquilo → disto, disso, daquilo).",
+          "em + este/esse/aquele → neste, nesse, naquele (y nisto, nisso, naquilo).",
+          "a + aquele/aquela/aquilo → àquele, àquela, àquilo (con acento grave)."
+        ],
+        "table": {
+          "headers": [
+            "Prep. \\ Dem.",
+            "este / isto",
+            "esse / isso",
+            "aquele / aquilo"
+          ],
+          "rows": [
+            [
+              "de",
+              "deste / disto",
+              "desse / disso",
+              "daquele / daquilo"
+            ],
+            [
+              "em",
+              "neste / nisto",
+              "nesse / nisso",
+              "naquele / naquilo"
+            ],
+            [
+              "a",
+              "a este / a isto",
+              "a esse / a isso",
+              "àquele / àquilo"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Moro neste prédio, mas trabalho naquele.",
+            "es": "Vivo en este edificio, pero trabajo en aquel."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Interrogativos (qual, quais, que, quem, quanto)",
+      "slug": "interrogativos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Perguntar no dia a dia",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "___ estás a fazer aí na cozinha?",
+              "hints": [
+                "qué (cosa)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "O que"
+              ],
+              "alternatives": [
+                [
+                  "Que"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Delante de un verbo suele usarse «o que» (o «o que é que») en lugar de solo «que»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "___ vai levar as bebidas para a festa de sábado?",
+              "hints": [
+                "quién"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Quem"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Quem» es invariable: sirve tanto para singular («quién») como para plural («quiénes»)."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "___ é o teu prato favorito da cozinha portuguesa?",
+              "hints": [
+                "cuál (sing.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Qual"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "___ são os dias da semana em que tens aulas de português?",
+              "hints": [
+                "cuáles"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Quais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "___ horas são agora? Acho que já estamos atrasados.",
+              "hints": [
+                "qué (+ sustantivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Que"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "___ custa este bilhete de autocarro até ao centro?",
+              "hints": [
+                "cuánto"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Quanto"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "___ água costumas beber por dia no verão?",
+              "hints": [
+                "cuánta"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Quanta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "___ irmãos tens? Só uma irmã ou mais?",
+              "hints": [
+                "cuántos (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Quantos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "___ pessoas vêm jantar cá a casa esta noite?",
+              "hints": [
+                "cuántas (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Quantas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "___ fica a estação de comboios mais próxima?",
+              "hints": [
+                "dónde (ubicación)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Onde"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "___ vais com tanta pressa a esta hora da manhã?",
+              "hints": [
+                "adónde (destino)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Aonde"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con verbos de movimiento como «ir», se usa «aonde» para indicar destino, igual que «adónde» en español."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "___ regressas das tuas férias no Algarve?",
+              "hints": [
+                "cuándo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Quando"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "___ se chama aquela padaria nova da tua rua?",
+              "hints": [
+                "cómo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Como"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "___ é este casaco azul que ficou esquecido no sofá?",
+              "hints": [
+                "de quién"
+              ],
+              "blanks": 1,
+              "answers": [
+                "De quem"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Las palabras interrogativas básicas son: quem, o que, qual/quais, onde, aonde, quando, como, quanto/quanta/quantos/quantas.",
+        "points": [
+          "Usa «Qual / Quais» antes del verbo «ser» cuando pides un dato específico (Qual é o teu nome? Qual é o teu número?) o eliges entre opciones.",
+          "Usa «O que» para definiciones o acciones (O que é isto? O que fazes?)."
+        ],
+        "table": {
+          "headers": [
+            "Interrogativo",
+            "Uso",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Quem",
+              "Pessoas",
+              "Quem é aquela senhora?"
+            ],
+            [
+              "O que / Qual",
+              "Coisas / Escolha ou dado",
+              "O que queres? / Qual é a tua morada?"
+            ],
+            [
+              "Quanto/a/os/as",
+              "Preço ou quantidade",
+              "Quanto custa? / Quantos anos tens?"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Qual é o teu número de telemóvel?",
+            "es": "¿Cuál es tu número de móvil?"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Quantificadores (muito/muitos, pouco, bastante, demasiado)",
+      "slug": "quantificadores",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Muito invariável vs variável e armadilhas com *muitos bonita",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "A tua irmã é ___ simpática e ajuda sempre toda a gente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "muito",
+                    "muita",
+                    "muitos",
+                    "muitas"
+                  ]
+                }
+              ],
+              "answers": [
+                "muito"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Delante de adjetivos, «muito» es adverbio invariable (equivale al español «muy»). Nunca se dice *muita simpática."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Hoje há ___ trânsito na ponte; vamos chegar mais tarde.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "muito",
+                    "muita",
+                    "muitos",
+                    "muitas"
+                  ]
+                }
+              ],
+              "answers": [
+                "muito"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Trânsito» es un sustantivo masculino singular, por eso el cuantificador concuerda: «muito trânsito»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Comprei ___ laranjas no mercado para fazer sumo natural.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "muitas",
+                    "muito",
+                    "muita",
+                    "muitos"
+                  ]
+                }
+              ],
+              "answers": [
+                "muitas"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Delante de sustantivos plurales femeninos, «muito» concuerda en género y número: «muitas laranjas»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Eles trabalham ___ todos os dias e chegam tarde a casa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "muito",
+                    "muitos",
+                    "muita",
+                    "muitas"
+                  ]
+                }
+              ],
+              "answers": [
+                "muito"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Cuando modifica a un verbo («trabalham»), «muito» es adverbio invariable (equivale a «mucho»), aunque el sujeto sea plural."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Tenho ___ paciência para esperar em filas enormes no supermercado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pouca",
+                    "pouco",
+                    "poucas",
+                    "poucos"
+                  ]
+                }
+              ],
+              "answers": [
+                "pouca"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Vieram ___ amigos ao aniversário do João; a sala estava cheia.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "muitos",
+                    "muito",
+                    "muitas",
+                    "muita"
+                  ]
+                }
+              ],
+              "answers": [
+                "muitos"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Não comas ___ doces antes do jantar, senão ficas sem apetite.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "demasiados",
+                    "demasiado",
+                    "demasiada",
+                    "demasiadas"
+                  ]
+                }
+              ],
+              "answers": [
+                "demasiados"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Delante de un sustantivo plural, «demasiado» concuerda en género y número: «demasiados doces»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Esta sopa está ___ salgada; acho que puseste sal a mais.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "demasiado",
+                    "demasiada",
+                    "demasiados",
+                    "demasiadas"
+                  ]
+                }
+              ],
+              "answers": [
+                "demasiado"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Delante de un adjetivo («salgada»), «demasiado» es adverbio invariable (no *demasiada salgada)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Ainda temos ___ tempo até o comboio partir, podemos tomar um café.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "bastante",
+                    "bastantes",
+                    "muitos",
+                    "poucos"
+                  ]
+                }
+              ],
+              "answers": [
+                "bastante"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Esta semana li ___ livros interessantes sobre a história de Lisboa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "bastantes",
+                    "bastante",
+                    "muito",
+                    "pouca"
+                  ]
+                }
+              ],
+              "answers": [
+                "bastantes"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Bastante» concuerda en número con los sustantivos plurales: «bastantes livros»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "A praia estava ___ cheia ontem à tarde por causa do calor.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "muito",
+                    "muita",
+                    "muitos",
+                    "muitas"
+                  ]
+                }
+              ],
+              "answers": [
+                "muito"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Cheia» es un adjetivo femenino, pero el adverbio «muito» permanece invariable (*muita cheia es incorrecto)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Bebi ___ água durante a caminhada e agora tenho imensa sede.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pouca",
+                    "pouco",
+                    "poucos",
+                    "poucas"
+                  ]
+                }
+              ],
+              "answers": [
+                "pouca"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Há ___ pessoas à espera do autocarro nesta paragem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "muitas",
+                    "muitos",
+                    "muito",
+                    "muita"
+                  ]
+                }
+              ],
+              "answers": [
+                "muitas"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Estes sapatos são ___ caros para o meu orçamento.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "demasiado",
+                    "demasiados",
+                    "demasiada",
+                    "demasiadas"
+                  ]
+                }
+              ],
+              "answers": [
+                "demasiado"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Como adverbio delante del adjetivo plural «caros», «demasiado» es invariable (equivale a «demasiado caros»)."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Atención especial al uso de «muito», «pouco», «bastante» y «demasiado»: son invariables delante de adjetivos o verbos, pero concuerdan delante de sustantivos.",
+        "points": [
+          "¡Error típico español! «Muito» delante de un adjetivo femenino o plural NO cambia: «elas são muito simpáticas» (nunca *muitas simpáticas).",
+          "Delante de sustantivo sí concuerda: «muitos livros», «muita água», «poucas pessoas»."
+        ],
+        "table": {
+          "headers": [
+            "Função",
+            "Forma",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Advérbio (+ verbo/adj.)",
+              "Invariável (muito, pouco)",
+              "Elas são muito bonitas. Trabalho muito."
+            ],
+            [
+              "Determinante (+ subst.)",
+              "Variável (muito/a/os/as)",
+              "Há muitas pessoas e pouco tempo."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Tenho muitos amigos e eles são muito simpáticos.",
+            "es": "Tengo muchos amigos y son muy simpáticos."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Indefinidos (algum, nenhum, tudo, nada, ninguém)",
+      "slug": "indefinidos",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Pronomes e determinantes indefinidos",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Não está ___ à porta; a rua está completamente vazia.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "alguém",
+                    "ninguém",
+                    "algum",
+                    "tudo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ninguém"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Para personas: «alguém» (alguien) y «ninguém» (nadie)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ está pronto para a festa de sábado!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Todos",
+                    "Tudo",
+                    "Todo",
+                    "Nada"
+                  ]
+                }
+              ],
+              "answers": [
+                "Tudo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Tudo» es invariable para cosas en general («todo está listo»)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Não tenho ___ livro de poesia portuguesa em casa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "algum",
+                    "nenhum",
+                    "ninguém",
+                    "nada"
+                  ]
+                }
+              ],
+              "answers": [
+                "nenhum"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Antes de sustantivo masculino singular en negativa: «nenhum»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "___ os alunos passaram no exame final.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Tudo",
+                    "Todos",
+                    "Todo",
+                    "Cada"
+                  ]
+                }
+              ],
+              "answers": [
+                "Todos"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Con sustantivo plural y artículo: «Todos os alunos»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Queres beber ___ coisa antes de sairmos?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "algum",
+                    "alguma",
+                    "nenhuma",
+                    "tudo"
+                  ]
+                }
+              ],
+              "answers": [
+                "alguma"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Coisa» es femenino: «alguma coisa» (= algo)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Não percebi ___ do que ele disse porque falou muito depressa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ninguém",
+                    "nada",
+                    "nenhum",
+                    "tudo"
+                  ]
+                }
+              ],
+              "answers": [
+                "nada"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ pessoa tem direito a dar a sua opinião.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Todo",
+                    "Cada",
+                    "Todos",
+                    "Algum"
+                  ]
+                }
+              ],
+              "answers": [
+                "Cada"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Cada» es invariable y va antes de sustantivo singular."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Já liguei para ___ os meus amigos para os convidar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tudo",
+                    "todos",
+                    "todo",
+                    "cada"
+                  ]
+                }
+              ],
+              "answers": [
+                "todos"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Há ___ problema com a reserva do hotel?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "alguma",
+                    "algum",
+                    "ninguém",
+                    "tudo"
+                  ]
+                }
+              ],
+              "answers": [
+                "algum"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Problema» es masculino: «algum problema»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Comi o bolo ___ porque estava delicioso!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tudo",
+                    "todo",
+                    "todos",
+                    "nada"
+                  ]
+                }
+              ],
+              "answers": [
+                "todo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Todo» concuerda con un sustantivo concreto («o bolo todo» = el pastel entero)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Não havia ___ na sala quando cheguei.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "alguém",
+                    "ninguém",
+                    "nenhum",
+                    "todo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ninguém"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ dias vou correr ao parque durante meia hora.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Tudo os",
+                    "Todos os",
+                    "Cada os",
+                    "Todo o"
+                  ]
+                }
+              ],
+              "answers": [
+                "Todos os"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Tens ___ perguntas sobre a matéria de hoje?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "alguns",
+                    "algumas",
+                    "nenhum",
+                    "tudo"
+                  ]
+                }
+              ],
+              "answers": [
+                "algumas"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Perguntas» es femenino plural: «algumas perguntas»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Ele não disse ___ sobre a viagem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "algo",
+                    "nada",
+                    "ninguém",
+                    "nenhum"
+                  ]
+                }
+              ],
+              "answers": [
+                "nada"
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los indefinidos expresan cantidad o identidad imprecisa: alguém/ninguém (personas), algo/tudo/nada (cosas), algum/nenhum, todo/toda/todos/todas, cada.",
+        "points": [
+          "«Tudo» es invariable para cosas en general («Tudo está bem»); «todo/toda/todos/todas» concuerda con un sustantivo («todos os dias», «o bolo todo»).",
+          "En oraciones negativas se exige doble negación si «não» va antes del verbo («Não vi ninguém»)."
+        ],
+        "table": {
+          "headers": [
+            "Categoria",
+            "Afirmativo",
+            "Negativo"
+          ],
+          "rows": [
+            [
+              "Pessoa (invariável)",
+              "alguém",
+              "ninguém"
+            ],
+            [
+              "Coisa (invariável)",
+              "algo / tudo",
+              "nada"
+            ],
+            [
+              "Determinante (variável)",
+              "algum / alguma",
+              "nenhum / nenhuma"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Todos os alunos já sabem tudo.",
+            "es": "Todos los alumnos ya lo saben todo."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Pronomes relativos (que, quem, onde, cujo, o qual)",
+      "slug": "relativos",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Ligar orações com pronomes relativos",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O filme ___ vimos ontem no cinema era português.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quem",
+                    "que",
+                    "onde",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Que» es el relativo universal para cosas y personas."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "A cidade ___ nasci fica no norte de Portugal.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "onde",
+                    "quem",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "onde"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Onde» sustituye a un lugar («em que / na qual»)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "A pessoa com ___ falei ao telefone foi muito simpática.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "quem",
+                    "onde",
+                    "qual"
+                  ]
+                }
+              ],
+              "answers": [
+                "quem"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Tras preposición cuando se refiere a persona se usa «quem» («com quem»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "O escritor ___ livro ganhou o prémio vai dar uma palestra hoje.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "cujo",
+                    "quem",
+                    "onde"
+                  ]
+                }
+              ],
+              "answers": [
+                "cujo"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Cujo» indica posesión (= cuyo) y concuerda con lo poseído («o livro»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "A empresa para ___ trabalho abriu um escritório no Porto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quem",
+                    "a qual",
+                    "onde",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "a qual"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Tras preposición para cosas: «a qual» (femenino singular para «a empresa»)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "A professora ___ filha estuda música vai reformar-se este ano.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "cujo",
+                    "cuja",
+                    "quem",
+                    "que"
+                  ]
+                }
+              ],
+              "answers": [
+                "cuja"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Cuja» concuerda con «filha» (femenino singular)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Não me lembro do restaurante ___ jantámos na sexta-feira.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quem",
+                    "onde",
+                    "cujo",
+                    "qual"
+                  ]
+                }
+              ],
+              "answers": [
+                "onde"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O colega ___ me ajudou com o relatório chama-se Tiago.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quem",
+                    "que",
+                    "onde",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Sin preposición delante, para personas también se usa «que»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Os amigos a ___ enviei o convite já confirmaram presença.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "quem",
+                    "onde",
+                    "cujos"
+                  ]
+                }
+              ],
+              "answers": [
+                "quem"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«A quem» tras preposición para personas."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A casa ___ janelas dão para o mar foi vendida ontem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "cujo",
+                    "cujas",
+                    "onde",
+                    "que"
+                  ]
+                }
+              ],
+              "answers": [
+                "cujas"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Cujas» concuerda en femenino plural con «janelas»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O assunto sobre ___ discutimos na reunião já está resolvido.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quem",
+                    "o qual",
+                    "onde",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "o qual"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ cala consente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Que",
+                    "Quem",
+                    "Onde",
+                    "Qual"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quem"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Refrán: «Quem cala consente» (sin antecedente expreso se usa «Quem»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O café ___ costumávamos ir fechou no mês passado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "onde",
+                    "aonde",
+                    "quem",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "aonde"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Con verbo de movimiento («ir»): «aonde costumávamos ir»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Os documentos ___ preciso estão na gaveta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "de que",
+                    "onde",
+                    "quem"
+                  ]
+                }
+              ],
+              "answers": [
+                "de que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Precisar de» conserva su preposición antes del relativo: «os documentos de que preciso»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los pronombres relativos unen dos oraciones refiriéndose a un antecedente: que, quem, onde, cujo/a/os/as, o qual / a qual.",
+        "points": [
+          "«Que» sirve para cosas y personas sin preposición. Con preposición para personas se usa «quem» («a pessoa com quem falei»).",
+          "«Cujo» indica posesión y concuerda con lo poseído («o autor cujo livro li»). No lleva artículo detrás."
+        ],
+        "table": {
+          "headers": [
+            "Relativo",
+            "Uso",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "que",
+              "Coisas e pessoas",
+              "O livro que comprei é ótimo."
+            ],
+            [
+              "quem",
+              "Pessoas após preposição",
+              "A amiga de quem te falei."
+            ],
+            [
+              "onde / aonde",
+              "Lugar",
+              "A cidade onde nasci."
+            ],
+            [
+              "cujo/a/os/as",
+              "Posse (concuerda com o que segue)",
+              "A aluna cuja mãe é médica."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Os documentos de que preciso estão aqui.",
+            "es": "Los documentos que necesito están aquí."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Pronomes reflexivos (me, te, se, nos)",
+      "slug": "reflexivos-pron",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Colocação dos pronomes reflexivos",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Eu ___ sempre às sete e meia da manhã.",
+              "hints": [
+                "levantar-se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "levanto-me"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT en oración afirmativa simple va detrás del verbo con guion (énclisis)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Tu não ___ de trazer o guarda-chuva!",
+              "hints": [
+                "esquecer-se (imperativo neg.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "te esqueças"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con «não» el pronombre pasa delante del verbo (próclisis)."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Nós ___ muito bem com os nossos vizinhos.",
+              "hints": [
+                "dar-se (presente)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "damo-nos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En 1.ª persona plural + «nos», cae la -s final del verbo: «damos + nos» → «damo-nos»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Ela ___ para a festa de casamento durante duas horas.",
+              "hints": [
+                "arranjar-se (perfeito)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "arranjou-se"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Eles ___ quando viviam em Coimbra.",
+              "hints": [
+                "conhecer-se (perfeito)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "conheceram-se"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Eu nunca ___ tarde durante a semana.",
+              "hints": [
+                "deitar-se (presente)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "me deito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Nunca» exige próclisis: «nunca me deito»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Tu ___ do nome daquele restaurante?",
+              "hints": [
+                "lembrar-se (presente)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lembras-te"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Quando ___ ao espelho, ele viu que tinha tinta na cara.",
+              "hints": [
+                "olhar-se (perfeito)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "se olhou"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Quando» atrae el pronombre delante del verbo: «quando se olhou»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Nós ___ no café da praça às cinco horas.",
+              "hints": [
+                "encontrar-se (perfeito)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "encontrámo-nos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En 1.ª persona plural + «nos», cae la -s final y el acento se mantiene: «encontrámo-nos»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Já ___ para sair ou ainda precisas de cinco minutos?",
+              "hints": [
+                "vestir-se (perfeito, tu)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "te vestiste"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Já» atrae el pronombre: «já te vestiste»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Eles não ___ da hora da reunião.",
+              "hints": [
+                "lembrar-se (presente)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "se lembram"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Eu ___ sempre com água fria no verão.",
+              "hints": [
+                "lavar-se (presente)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lavo-me"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Senta-te aqui e ___ confortável!",
+              "hints": [
+                "sentir-se (imperativo, tu)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "sente-te"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Nós ainda não ___ a este clima tão húmido.",
+              "hints": [
+                "habituar-se (perfeito)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nos habituámos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ainda não» exige próclisis: «nos habituámos»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los pronombres reflexivos (me, te, se, nos) siguen las reglas de colocación de PT-PT: énclisis por defecto y próclisis con palabras atractoras.",
+        "points": [
+          "En 1.ª persona plural + «nos», cae la -s final del verbo: «encontramo-nos», «damo-nos bem».",
+          "Con «não», «nunca», «já», «quando» o interrogativos pasan delante del verbo («não te esqueças», «já se levantou»)."
+        ],
+        "table": {
+          "headers": [
+            "Pessoa",
+            "Énclise (PT-PT)",
+            "Próclise (com não / já)"
+          ],
+          "rows": [
+            [
+              "eu",
+              "levanto-me",
+              "não me levanto"
+            ],
+            [
+              "tu",
+              "lembras-te",
+              "não te lembras"
+            ],
+            [
+              "ele/ela",
+              "senta-se",
+              "já se sentou"
+            ],
+            [
+              "nós",
+              "encontramo-nos",
+              "não nos encontrámos"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Deito-me cedo, mas hoje ainda não me deitei.",
+            "es": "Me acuesto pronto, pero hoy todavía no me he acostado."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+[
+  {
+    "slug": "tempos",
+    "category": "Tenses and Moods",
+    "tag": "popular",
+    "desc": "Present, past, future, conjuntivo, personal infinitive and imperative — when and how to use each tense in PT-PT.",
+    "topics": [
+      { "slug": "presente", "title": "Presente do indicativo", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 2 },
+      { "slug": "presente-irregular", "title": "Presente irregular e alternância vocálica (peço, ouço, durmo)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "perfeito", "title": "Pretérito perfeito simples", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 3 },
+      { "slug": "imperfeito", "title": "Pretérito imperfeito", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "perfeito-imperfeito", "title": "Perfeito ou imperfeito?", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "futuro-ir", "title": "Futuro com ir + infinitivo", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "futuro", "title": "Futuro simples", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "condicional", "title": "Condicional", "type": "fill-in", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "perfeito-composto", "title": "Pretérito perfeito composto (tenho feito)", "type": "fill-in", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "mais-que-perfeito", "title": "Mais-que-perfeito (composto e simples)", "type": "fill-in", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "futuro-composto", "title": "Futuro composto (terei feito)", "type": "fill-in", "level": "B2", "prio": "P3", "sheets": 1 },
+      { "slug": "conjuntivo-presente", "title": "Conjuntivo presente", "type": "fill-in", "level": "B1", "prio": "P1", "sheets": 2 },
+      { "slug": "conjuntivo-imperfeito", "title": "Conjuntivo imperfeito", "type": "fill-in", "level": "B2", "prio": "P3", "sheets": 1 },
+      { "slug": "conjuntivo-futuro", "title": "Conjuntivo futuro", "type": "fill-in", "level": "B1", "prio": "P1", "sheets": 2 },
+      { "slug": "imperativo", "title": "Imperativo afirmativo e negativo", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "infinitivo-pessoal", "title": "Infinitivo pessoal", "type": "fill-in", "level": "B1", "prio": "P1", "sheets": 2 },
+      { "slug": "gerundio", "title": "Estar a + infinitivo e gerúndio", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "participio", "title": "Particípio passado (regular, irregular e duplo)", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "verbos",
+    "category": "Verbs and Conjugation",
+    "tag": "beginners",
+    "desc": "Regular and irregular verbs, ser/estar/ficar, ter/haver, saber/conhecer, reflexives, modals and verb prepositions.",
+    "topics": [
+      { "slug": "regulares-ar", "title": "Verbos regulares em -ar", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "regulares-er-ir", "title": "Verbos regulares em -er e -ir", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "irregulares", "title": "Irregulares essenciais (fazer, dizer, trazer, pôr, ver, vir, ler, dar)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 2 },
+      { "slug": "ser", "title": "Conjugação de ser", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "estar", "title": "Conjugação de estar", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "ter", "title": "Conjugação de ter", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "haver", "title": "Haver e há", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "ir-vir", "title": "Ir e vir", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "ser-estar", "title": "Ser ou estar?", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 2 },
+      { "slug": "ser-estar-ficar", "title": "Ser, estar ou ficar?", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "ter-haver", "title": "Ter ou haver?", "type": "multiple-choice", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "saber-conhecer", "title": "Saber ou conhecer?", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "estar-com", "title": "Estar com + sensação (fome, sede, frio, sono)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "reflexivos", "title": "Verbos reflexivos", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "ortograficos", "title": "Alterações ortográficas (-car, -gar, -çar)", "type": "fill-in", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "modais", "title": "Modais e perífrases (poder, dever, ter de, costumar, acabar de)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "regencia", "title": "Verbos e preposições (gostar de, pensar em, sonhar com)", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "causativos", "title": "Deixar, mandar, fazer + infinitivo", "type": "multiple-choice", "level": "B1", "prio": "P3", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "pronomes-pessoais",
+    "category": "Personal Pronouns and Clitics",
+    "tag": "popular",
+    "desc": "Subject pronouns, direct and indirect object clitics (-lo, -la, lhe), placement (énclise vs próclise) and mesóclise.",
+    "topics": [
+      { "slug": "sujeito", "title": "Sujeito e tratamento (tu, você, o senhor)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "objeto-direto", "title": "Objeto direto (o, a, os, as, -lo, -la, -no)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "objeto-indireto", "title": "Objeto indireto (me, te, lhe, nos, lhes)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "direto-indireto", "title": "Objeto direto ou indireto?", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "preposicionais", "title": "Após preposição (mim, ti, comigo, contigo)", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "posse-de", "title": "Posse com de (o livro do João, dele, dela)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "colocacao", "title": "Colocação do clítico (énclise ou próclise)", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "combinados", "title": "Pronomes combinados (mo, ta, lho)", "type": "fill-in", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "mesoclise", "title": "Mesóclise (dir-lhe-ei)", "type": "fill-in", "level": "B2", "prio": "P3", "sheets": 1 },
+      { "slug": "se", "title": "O pronome se (reflexivo, passivo, impessoal)", "type": "multiple-choice", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "todos-pessoais", "title": "Todos os pronomes pessoais", "type": "multiple-choice", "level": "A2", "prio": "P2", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "substantivos",
+    "category": "Nouns and Articles",
+    "tag": "beginners",
+    "desc": "Grammatical gender, definite and indefinite articles, contractions, plurals (-ão, -l, -m) and articles with names.",
+    "topics": [
+      { "slug": "genero", "title": "Género do substantivo (-ção, -dade, -agem, -ema)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "artigos-definidos", "title": "Artigos definidos (o, a, os, as)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "artigos-indefinidos", "title": "Artigos indefinidos (um, uma, uns, umas)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "artigos", "title": "Definido ou indefinido?", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "plural", "title": "Plural regular", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "plural-especial", "title": "Plural especial (-ão, -l, -m, -s, -r)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "plural-artigos", "title": "Plural do substantivo e do artigo", "type": "fill-in", "level": "A1", "prio": "P2", "sheets": 1 },
+      { "slug": "artigos-contraidos", "title": "Artigo com preposição (do, da, num, numa, pelo)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "genero-es-pt", "title": "Género diferente do espanhol (o leite, a ponte, o sangue)", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "artigo-nomes", "title": "Artigo com nomes próprios e possessivos", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "feminino", "title": "Feminino de profissões (professora, atriz, poetisa)", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "diminutivos", "title": "Diminutivos e aumentativos (-inho, -zinho, -ão)", "type": "fill-in", "level": "B1", "prio": "P3", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "adjetivos",
+    "category": "Adjectives",
+    "tag": "popular",
+    "desc": "Gender and number agreement, comparatives, superlatives (-íssimo), irregular forms and ser vs estar with adjectives.",
+    "topics": [
+      { "slug": "concordancia", "title": "Concordância de género e número", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "concordancia-mc", "title": "Escolher a forma correta do adjetivo", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "antonimos", "title": "Antónimos frequentes", "type": "multiple-choice", "level": "A1", "prio": "P2", "sheets": 1 },
+      { "slug": "comparativo", "title": "Comparativo", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "superlativo", "title": "Superlativo relativo e absoluto (-íssimo)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "comp-sup", "title": "Comparativo e superlativo", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "comp-irregulares", "title": "Comparativos irregulares (melhor, pior, maior, menor)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "ser-estar-adj", "title": "Adjetivos com ser ou estar e mudança de sentido", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "posicao", "title": "Posição do adjetivo e mudança de sentido", "type": "multiple-choice", "level": "B1", "prio": "P3", "sheets": 1 },
+      { "slug": "nacionalidades", "title": "Nacionalidades e gentílicos", "type": "fill-in", "level": "A1", "prio": "P2", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "numeros",
+    "category": "Numbers, Time and Dates",
+    "tag": "beginners",
+    "desc": "Cardinal numbers (um/uma, dois/duas), telling time, gendered hundreds (duzentas), ordinals, months and dates.",
+    "topics": [
+      { "slug": "0-20", "title": "Números de 0 a 20", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "1-100", "title": "Números de 1 a 100", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "compreensao", "title": "Compreensão de números", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "horas", "title": "As horas (são duas e meia)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "centenas", "title": "Centenas com género e milhares (duzentas, mil)", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "ordinais", "title": "Números ordinais", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "datas", "title": "Datas, dias e meses", "type": "fill-in", "level": "A1", "prio": "P2", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "pronomes",
+    "category": "Pronouns and Determiners",
+    "tag": "beginners",
+    "desc": "Possessives, demonstratives and contractions (nisto, daquele), interrogatives, quantifiers (muito/muitos) and relatives.",
+    "topics": [
+      { "slug": "possessivos", "title": "Possessivos (meu, teu, seu, nosso)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "demonstrativos", "title": "Demonstrativos (este, esse, aquele; isto, isso, aquilo)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "contracoes-dem", "title": "Contrações com demonstrativos (nisto, daquele, nessa)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "interrogativos", "title": "Interrogativos (qual, quais, que, quem, quanto)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "quantificadores", "title": "Quantificadores (muito/muitos, pouco, bastante, demasiado)", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "indefinidos", "title": "Indefinidos (algum, nenhum, tudo, nada, ninguém)", "type": "multiple-choice", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "relativos", "title": "Pronomes relativos (que, quem, onde, cujo, o qual)", "type": "multiple-choice", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "reflexivos-pron", "title": "Pronomes reflexivos (me, te, se, nos)", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "adverbios",
+    "category": "Adverbs",
+    "tag": "popular",
+    "desc": "Place adverbs (aqui, aí, ali, cá, lá), time (já, ainda), manner (-mente), frequency and affirmation/negation.",
+    "topics": [
+      { "slug": "lugar", "title": "Advérbios de lugar (aqui, aí, ali, cá, lá)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "tempo", "title": "Advérbios de tempo (já, ainda, nunca, sempre, agora)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "modo", "title": "Advérbios de modo e em -mente", "type": "multiple-choice", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "frequencia", "title": "Frequência (às vezes, muitas vezes, raramente)", "type": "multiple-choice", "level": "A1", "prio": "P2", "sheets": 1 },
+      { "slug": "afirmacao", "title": "Afirmação e negação (sim, não, também, tampouco)", "type": "multiple-choice", "level": "A1", "prio": "P2", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "preposicoes",
+    "category": "Prepositions and Contractions",
+    "tag": "popular",
+    "desc": "Mandatory contractions (no, na, do, da, ao, à, pelo), por vs para, movement vs location (em/a/para) and time expressions.",
+    "topics": [
+      { "slug": "a-para", "title": "A ou para?", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "por-para", "title": "Por ou para?", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "em-a-para", "title": "Em, a ou para (lugar vs destino)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 2 },
+      { "slug": "contracoes", "title": "Contrações obrigatórias (no, na, do, da, ao, à, pelo)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 2 },
+      { "slug": "lugar-prep", "title": "Preposições de lugar (em cima de, debaixo de, ao lado de)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "ha-desde", "title": "Há, desde, faz, a + tempo", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "de-desde-em", "title": "De, desde ou em?", "type": "multiple-choice", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "tempo-prep", "title": "Preposições de tempo (a, em, de, desde, durante, até)", "type": "multiple-choice", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "com-sem", "title": "Com, sem, contra, sobre, entre", "type": "multiple-choice", "level": "A1", "prio": "P2", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "conjuncoes",
+    "category": "Conjunctions",
+    "tag": "popular",
+    "desc": "Coordinating and subordinating conjunctions, quando/se/enquanto, porque/porquê/por que and triggers of conjuntivo.",
+    "topics": [
+      { "slug": "coordenativas", "title": "Conjunções coordenativas (e, mas, ou, porém, pois)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "que-porque", "title": "Que ou porque?", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "quando-se", "title": "Quando, se ou enquanto?", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "conj-conjuntivo", "title": "Conjunções com conjuntivo (para que, embora, caso, antes que)", "type": "multiple-choice", "level": "B1", "prio": "P1", "sheets": 1 },
+      { "slug": "porque", "title": "Porque, porquê, por que, por quê", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "subordinativas", "title": "Conjunções subordinativas", "type": "multiple-choice", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "se-que", "title": "Se ou que?", "type": "multiple-choice", "level": "A2", "prio": "P2", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "frases",
+    "category": "Sentence Structure",
+    "tag": "beginners",
+    "desc": "Negation, questions and short verb answers in PT-PT, confusing pairs (há/a, mas/mais, tem/têm), conditionals and reported speech.",
+    "topics": [
+      { "slug": "negacao", "title": "Negação (não, nunca, nem, nenhum, dupla negação)", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "perguntas", "title": "Palavras interrogativas", "type": "multiple-choice", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "confusoes", "title": "Palavras que se confundem (há/a, mas/mais, tem/têm, onde/aonde)", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "respostas", "title": "Responder a perguntas (sim, não e repetição do verbo)", "type": "multiple-choice", "level": "A1", "prio": "P2", "sheets": 1 },
+      { "slug": "singular-plural", "title": "Transformação de singular para plural", "type": "fill-in", "level": "A1", "prio": "P2", "sheets": 1 },
+      { "slug": "subordinadas", "title": "Orações subordinadas", "type": "multiple-choice", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "relativas", "title": "Orações relativas", "type": "multiple-choice", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "condicionais", "title": "Orações condicionais (se + indicativo, imperfeito ou futuro)", "type": "multiple-choice", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "discurso-indireto", "title": "Discurso indireto", "type": "multiple-choice", "level": "B2", "prio": "P3", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "passiva",
+    "category": "Passive Voice and Impersonal",
+    "tag": "popular",
+    "desc": "Passive with se (vendem-se casas), passive with ser and estar, agent (por, pelo, pela) and impersonal structures.",
+    "topics": [
+      { "slug": "passiva-se", "title": "Passiva com se (vendem-se casas)", "type": "fill-in", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "passiva-presente", "title": "Passiva com ser no presente", "type": "fill-in", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "passiva-estado", "title": "Estar + particípio (estado resultante)", "type": "fill-in", "level": "A2", "prio": "P2", "sheets": 1 },
+      { "slug": "impessoal", "title": "Impessoal com se e 3.ª pessoa do plural", "type": "multiple-choice", "level": "B1", "prio": "P2", "sheets": 1 },
+      { "slug": "passiva-perfeito", "title": "Passiva no pretérito perfeito", "type": "fill-in", "level": "B1", "prio": "P3", "sheets": 1 },
+      { "slug": "passiva-futuro", "title": "Passiva no futuro", "type": "fill-in", "level": "B1", "prio": "P3", "sheets": 1 },
+      { "slug": "agente", "title": "Agente da passiva (por, pelo, pela)", "type": "multiple-choice", "level": "B1", "prio": "P3", "sheets": 1 },
+      { "slug": "passiva-composta", "title": "Passiva composta (foi feito, tinha sido feito)", "type": "fill-in", "level": "B2", "prio": "P3", "sheets": 1 }
+    ]
+  },
+  {
+    "slug": "falsos-amigos",
+    "category": "False Friends and ES-PT Contrasts",
+    "tag": "popular",
+    "desc": "False friends (esquisito, taça, vaso, propina, embaraçada), ES-PT spelling shifts and common Spanish-speaker traps.",
+    "topics": [
+      { "slug": "falsos-amigos", "title": "Falsos amigos (esquisito, largo, taça, vaso, escritório)", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 2 },
+      { "slug": "es-pt-ortografia", "title": "Ortografia ES → PT (ll→lh, ñ→nh, -ción→-ção, -dad→-dade)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "palavras-diferentes", "title": "Palavras comuns que mudam (agora, muito, queijo, janela)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "erros-tipicos", "title": "Erros típicos de hispanohablantes: qual é a correta?", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 2 }
+    ]
+  },
+  {
+    "slug": "ortografia",
+    "category": "Spelling, Accents and Pronunciation",
+    "tag": "beginners",
+    "desc": "Portuguese accents (agudo, circunflexo, grave, til), nasal vowels, homophones (pode/pôde), confusing letters and hyphens.",
+    "topics": [
+      { "slug": "acentos", "title": "Acentos gráficos (agudo, circunflexo, grave, til)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "nasais", "title": "Vogais nasais e til (ão, ães, ões, em)", "type": "fill-in", "level": "A1", "prio": "P1", "sheets": 1 },
+      { "slug": "homofonos", "title": "Homófonos (pode/pôde, por/pôr, e/é)", "type": "multiple-choice", "level": "A2", "prio": "P1", "sheets": 1 },
+      { "slug": "letras", "title": "Letras que confundem (ç, lh, nh, ss, x, s/z)", "type": "fill-in", "level": "A1", "prio": "P2", "sheets": 1 },
+      { "slug": "hifen", "title": "Hífen segundo o Acordo de 1990 (ex-, anti-, clíticos)", "type": "multiple-choice", "level": "B1", "prio": "P3", "sheets": 1 },
+      { "slug": "acordo", "title": "Grafias de PT-PT após o Acordo (facto, projeto, ação)", "type": "multiple-choice", "level": "B1", "prio": "P3", "sheets": 1 }
+    ]
+  }
+]

@@ -1,0 +1,1913 @@
+{
+  "category": "False Friends and ES-PT Contrasts",
+  "slug": "falsos-amigos",
+  "topics": [
+    {
+      "title": "Falsos amigos (esquisito, largo, taça, vaso, escritório)",
+      "slug": "falsos-amigos",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Falsos amigos do quotidiano",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Quero beber um chá numa ___ bem quente.",
+              "options": [
+                {
+                  "options": [
+                    "taça",
+                    "chávena",
+                    "vaso",
+                    "copo"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "chávena"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT la taza de café/té es «chávena». «Taça» significa copa/trofeo o cuenco."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Comprei flores frescas e coloquei-as num ___ com água.",
+              "options": [
+                {
+                  "options": [
+                    "copo",
+                    "vaso",
+                    "escritório",
+                    "prato"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "vaso"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Vaso» es florero/maceta; el vaso para beber es «copo»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "O meu irmão trabalha num ___ no centro do Porto.",
+              "options": [
+                {
+                  "options": [
+                    "oficina",
+                    "escritório",
+                    "propina",
+                    "loja"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "escritório"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Escritório» es oficina/despacho; «oficina» significa taller mecánico."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Levei o carro avariado à ___ porque fazia um barulho estranho.",
+              "options": [
+                {
+                  "options": [
+                    "oficina",
+                    "escritório",
+                    "escola",
+                    "farmácia"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "oficina"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Oficina» es el taller de reparaciones (mecánico, etc.)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Este prato tem um sabor um pouco ___: não sei se gosto.",
+              "options": [
+                {
+                  "options": [
+                    "esquisito",
+                    "delicioso",
+                    "largo",
+                    "comprido"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "esquisito"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Esquisito» en portugués significa raro o extraño (¡no exquisito!)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Esta camisola fica-me muito ___ nos ombros; preciso de um tamanho mais pequeno.",
+              "options": [
+                {
+                  "options": [
+                    "comprida",
+                    "larga",
+                    "estreita",
+                    "curta"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "larga"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Largo» significa ancho/holgado; largo de longitud es «comprido»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Fiquei muito ___ quando percebi que tinha o nome dele errado.",
+              "options": [
+                {
+                  "options": [
+                    "embaraçada",
+                    "grávida",
+                    "acordada",
+                    "esquisita"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "embaraçada"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Embaraçada» significa avergonzada/incómoda; embarazada es «grávida»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Hoje ao jantar comemos ___ grelhado com batatas a murro.",
+              "options": [
+                {
+                  "options": [
+                    "pó",
+                    "polvo",
+                    "sal",
+                    "cena"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "polvo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Polvo» es pulpo; el polvo del suelo es «pó» (o poeira)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "No restaurante japonês, todos os pratos são preparados com ___ fresco.",
+              "options": [
+                {
+                  "options": [
+                    "pó",
+                    "peixe",
+                    "vaso",
+                    "taça"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "peixe"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Todos os meses tenho de pagar a ___ da universidade.",
+              "options": [
+                {
+                  "options": [
+                    "propina",
+                    "gorjeta",
+                    "conta",
+                    "cadeira"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "propina"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT «propina» es la matrícula/tasa universitaria; la propina del camarero es «gorjeta»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Aquela ___ do filme fez toda a sala rir às gargalhadas.",
+              "options": [
+                {
+                  "options": [
+                    "janta",
+                    "cena",
+                    "chávena",
+                    "mala"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "cena"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Cena» es escena (o asunto en lenguaje coloquial); cenar es «jantar»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O filme foi tão ___ que durou quase três horas.",
+              "options": [
+                {
+                  "options": [
+                    "largo",
+                    "comprido",
+                    "estreito",
+                    "esquisito"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "comprido"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Comprido» es largo (duración o longitud); «largo» es ancho."
+            }
+          ]
+        },
+        {
+          "title": "Sheet 2: Mais falsos amigos do dia a dia",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Todos os dias ___ às sete da manhã para ir trabalhar.",
+              "options": [
+                {
+                  "options": [
+                    "acordo",
+                    "lembro-me",
+                    "desperto",
+                    "reparo"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "acordo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Acordar» significa despertarse (acordarse de algo es «lembrar-se»)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "A sopa está muito ___; puseste sal a mais quando a fizeste.",
+              "options": [
+                {
+                  "options": [
+                    "salada",
+                    "salgada",
+                    "doce",
+                    "azeda"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "salgada"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Salada» significa ensalada; algo con mucha sal es «salgada / salgado»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Podes esperar por mim ao pé do ___ do café enquanto pago a conta?",
+              "options": [
+                {
+                  "options": [
+                    "varanda",
+                    "balcão",
+                    "terraço",
+                    "telhado"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "balcão"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Balcão» es el mostrador o barra; el balcón de una casa es «varanda»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Para o almoço pedi bife com batatas fritas e, de ___, um pudim flan.",
+              "options": [
+                {
+                  "options": [
+                    "sobremesa",
+                    "sobretudo",
+                    "entrada",
+                    "menta"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "sobremesa"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Sobremesa» significa postre (no la charla después de comer)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O ___ do computador deixou de funcionar; preciso de comprar outro.",
+              "options": [
+                {
+                  "options": [
+                    "bocado",
+                    "rato",
+                    "momento",
+                    "teclado"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "rato"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Rato» es ratón (animal o de ordenador en PT-PT); un rato de tiempo es «um bocado»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Escrevi o texto a lápis e agora preciso de uma ___ para apagar este erro.",
+              "options": [
+                {
+                  "options": [
+                    "bêbada",
+                    "borracha",
+                    "vassoura",
+                    "pasta"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "borracha"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Borracha» es goma de borrar o caucho; borracha (ebria) es «bêbada»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Não te esqueças de ___ a janela antes de saíres de casa.",
+              "options": [
+                {
+                  "options": [
+                    "datar",
+                    "fechar",
+                    "cerrar",
+                    "tapar"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "fechar"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Fechar» significa cerrar (poner fecha a un documento es «datar»)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Comi uma sandes de queijo e ___ curado ao lanche.",
+              "options": [
+                {
+                  "options": [
+                    "suposto",
+                    "presunto",
+                    "fiambre",
+                    "bife"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "presunto"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, «presunto» es jamón serrano/ibérico (el jamón cocido/york es «fiambre», y presunto sospechoso es «suposto»)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O comediante contou uma história muito ___ e todos riram.",
+              "options": [
+                {
+                  "options": [
+                    "oleada",
+                    "engraçada",
+                    "esquisita",
+                    "comprida"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "engraçada"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Engraçado» significa gracioso o divertido (engrasado es «oleado / lubrificado»)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Traz um ___ de água fresca da cozinha, por favor.",
+              "options": [
+                {
+                  "options": [
+                    "vaso",
+                    "copo",
+                    "floco",
+                    "prato"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "copo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Copo» es vaso para beber; «vaso» es jarrón o maceta."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "À noite tenho de levar o saco do ___ ao contentor da rua.",
+              "options": [
+                {
+                  "options": [
+                    "lixa",
+                    "lixo",
+                    "massa",
+                    "poeira"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "lixo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Lixo» es basura (la lija es «lixa»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Guardei todos os contratos importantes dentro desta ___ azul.",
+              "options": [
+                {
+                  "options": [
+                    "massa",
+                    "pasta",
+                    "capa",
+                    "mala"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "pasta"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Pasta» es carpeta o maletín (la pasta italiana es «massa»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Posso ___ estas calças no provador para ver se me servem?",
+              "options": [
+                {
+                  "options": [
+                    "provar",
+                    "experimentar",
+                    "tentar",
+                    "tocar"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "experimentar"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Experimentar» significa probar ropa o probar algo nuevo («provar» se usa más para comida o demostrar)."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Qual é o teu nome próprio e o teu ___?",
+              "options": [
+                {
+                  "options": [
+                    "alcunha",
+                    "apelido",
+                    "nomeado",
+                    "assinatura"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "apelido"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, «apelido» es apellido (en Brasil suele decirse «sobrenome» y «apelido» es apodo; en PT-PT apodo es «alcunha»)."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los «falsos amigos» son palabras que se escriben o suenan casi igual que en español, pero tienen un significado distinto en portugués.",
+        "points": [
+          "esquisito = raro/extraño (delicioso = delicioso); largo = ancho (largo = comprido); vaso = jarrón/maceta (vaso = copo).",
+          "escritório = oficina/despacho (oficina = taller); propina = matrícula universitaria en PT-PT (propina = gorjeta); embaraçada = avergonzada (embarazada = grávida)."
+        ],
+        "table": {
+          "headers": [
+            "Português",
+            "Significado real",
+            "Como se diz em PT"
+          ],
+          "rows": [
+            [
+              "esquisito / largo",
+              "raro / ancho",
+              "delicioso / comprido"
+            ],
+            [
+              "vaso / taça",
+              "jarrón / copa o trofeo",
+              "copo / chávena (taza)"
+            ],
+            [
+              "escritório / oficina",
+              "oficina / taller",
+              "oficina = escritório"
+            ],
+            [
+              "acordar / fechar / lixo",
+              "despertar / cerrar / basura",
+              "lembrar-se / datar / lixa"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Deixei o copo em cima da mesa do escritório.",
+            "es": "Dejé el vaso encima de la mesa de la oficina."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Ortografia ES → PT (ll→lh, ñ→nh, -ción→-ção, -dad→-dade)",
+      "slug": "es-pt-ortografia",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Correspondências regulares do espanhol para o português",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "A minha ___ mais nova chama-se Inês e tem dez anos.",
+              "hints": [
+                "hija (j → lh)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "filha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Muchos grupos «j» del español (hija, ojo, hoja) corresponden a «lh» en portugués: «filha»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "O meu país vizinho de língua castelhana é ___.",
+              "hints": [
+                "España (ñ → nh)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Espanha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "La «ñ» española se escribe siempre «nh» en portugués."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Lisboa é uma ___ muito luminosa junto ao rio Tejo.",
+              "hints": [
+                "ciudad (-dad → -dade)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cidade"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "La terminación española «-dad» pasa a «-dade» (siempre femenino): «cidade»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Esta ___ do concerto foi escrita no século XVIII.",
+              "hints": [
+                "canción (-ción → -ção)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "canção"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "La terminación española «-ción» pasa a «-ção» (femenino): «canção»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Para fazer o bolo, preciso de duas colheres de ___.",
+              "hints": [
+                "harina (h- → Ø, -n- → Ø)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "farinha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Harina» en portugués conserva la f- latina y cambia -n- por -nh-: «farinha»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Todas as ___ acordo às sete horas para ir correr.",
+              "hints": [
+                "mañanas (ñ → nh)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "manhãs"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Mañana» → «manhã» (plural «manhãs»)."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A ___ entre os dois irmãos é muito forte.",
+              "hints": [
+                "amistad (-tad → -zade)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "amizade"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Amistad» en portugués es «amizade»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Tenho de procurar a ___ do carro porque não a encontro.",
+              "hints": [
+                "llave (ll- → ch-)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "chave"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "La «ll-» inicial española suele corresponder a «ch-» en portugués: llave → «chave» (lluvia → chuva)."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Na aula de hoje aprendemos muita ___ sobre a história do país.",
+              "hints": [
+                "información (-ción → -ção)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "informação"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Información» → «informação»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Este restaurante tem muita ___ de peixe fresco.",
+              "hints": [
+                "variedad (-dad → -dade)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "variedade"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Variedad» → «variedade»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O céu está cinzento; parece que vem aí muita ___.",
+              "hints": [
+                "lluvia (ll- → ch-)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "chuva"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Lluvia» → «chuva»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "É uma questão de ___ pública, não podemos ignorar o problema.",
+              "hints": [
+                "seguridad (-dad → -ança)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "segurança"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "¡Cuidado! «Seguridad» en portugués es «segurança» (no *seguridade en uso general)."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Vou preparar uma ___ quente para o jantar de hoje.",
+              "hints": [
+                "sopa / cebolla (ll → l)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cebola"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués no existe la «ll»; «cebolla» se escribe con una sola l: «cebola»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A ___ do edifício antigo demorou quase dois anos.",
+              "hints": [
+                "construcción (-cción → -ção)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "construção"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Tras el Acordo Ortográfico, se pierde la c muda: «construção» (no *construcção)."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Muchas palabras españolas pasan al portugués mediante correspondencias ortográficas muy regulares.",
+        "points": [
+          "ñ → nh (España → Espanha, mañana → manhã); j/li española → lh (hija → filha, hoja → folha); ll- inicial → ch- (llave → chave, lluvia → chuva).",
+          "-ción → -ção (canción → canção); -dad → -dade (ciudad → cidade); f- latina conservada (harina → farinha)."
+        ],
+        "table": {
+          "headers": [
+            "Espanhol",
+            "Português",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "ñ",
+              "nh",
+              "Espanha, manhã, banho"
+            ],
+            [
+              "-ción / -sión",
+              "-ção / -são",
+              "canção, informação, decisão"
+            ],
+            [
+              "-dad / -tad",
+              "-dade / -zade",
+              "cidade, variedade, amizade"
+            ],
+            [
+              "ll- inicial",
+              "ch-",
+              "chave (llave), chuva (lluvia)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A chuva chegou à cidade de manhã.",
+            "es": "La lluvia llegó a la ciudad por la mañana."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Palavras comuns que mudam (agora, muito, queijo, janela)",
+      "slug": "palavras-diferentes",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Vocabulário básico distinto do espanhol",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Não posso falar contigo ___ porque estou numa reunião.",
+              "hints": [
+                "ahora"
+              ],
+              "blanks": 1,
+              "answers": [
+                "agora"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Ahora» en portugués se escribe sin h y con g: «agora»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Gosto ___ de viajar de comboio pelo norte de Portugal.",
+              "hints": [
+                "mucho"
+              ],
+              "blanks": 1,
+              "answers": [
+                "muito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Mucho» → «muito»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Comemos pão fresco com ___ da Serra da Estrela.",
+              "hints": [
+                "queso"
+              ],
+              "blanks": 1,
+              "answers": [
+                "queijo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Queso» → «queijo»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Abre a ___ do quarto para entrar ar fresco, por favor.",
+              "hints": [
+                "ventana"
+              ],
+              "blanks": 1,
+              "answers": [
+                "janela"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Ventana» en portugués es «janela»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Tenho de comprar uma ___ nova para escrever na aula.",
+              "hints": [
+                "bolígrafo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "caneta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Bolígrafo» en portugués es «caneta» (y «esferográfica»)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O meu ___ está sem bateria; preciso do carregador.",
+              "hints": [
+                "móvil (PT-PT)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "telemóvel"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el teléfono móvil se llama «telemóvel» (en PT-BR, «celular»)."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Onde fica a ___ mais próxima? Preciso de lavar as mãos.",
+              "hints": [
+                "baño / aseo (PT-PT)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "casa de banho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el cuarto de baño es «casa de banho» (en PT-BR, «banheiro»)."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "De manhã tomo sempre o ___ antes de sair de casa.",
+              "hints": [
+                "desayuno (PT-PT)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pequeno-almoço"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el desayuno es «pequeno-almoço» (en PT-BR, «café da manhã»)."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Apanho o ___ número 728 todos os dias para ir para o escritório.",
+              "hints": [
+                "autobús (PT-PT)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "autocarro"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el autobús es «autocarro» (en PT-BR, «ônibus»)."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Esta ___ de madeira dá acesso à cozinha e ao jardim.",
+              "hints": [
+                "puerta"
+              ],
+              "blanks": 1,
+              "answers": [
+                "porta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El diptongo español «ue» no existe en portugués: puerta → «porta»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "A comida portuguesa é ___ saborosa e variada.",
+              "hints": [
+                "muy"
+              ],
+              "blanks": 1,
+              "answers": [
+                "muito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués no existe *muy; tanto «muy» como «mucho» se dicen «muito»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Vou ao supermercado comprar uma garrafa de ___ de oliva.",
+              "hints": [
+                "aceite"
+              ],
+              "blanks": 1,
+              "answers": [
+                "azeite"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Aceite de oliva» → «azeite» (con z y sin d)."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O ___ de Lisboa para Coimbra demora cerca de duas horas.",
+              "hints": [
+                "tren (PT-PT)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "comboio"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el tren es «comboio» (en PT-BR, «trem»)."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Não gosto de tomar café sem ___.",
+              "hints": [
+                "azúcar"
+              ],
+              "blanks": 1,
+              "answers": [
+                "açúcar"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Azúcar» en portugués se escribe con ç: «açúcar»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Vocabulario cotidiano muy frecuente que cambia de forma o de palabra entre el español y el portugués europeo (PT-PT).",
+        "points": [
+          "Vocabulario general: agora (ahora), muito (muy/mucho), queijo (queso), janela (ventana), caneta (bolígrafo), azeite (aceite), açúcar (azúcar).",
+          "Léxico propio de PT-PT: telemóvel (móvil), comboio (tren), autocarro (autobús), pequeno-almoço (desayuno), casa de banho (baño)."
+        ],
+        "table": {
+          "headers": [
+            "Espanhol",
+            "Português (PT-PT)"
+          ],
+          "rows": [
+            [
+              "ahora / mucho / muy",
+              "agora / muito / muito"
+            ],
+            [
+              "queso / ventana / bolígrafo",
+              "queijo / janela / caneta"
+            ],
+            [
+              "móvil / tren / autobús",
+              "telemóvel / comboio / autocarro"
+            ],
+            [
+              "desayuno / cuarto de baño",
+              "pequeno-almoço / casa de banho"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Tomo o pequeno-almoço antes de apanhar o comboio.",
+            "es": "Tomo el desayuno antes de coger el tren."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Erros típicos de hispanohablantes: qual é a correta?",
+      "slug": "erros-tipicos",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Portuñol vs português real (I)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Eu ___ música portuguesa.",
+              "options": [
+                {
+                  "options": [
+                    "gosto de",
+                    "gosto",
+                    "me gusta",
+                    "gosto a"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "gosto de"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El verbo «gostar» exige siempre la preposición «de» y el sujeto es la persona que siente el gusto."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Eu ___ muito cansado hoje depois da viagem.",
+              "options": [
+                {
+                  "options": [
+                    "sou",
+                    "estou",
+                    "fico",
+                    "tenho"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "estou"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Estado físico temporal: «estar cansado» (nunca *sou cansado)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Deixei os livros todos ___ carro.",
+              "options": [
+                {
+                  "options": [
+                    "em o",
+                    "no",
+                    "ao",
+                    "en o"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "no"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Em + o» se contrae obligatoriamente en «no»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Comprei ___ na padaria para o pequeno-almoço.",
+              "options": [
+                {
+                  "options": [
+                    "dois pãos",
+                    "dois pães",
+                    "duas pães",
+                    "dos pães"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "dois pães"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El plural de «pão» es irregular: «pães» (y «dois» es masculino)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Eu ___ há muitos anos.",
+              "options": [
+                {
+                  "options": [
+                    "sei o João",
+                    "conheço o João",
+                    "sei ao João",
+                    "conheço ao João"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "conheço o João"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Para personas se usa «conhecer» (sin «a» personal delante del objeto directo)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "A tua irmã é ___ e simpática.",
+              "options": [
+                {
+                  "options": [
+                    "muitos bonita",
+                    "muito bonita",
+                    "muita bonita",
+                    "muy bonita"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "muito bonita"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El adverbio «muito» delante de adjetivos es invariable («muito bonita», no *muitos ni *muita)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Já é uma da tarde e ___ fome; vamos almoçar?",
+              "options": [
+                {
+                  "options": [
+                    "estou com muita",
+                    "sou com muita",
+                    "tenho muitos",
+                    "estou muito"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "estou com muita"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En portugués las sensaciones físicas se expresan habitualmente con «estar com + substantivo» («estou com muita fome»)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ está no frigorífico ao lado do sumo.",
+              "options": [
+                {
+                  "options": [
+                    "O leite",
+                    "A leite",
+                    "Os leite",
+                    "As leite"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "O leite"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Leite» es masculino en portugués («o leite»)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "___ 25 de Abril em Lisboa é muito comprida.",
+              "options": [
+                {
+                  "options": [
+                    "A ponte",
+                    "O ponte",
+                    "O puente",
+                    "A puente"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "A ponte"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Ponte» es femenino en portugués: «a ponte»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Ele foi ___ esta manhã para fazer análises.",
+              "options": [
+                {
+                  "options": [
+                    "no médico",
+                    "ao médico",
+                    "a o médico",
+                    "en o médico"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "ao médico"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con «ir» en PT-PT se usa «a + o = ao»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Quando eu ___ a Lisboa no próximo mês, visito o museu.",
+              "options": [
+                {
+                  "options": [
+                    "vou",
+                    "for",
+                    "irei",
+                    "ir"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "for"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Tras «quando» con valor de futuro, el portugués exige conjuntivo futuro («quando eu for»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ de comboio até ao Porto foi muito tranquila.",
+              "options": [
+                {
+                  "options": [
+                    "A viagem",
+                    "O viagem",
+                    "A viajem",
+                    "O viajem"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "A viagem"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Las palabras en «-agem» son femeninas en portugués y se escriben con g: «a viagem»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Não ___ na rua a esta hora da noite.",
+              "options": [
+                {
+                  "options": [
+                    "vi a ninguém",
+                    "vi ninguém",
+                    "vi alguém",
+                    "olhei a ninguém"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "vi ninguém"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En portugués no se usa «a» delante del objeto directo de persona («não vi ninguém»)."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Neste momento ___ português todos os dias.",
+              "options": [
+                {
+                  "options": [
+                    "estou aprendendo",
+                    "estou a aprender",
+                    "estou a aprendendo",
+                    "sou a aprender"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "estou a aprender"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT la acción en curso se forma con «estar a + infinitivo» («estou a aprender»)."
+            }
+          ]
+        },
+        {
+          "title": "Sheet 2: Portuñol vs português real (II)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Tenho ___ e uma irmã mais nova.",
+              "options": [
+                {
+                  "options": [
+                    "dois irmãos",
+                    "duas irmãos",
+                    "dois irmãs",
+                    "dos irmãos"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "dois irmãos"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Dois» (masculino) / «duas» (femenino)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Obrigado ___ que me deste ontem!",
+              "options": [
+                {
+                  "options": [
+                    "por a ajuda",
+                    "pela ajuda",
+                    "para a ajuda",
+                    "de a ajuda"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "pela ajuda"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Por + a» se contrae obligatoriamente en «pela»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Ontem ___ em casa todo o dia a descansar.",
+              "options": [
+                {
+                  "options": [
+                    "estive",
+                    "estuve",
+                    "esteve",
+                    "estava sido"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "estive"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "1.ª persona del pretérito perfeito de «estar» es «estive» (no *estuve)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "O meu pai trabalha ___ de arquitetura no centro.",
+              "options": [
+                {
+                  "options": [
+                    "no escritório",
+                    "na oficina",
+                    "em o escritório",
+                    "ao escritório"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "no escritório"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Oficina (despacho) en portugués es «escritório» («oficina» es taller mecánico)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "___ favorita da minha mãe é o azul.",
+              "options": [
+                {
+                  "options": [
+                    "A cor",
+                    "O cor",
+                    "A color",
+                    "O color"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "A cor"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Cor» (color) es femenino en portugués: «a cor»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Amanhã ___ muito para passar no exame.",
+              "options": [
+                {
+                  "options": [
+                    "vou estudar",
+                    "vou a estudar",
+                    "irei a estudar",
+                    "vou estudando"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "vou estudar"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El futuro próximo con «ir + infinitivo» nunca lleva «a» en medio («vou estudar», no *vou a estudar)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ e sou de Madrid.",
+              "options": [
+                {
+                  "options": [
+                    "Chamo-me Carlos y",
+                    "Chamo-me Carlos e",
+                    "Me chamo Carlos e",
+                    "Chamo-me Carlos é"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "Chamo-me Carlos e"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En portugués «y» se escribe «e» (sin tilde), y en PT-PT inicio de frase lleva énclisis: «Chamo-me»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Gosto muito ___ pessoas deste bairro.",
+              "options": [
+                {
+                  "options": [
+                    "das",
+                    "de as",
+                    "às",
+                    "as"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "das"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Gostar de + as» se contrae obligatoriamente en «das»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Não tenho nenhum dinheiro ___ neste momento.",
+              "options": [
+                {
+                  "options": [
+                    "comigo",
+                    "com mim",
+                    "conmigo",
+                    "a mim"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "comigo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Com + mim» siempre se contrae en «comigo»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Chegámos ___ mesmo a tempo de apanhar o comboio.",
+              "options": [
+                {
+                  "options": [
+                    "à estação",
+                    "na estação",
+                    "a a estação",
+                    "em a estação"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "à estação"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Chegar a + a» = «chegar à»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Eu ___ gosto de acordar cedo aos fins de semana.",
+              "options": [
+                {
+                  "options": [
+                    "também não",
+                    "não também",
+                    "tampouco não",
+                    "nem também"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "também não"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En portugués «tampoco» se expresa normalmente con «também não»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ é vermelho e circula pelas veias.",
+              "options": [
+                {
+                  "options": [
+                    "O sangue",
+                    "A sangue",
+                    "O sangui",
+                    "A sangui"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "O sangue"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Sangue» es masculino en portugués: «o sangue»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Vou pedir um café ___ bem quente.",
+              "options": [
+                {
+                  "options": [
+                    "com leite",
+                    "con leite",
+                    "com a leite",
+                    "con leche"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "com leite"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Com» termina en -m (no *con) y «leite» es masculino."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Já ___ os trabalhos de casa para amanhã?",
+              "options": [
+                {
+                  "options": [
+                    "fizeste",
+                    "fazeste",
+                    "hiciste",
+                    "faziste"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "fizeste"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "2.ª persona singular de «fazer» en pretérito perfeito es «fizeste»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Recopilación de los errores de «portuñol» más comunes en hispanohablantes para aprender a evitarlos desde el primer día.",
+        "points": [
+          "Verbos y preposiciones: «Eu gosto de música» (no *gosto música); «Cheguei ao aeroporto» (no *no aeroporto); «Vou estudar» (no *vou a estudar).",
+          "Género y concordancia: «o leite», «o sangue», «a ponte», «a viagem», «a cor», «ela é muito bonita» (invariable), «dois pães»."
+        ],
+        "table": {
+          "headers": [
+            "Erro comum (portuñol)",
+            "Forma correta em PT-PT"
+          ],
+          "rows": [
+            [
+              "*Eu sou cansado / *gosto música",
+              "Eu estou cansado / Eu gosto de música"
+            ],
+            [
+              "*em o carro / *dois pãos",
+              "no carro / dois pães"
+            ],
+            [
+              "*Eu sei ao João / *a leite",
+              "Eu conheço o João / o leite"
+            ],
+            [
+              "*Quando eu vou (futuro)",
+              "Quando eu for (conjuntivo futuro)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Estou com muita fome; vou pedir dois pães.",
+            "es": "Tengo mucha hambre; voy a pedir dos panes."
+          }
+        ]
+      }
+    }
+  ]
+}

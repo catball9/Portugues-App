@@ -1,0 +1,2470 @@
+{
+  "category": "Passive Voice and Impersonal",
+  "slug": "passiva",
+  "topics": [
+    {
+      "title": "Passiva com se (vendem-se casas)",
+      "slug": "passiva-se",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Passiva sintética (singular e plural)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "___ casas antigas no centro histórico da cidade.",
+              "hints": [
+                "vender + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Vendem-se"
+              ],
+              "alternatives": [
+                [
+                  "vendem-se"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En la pasiva con «se», el verbo concuerda con el sujeto paciente («casas», plural): «Vendem-se casas»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "___ um apartamento com dois quartos perto do metro.",
+              "hints": [
+                "arrendar + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Arrenda-se"
+              ],
+              "alternatives": [
+                [
+                  "arrenda-se"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con sujeto singular («um apartamento»), el verbo va en singular: «Arrenda-se»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Neste restaurante ___ pratos típicos do Alentejo todos os dias.",
+              "hints": [
+                "servir + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "servem-se"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Sujeto plural («pratos típicos»): «servem-se» (en PT-PT con énclisis por defecto)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Aqui não ___ bebidas alcoólicas a menores de dezoito anos.",
+              "hints": [
+                "vender + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "se vendem"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "La negación «não» atrae al pronombre «se» antes del verbo (próclisis): «não se vendem»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "___ explicações de Matemática e Física para o ensino secundário.",
+              "hints": [
+                "dar + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Dão-se"
+              ],
+              "alternatives": [
+                [
+                  "dão-se"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Explicações» es plural, por lo que el verbo va en 3.ª persona plural: «Dão-se»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Naquela loja ___ roupa de criança a preços muito baixos.",
+              "hints": [
+                "comprar + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "compra-se"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Roupa» es singular: «compra-se»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "No verão ___ muitos gelados nesta praça.",
+              "hints": [
+                "comer + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "comem-se"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Muitos gelados» (plural) exige verbo en plural: «comem-se»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "___ um empregado de mesa com experiência para trabalhar aos fins de semana.",
+              "hints": [
+                "procurar + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Procura-se"
+              ],
+              "alternatives": [
+                [
+                  "procura-se"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Anuncio típico en Portugal: «Procura-se um empregado...» (singular)."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Em Portugal ___ português, mas muita gente também entende espanhol.",
+              "hints": [
+                "falar + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "fala-se"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Sujeto singular («português»): «fala-se»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Nesta oficina ___ telemóveis e computadores portáteis.",
+              "hints": [
+                "arranjar + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "arranjam-se"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Sujeto compuesto plural («telemóveis e computadores»): «arranjam-se»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Já ___ os resultados do exame nacional na página da escola.",
+              "hints": [
+                "publicar + se (perfeito)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "se publicaram"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El adverbio «já» exige próclisis («já se publicaram») y «resultados» exige plural."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "___ bicicletas à hora mesmo junto à praia.",
+              "hints": [
+                "alugar + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Alugam-se"
+              ],
+              "alternatives": [
+                [
+                  "alugam-se"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Bicicletas» es plural: «Alugam-se»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Como ___ esta palavra em português europeu?",
+              "hints": [
+                "escrever + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "se escreve"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Las palabras interrogativas («como») atraen el clítico antes del verbo: «como se escreve»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Nunca ___ a porta da garagem aberta durante a noite.",
+              "hints": [
+                "deixar + se"
+              ],
+              "blanks": 1,
+              "answers": [
+                "se deixa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "La palabra negativa «nunca» provoca próclisis: «nunca se deixa»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "La pasiva sintética con «se» se forma con un verbo transitivo en 3.ª persona + «se», y el verbo concuerda en singular o plural con el sujeto paciente.",
+        "points": [
+          "Sujeto singular → verbo en singular («Arrenda-se apartamento»); sujeto plural → verbo en plural («Vendem-se casas»).",
+          "En PT-PT va con guion detrás del verbo, salvo si hay palabra atractora como «não» o «já» («Não se vendem bebidas»)."
+        ],
+        "table": {
+          "headers": [
+            "Sujeito paciente",
+            "Estrutura (PT-PT)",
+            "Com negação"
+          ],
+          "rows": [
+            [
+              "Singular (uma casa)",
+              "Vende-se uma casa.",
+              "Não se vende esta casa."
+            ],
+            [
+              "Plural (muitas casas)",
+              "Vendem-se muitas casas.",
+              "Não se vendem casas aqui."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Alugam-se bicicletas junto à praia.",
+            "es": "Se alquilan bicicletas junto a la playa."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Passiva com ser no presente",
+      "slug": "passiva-presente",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Ser (presente) + particípio concordado",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O pão fresco ___ todas as manhãs nesta padaria.",
+              "hints": [
+                "fazer (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "é feito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«O pão» (masc. sg.) → «é feito»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "As cartas ___ pelo carteiro antes do meio-dia.",
+              "hints": [
+                "entregar (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "são entregues"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Con «ser» se usa el participio corto: «são entregues»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Este museu ___ por milhares de turistas todos os anos.",
+              "hints": [
+                "visitar (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "é visitado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "As portas do parque ___ às oito horas da noite.",
+              "hints": [
+                "fechar (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "são fechadas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«As portas» (fem. pl.) → «são fechadas»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O português ___ em mais de oito países no mundo.",
+              "hints": [
+                "falar (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "é falado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Os relatórios mensais ___ pela equipa de contabilidade.",
+              "hints": [
+                "escrever (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "são escritos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Participio irregular de «escrever»: «escritos»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A sala de reuniões ___ todas as tardes.",
+              "hints": [
+                "limpar (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "é limpa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Con «ser», participio corto de «limpar»: «é limpa»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os bilhetes ___ online através do site oficial.",
+              "hints": [
+                "comprar (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "são comprados"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "A janela da cozinha ___ de manhã para arejar a casa.",
+              "hints": [
+                "abrir (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "é aberta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Participio irregular de «abrir»: «aberta»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Estes queijos ___ na região da Serra da Estrela.",
+              "hints": [
+                "produzir (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "são produzidos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "A conta da luz ___ automaticamente por débito direto.",
+              "hints": [
+                "pagar (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "é paga"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Con «ser», participio corto de «pagar»: «é paga»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "As encomendas ___ no prazo de quarenta e oito horas.",
+              "hints": [
+                "enviar (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "são enviadas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O lixo ___ todos os dias à noite nesta rua.",
+              "hints": [
+                "recolher (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "é recolhido"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Estas flores ___ de uma quinta no Alentejo.",
+              "hints": [
+                "trazer (passiva)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "são trazidas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "La voz pasiva analítica en presente se forma con «ser (presente: é / são) + particípio passado» concordado en género y número con el sujeto.",
+        "points": [
+          "En los verbos de doble participio, con «ser» se usa la forma corta (entregues, limpos, pagos, presos, aceites).",
+          "El agente lleva la preposición «por» (o pelo/pela/pelos/pelas)."
+        ],
+        "table": {
+          "headers": [
+            "Sujeito",
+            "ser + particípio"
+          ],
+          "rows": [
+            [
+              "O pão (masc. sg.)",
+              "é feito"
+            ],
+            [
+              "A sala (fem. sg.)",
+              "é limpa"
+            ],
+            [
+              "Os livros (masc. pl.)",
+              "são escritos"
+            ],
+            [
+              "As cartas (fem. pl.)",
+              "são entregues"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O português é falado em muitos países.",
+            "es": "El portugués es hablado en muchos países."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Estar + particípio (estado resultante)",
+      "slug": "passiva-estado",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Estado resultante de uma ação",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "A porta da loja já ___ porque são nove da noite.",
+              "hints": [
+                "fechar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está fechada"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Estar + particípio» describe el estado resultante («está fechada»)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "As janelas da sala ___ para entrar ar fresco.",
+              "hints": [
+                "abrir (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "estão abertas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Participio irregular de «abrir»: «abertas»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "O jantar já ___; podem sentar-se à mesa!",
+              "hints": [
+                "fazer (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está feito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Os documentos todos ___ na pasta azul.",
+              "hints": [
+                "guardar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "estão guardados"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A luz do corredor ___ porque ninguém está lá.",
+              "hints": [
+                "apagar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está apagada"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O contrato já ___ pelo diretor e pelo cliente.",
+              "hints": [
+                "assinar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está assinado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A mesa da cozinha ___ com muito cuidado.",
+              "hints": [
+                "pôr (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está posta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Participio irregular de «pôr» en femenino: «posta»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os quartos do hotel já ___ para receber os hóspedes.",
+              "hints": [
+                "limpar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "estão limpos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Con «estar» se usa el participio corto: «estão limpos»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "A carta ___ em português e em inglês.",
+              "hints": [
+                "escrever (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está escrita"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "O meu telemóvel ___ porque caíu ao chão.",
+              "hints": [
+                "partir (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está partido"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "As faturas deste mês já ___ todas.",
+              "hints": [
+                "pagar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "estão pagas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Con «estar» se usa la forma corta: «estão pagas»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O computador ___ à corrente elétrica.",
+              "hints": [
+                "ligar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está ligado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Os sapatos do João ___ de lama depois da caminhada.",
+              "hints": [
+                "sujar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "estão sujos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Adjetivo/participio corto: «sujos»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A viagem de férias já ___ para agosto.",
+              "hints": [
+                "marcar (estado)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "está marcada"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "«Estar + particípio» no expresa una acción en curso, sino el estado resultante de una acción ya terminada.",
+        "points": [
+          "Compara: «A porta é fechada às nove» (acción habitual) vs «A porta está fechada» (estado actual).",
+          "El participio concuerda siempre en género y número con el sujeto y usa la forma corta si existe (está paga, estão limpos)."
+        ],
+        "table": {
+          "headers": [
+            "Sujeito",
+            "estar + particípio"
+          ],
+          "rows": [
+            [
+              "A porta",
+              "está fechada"
+            ],
+            [
+              "As janelas",
+              "estão abertas"
+            ],
+            [
+              "O jantar",
+              "está feito"
+            ],
+            [
+              "As faturas",
+              "estão pagas"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A mesa já está posta!",
+            "es": "¡La mesa ya está puesta!"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Impessoal com se e 3.ª pessoa do plural",
+      "slug": "impessoal",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Sujeito indeterminado em português",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "___ muito bem neste restaurante tradicional.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Come-se",
+                    "Comem-se",
+                    "Se comem",
+                    "Come"
+                  ]
+                }
+              ],
+              "answers": [
+                "Come-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Verbo intransitivo/sin objeto directo en impersonal: siempre singular («Come-se»)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ à porta; vai ver quem é, por favor.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Batem",
+                    "Batemos",
+                    "Bato",
+                    "Bates"
+                  ]
+                }
+              ],
+              "answers": [
+                "Batem"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Sujeto indeterminado en 3.ª persona plural: «Batem à porta» (o «Estão a bater à porta»)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "___ que vai fazer muito calor na próxima semana.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Diz-se",
+                    "Dizem-se",
+                    "Se dizem",
+                    "Digo"
+                  ]
+                }
+              ],
+              "answers": [
+                "Diz-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Expresión impersonal habitual: «Diz-se que...»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Precisa-___ de voluntários para a campanha de recolha.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "sem",
+                    "lhe",
+                    "os"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Precisa-se de + plural» mantiene el verbo en singular."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "___ muitas línguas diferentes nesta cidade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Fala-se",
+                    "Falam-se",
+                    "Se fala",
+                    "Falava-se"
+                  ]
+                }
+              ],
+              "answers": [
+                "Falam-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Con sujeto paciente plural («muitas línguas»), el verbo concuerda en plural: «Falam-se»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Quando ___ viaja de comboio, vê-se melhor a paisagem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "nos",
+                    "lhe",
+                    "te"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Sujeto indeterminado «se» en próclisis tras «quando»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Antigamente ___ muito mais cartas à mão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "escrevia-se",
+                    "escreviam-se",
+                    "se escrevia",
+                    "escrevia"
+                  ]
+                }
+              ],
+              "answers": [
+                "escreviam-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Sujeto paciente plural («muitas cartas»): «escreviam-se»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ que o novo hospital vai abrir no próximo ano.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Anunciaram",
+                    "Anunciou-se",
+                    "Anunciaram-se",
+                    "Se anunciou"
+                  ]
+                }
+              ],
+              "answers": [
+                "Anunciou-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Con oración completiva («que...») como sujeto, el verbo va en singular: «Anunciou-se»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Não ___ pode estacionar nesta rua entre as oito e as vinte horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "nos",
+                    "lhe",
+                    "te"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Negación «não» atrae «se» antes del verbo: «não se pode»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ um apartamento T2 com vista para o rio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Aluga-se",
+                    "Alugam-se",
+                    "Se alugam",
+                    "Alugam"
+                  ]
+                }
+              ],
+              "answers": [
+                "Aluga-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Sujeto singular («um apartamento»): «Aluga-se»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Como ___ vai daqui até à estação de metro?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "nos",
+                    "lhe",
+                    "o"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Como se vai...?» (interrogativo atrae «se»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Aqui ___ sempre os produtos mais frescos do mercado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "encontra-se",
+                    "encontram-se",
+                    "se encontra",
+                    "encontra"
+                  ]
+                }
+              ],
+              "answers": [
+                "encontram-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Sujeto plural («os produtos»): «encontram-se»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "___ os móveis velhos naquela loja de antiguidades.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Compra-se",
+                    "Compram-se",
+                    "Se compra",
+                    "Compram"
+                  ]
+                }
+              ],
+              "answers": [
+                "Compram-se"
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Nunca ___ sabe o que pode acontecer amanhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "nos",
+                    "lhe",
+                    "o"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "B1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Para expresar un sujeto indeterminado («se dice», «dicen», «uno...»), el portugués usa «se» con verbo en 3.ª persona singular o el verbo en 3.ª persona plural sin sujeto.",
+        "points": [
+          "Con verbo intransitivo o con preposición «de» («Precisa-se de...», «Come-se bem»), el verbo va siempre en singular.",
+          "Sin «se», la 3.ª persona plural también indica sujeto indeterminado («Batem à porta» = llaman a la puerta)."
+        ],
+        "table": {
+          "headers": [
+            "Estrutura",
+            "Concordância",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Verbo (3.ª sg.) + se",
+              "Sempre singular",
+              "Come-se bem aqui. Precisa-se de ajuda."
+            ],
+            [
+              "Verbo (3.ª pl.) sem sujeito",
+              "Sempre plural",
+              "Batem à porta. Dizem que vai chover."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Diz-se que o verão vai ser quente.",
+            "es": "Se dice que el verano va a ser caluroso."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Passiva no pretérito perfeito",
+      "slug": "passiva-perfeito",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Foi / foram + particípio",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "A ponte antiga ___ no século XIX.",
+              "hints": [
+                "construir (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foi construída"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Pasiva en pretérito perfeito: «foi / foram + particípio» concordado."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Os prémios ___ pelo presidente da câmara ontem à noite.",
+              "hints": [
+                "entregar (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foram entregues"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Con «ser» se usa el participio corto: «foram entregues»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Este romance ___ por José Saramago em 1995.",
+              "hints": [
+                "escrever (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foi escrito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Participio irregular de «escrever»: «escrito»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "As janelas do museu ___ durante a tempestade.",
+              "hints": [
+                "partir (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foram partidas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O jantar ___ pelos meus pais para celebrar o aniversário.",
+              "hints": [
+                "preparar (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foi preparado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "As cartas ___ esta manhã pelo correio.",
+              "hints": [
+                "enviar (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foram enviadas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A conta do restaurante ___ com cartão multibanco.",
+              "hints": [
+                "pagar (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foi paga"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Con «ser», participio corto «paga»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os ladrões ___ pela polícia junto ao aeroporto.",
+              "hints": [
+                "prender (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foram presos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Con «ser», participio corto «presos»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "A exposição ___ ontem pelo ministro da Cultura.",
+              "hints": [
+                "abrir (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foi aberta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Participio irregular de «abrir»: «aberta»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Os convidados ___ na entrada do hotel.",
+              "hints": [
+                "receber (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foram recebidos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "A luz da rua ___ às seis da manhã.",
+              "hints": [
+                "apagar (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foi apagada"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Estes quadros ___ por uma artista portuguesa.",
+              "hints": [
+                "pintar (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foram pintados"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O projeto ___ por unanimidade na assembleia.",
+              "hints": [
+                "aprovar (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foi aprovado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "As dúvidas ___ pelo professor no fim da aula.",
+              "hints": [
+                "esclarecer (passiva perf.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foram esclarecidas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "La voz pasiva en pretérito perfeito se forma con «foi / foram + particípio passado» concordado.",
+        "points": [
+          "Singular: «foi construído / foi escrita». Plural: «foram entregues / foram enviadas».",
+          "Es el tiempo más usado para hechos históricos, noticias y acciones puntuales pasadas."
+        ],
+        "table": {
+          "headers": [
+            "Sujeito",
+            "foi / foram + particípio"
+          ],
+          "rows": [
+            [
+              "A ponte",
+              "foi construída"
+            ],
+            [
+              "O livro",
+              "foi escrito"
+            ],
+            [
+              "Os prémios",
+              "foram entregues"
+            ],
+            [
+              "As cartas",
+              "foram enviadas"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O projeto foi aprovado ontem.",
+            "es": "El proyecto fue aprobado ayer."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Passiva no futuro",
+      "slug": "passiva-futuro",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Será / serão + particípio",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O novo hospital ___ no próximo ano.",
+              "hints": [
+                "inaugurar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "será inaugurado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Pasiva en futuro: «será / serão + particípio»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Os resultados dos exames ___ na página da escola na sexta-feira.",
+              "hints": [
+                "publicar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "serão publicados"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A estrada principal ___ durante as obras de verão.",
+              "hints": [
+                "fechar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "será fechada"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "As cartas ___ amanhã de manhã sem falta.",
+              "hints": [
+                "entregar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "serão entregues"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O edifício antigo ___ em breve pela câmara municipal.",
+              "hints": [
+                "restaurar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "será restaurado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Todos os clientes ___ por correio eletrónico.",
+              "hints": [
+                "informar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "serão informados"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A reunião ___ para a próxima semana.",
+              "hints": [
+                "adiar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "será adiada"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os bilhetes ___ à entrada do recinto.",
+              "hints": [
+                "vender (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "serão vendidos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "A lei nova ___ pelo parlamento em outubro.",
+              "hints": [
+                "discutir (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "será discutida"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Os prémios ___ aos vencedores no final do festival.",
+              "hints": [
+                "atribuir (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "serão atribuídos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O contrato ___ pelas duas partes na segunda-feira.",
+              "hints": [
+                "assinar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "será assinado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "As árvores do parque ___ no próximo outono.",
+              "hints": [
+                "podar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "serão podadas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "A verdade ___ um dia por todos.",
+              "hints": [
+                "saber (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "será sabida"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Os documentos ___ no arquivo central.",
+              "hints": [
+                "guardar (passiva fut.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "serão guardados"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "La voz pasiva en futuro se forma con «será / serão + particípio passado» concordado.",
+        "points": [
+          "Singular: «será inaugurado / será fechada». Plural: «serão publicados / serão entregues»."
+        ],
+        "table": {
+          "headers": [
+            "Sujeito",
+            "será / serão + particípio"
+          ],
+          "rows": [
+            [
+              "O hospital",
+              "será inaugurado"
+            ],
+            [
+              "A estrada",
+              "será fechada"
+            ],
+            [
+              "Os resultados",
+              "serão publicados"
+            ],
+            [
+              "As cartas",
+              "serão entregues"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Os bilhetes serão vendidos à entrada.",
+            "es": "Las entradas serán vendidas en la entrada."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Agente da passiva (por, pelo, pela)",
+      "slug": "agente",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Preposição por e contrações na voz passiva",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O livro «Os Maias» foi escrito ___ Eça de Queirós.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "de",
+                    "com"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Nombre propio sin artículo: «por Eça de Queirós»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "A comida foi preparada ___ cozinheiro chefe do hotel.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por o",
+                    "pelo",
+                    "para o",
+                    "do"
+                  ]
+                }
+              ],
+              "answers": [
+                "pelo"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Por + o» se contrae obligatoriamente en «pelo»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "A decisão foi tomada ___ diretora da empresa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por a",
+                    "pela",
+                    "para a",
+                    "da"
+                  ]
+                }
+              ],
+              "answers": [
+                "pela"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Por + a» se contrae en «pela»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Os alunos foram elogiados ___ professores depois da peça.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por os",
+                    "pelos",
+                    "aos",
+                    "dos"
+                  ]
+                }
+              ],
+              "answers": [
+                "pelos"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Por + os» = «pelos»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "As plantas são regadas todas as tardes ___ minhas irmãs.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por as",
+                    "pelas",
+                    "às",
+                    "das"
+                  ]
+                }
+              ],
+              "answers": [
+                "pelas"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Por + as» = «pelas»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O prémio foi ganho ___ uma jovem escritora do Porto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pela",
+                    "por",
+                    "para",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Con artículo indefinido «uma» normalmente no se contrae: «por uma»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "A ponte foi projetada ___ engenheiro famoso.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por um",
+                    "pelo um",
+                    "para um",
+                    "dum"
+                  ]
+                }
+              ],
+              "answers": [
+                "por um"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O espetáculo foi visto ___ milhares de pessoas na televisão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pelos",
+                    "por",
+                    "para",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Sin artículo delante de «milhares»: «por milhares de pessoas»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "A porta foi aberta ___ porteiro do prédio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por o",
+                    "pelo",
+                    "no",
+                    "ao"
+                  ]
+                }
+              ],
+              "answers": [
+                "pelo"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Os exercícios foram corrigidos ___ professora de português.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por a",
+                    "pela",
+                    "na",
+                    "à"
+                  ]
+                }
+              ],
+              "answers": [
+                "pela"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "A cidade foi visitada ___ muitos turistas durante a Páscoa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pelos",
+                    "por",
+                    "para",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O incêndio foi apagado rapidamente ___ bombeiros voluntários.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por os",
+                    "pelos",
+                    "nos",
+                    "dos"
+                  ]
+                }
+              ],
+              "answers": [
+                "pelos"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "As flores foram trazidas ___ minha avó do jardim.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por a",
+                    "pela",
+                    "na",
+                    "à"
+                  ]
+                }
+              ],
+              "answers": [
+                "pela"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Este quadro foi pintado ___ Amadeo de Souza-Cardoso.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pelo",
+                    "por",
+                    "para",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "B1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El complemento agente de la voz pasiva se introduce siempre con la preposición «por» (contraída en pelo, pela, pelos, pelas cuando lleva artículo definido).",
+        "points": [
+          "Nombres propios o sustantivos sin artículo definido: «por José Saramago», «por milhares de pessoas», «por uma escritora».",
+          "Con artículo definido: «pelo diretor», «pela professora», «pelos bombeiros», «pelas minhas irmãs»."
+        ],
+        "table": {
+          "headers": [
+            "Contexto",
+            "Forma",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Sem artigo definido",
+              "por",
+              "por um engenheiro / por Eça de Queirós"
+            ],
+            [
+              "Com o / a",
+              "pelo / pela",
+              "pelo porteiro / pela diretora"
+            ],
+            [
+              "Com os / as",
+              "pelos / pelas",
+              "pelos professores / pelas alunas"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A comida foi feita pelo cozinheiro.",
+            "es": "La comida fue hecha por el cocinero."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Passiva composta (foi feito, tinha sido feito)",
+      "slug": "passiva-composta",
+      "level": "B2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Tempos compostos da voz passiva",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Quando cheguei, o trabalho já ___ pela equipa.",
+              "hints": [
+                "fazer (mais-que-perf. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tinha sido feito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "Mais-que-perfeito da passiva: «tinha sido + particípio»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Ultimamente, muitos edifícios antigos ___ no centro.",
+              "hints": [
+                "renovar (perf. comp. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "têm sido renovados"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "Pretérito perfeito composto da passiva: «têm sido + particípio»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Até amanhã, a encomenda já ___ ao cliente.",
+              "hints": [
+                "entregar (fut. comp. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "terá sido entregue"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "Futuro composto da passiva: «terá sido + particípio»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Se o projeto ___ antes, teríamos poupado tempo.",
+              "hints": [
+                "aprovar (conj. m-q-p. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tivesse sido aprovado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "Mais-que-perfeito do conjuntivo da passiva: «tivesse sido aprovado»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A carta ainda não ___ quando ligaste.",
+              "hints": [
+                "enviar (mais-que-perf. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tinha sido enviada"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Nos últimos meses, estas regras ___ com rigor.",
+              "hints": [
+                "aplicar (perf. comp. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "têm sido aplicadas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Os bilhetes ___ todos antes da abertura das portas.",
+              "hints": [
+                "vender (mais-que-perf. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tinham sido vendidos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Quando o diretor voltar, a sala já ___.",
+              "hints": [
+                "limpar (fut. comp. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "terá sido limpa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Se as janelas ___, não teria entrado chuva.",
+              "hints": [
+                "fechar (conj. m-q-p. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tivessem sido fechadas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Ultimamente, o museu ___ por muitas escolas.",
+              "hints": [
+                "visitar (perf. comp. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tem sido visitado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "A conta já ___ antes de o erro ser detetado.",
+              "hints": [
+                "pagar (mais-que-perf. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tinha sido paga"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Até ao fim do mês, os contratos ___.",
+              "hints": [
+                "assinar (fut. comp. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "terão sido assinados"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O problema já ___ na reunião anterior.",
+              "hints": [
+                "discutir (mais-que-perf. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tinha sido discutido"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Se o aviso ___ a tempo, ninguém teria faltado.",
+              "hints": [
+                "dar (conj. m-q-p. pass.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tivesse sido dado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En los tiempos compuestos de la voz pasiva se combina el auxiliar «ter» + «sido» (invariable) + el particípio concordado con el sujeto.",
+        "points": [
+          "Mais-que-perfeito: tinha/tinham sido + particípio («tinha sido feito»).",
+          "Perfeito composto: tem/têm sido + particípio («têm sido renovados»)."
+        ],
+        "table": {
+          "headers": [
+            "Tempo composto",
+            "Estrutura"
+          ],
+          "rows": [
+            [
+              "Mais-que-perfeito",
+              "tinha / tinham sido + particípio"
+            ],
+            [
+              "Perfeito composto",
+              "tem / têm sido + particípio"
+            ],
+            [
+              "Futuro composto",
+              "terá / terão sido + particípio"
+            ],
+            [
+              "Conjuntivo m-q-p",
+              "tivesse / tivessem sido + particípio"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Quando cheguei, a carta já tinha sido enviada.",
+            "es": "Cuando llegué, la carta ya había sido enviada."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3141 @@
+{
+  "category": "Sentence Structure",
+  "slug": "frases",
+  "topics": [
+    {
+      "title": "Negação (não, nunca, nem, nenhum, dupla negação)",
+      "slug": "negacao",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Palavras negativas e dupla negação",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Eu não conheço ___ nesta cidade; cheguei ontem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "alguém",
+                    "ninguém",
+                    "nenhum",
+                    "nada"
+                  ]
+                }
+              ],
+              "answers": [
+                "ninguém"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Doble negación obligatoria con «não» antes del verbo: «não conheço ninguém»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ vi um pôr do sol tão bonito como o de hoje em Cascais.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Não nunca",
+                    "Nunca",
+                    "Nenhum",
+                    "Nem"
+                  ]
+                }
+              ],
+              "answers": [
+                "Nunca"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Cuando «nunca» va delante del verbo, no se pone «não»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Não há ___ restaurante aberto a esta hora da madrugada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "algum",
+                    "nenhum",
+                    "ninguém",
+                    "nada"
+                  ]
+                }
+              ],
+              "answers": [
+                "nenhum"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Antes de sustantivo masculino singular («restaurante») en negativa: «nenhum»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Ele não bebe café ___ chá depois das seis da tarde.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ou",
+                    "e",
+                    "nem",
+                    "não"
+                  ]
+                }
+              ],
+              "answers": [
+                "nem"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En negación se enlaza con «nem» (= ni)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Não percebi ___ do que o professor explicou na última parte da aula.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "algo",
+                    "nada",
+                    "ninguém",
+                    "nenhum"
+                  ]
+                }
+              ],
+              "answers": [
+                "nada"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Doble negación: «não percebi nada»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "___ dos meus amigos gosta de acordar cedo aos domingos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Ninguém",
+                    "Nenhum",
+                    "Nada",
+                    "Nunca"
+                  ]
+                }
+              ],
+              "answers": [
+                "Nenhum"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Nenhum de + plural» (= ninguno de): «Nenhum dos meus amigos»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Não tenho ___ dúvida sobre a resposta correta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nenhum",
+                    "nenhuma",
+                    "ninguém",
+                    "alguma"
+                  ]
+                }
+              ],
+              "answers": [
+                "nenhuma"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Dúvida» es femenino, por eso concuerda en femenino: «nenhuma dúvida»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ esteve na sala durante o intervalo; a porta estava trancada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Não ninguém",
+                    "Ninguém",
+                    "Nenhum",
+                    "Nada"
+                  ]
+                }
+              ],
+              "answers": [
+                "Ninguém"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Cuando «ninguém» es sujeto delante del verbo, no se añade «não»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Hoje não quero fazer ___ especial; prefiro ficar a descansar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nada",
+                    "ninguém",
+                    "nenhum",
+                    "nunca"
+                  ]
+                }
+              ],
+              "answers": [
+                "nada"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Não quero fazer nada» = no quiero hacer nada."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Não comemos carne ___ peixe porque somos vegetarianos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "e",
+                    "nem",
+                    "ou",
+                    "mas"
+                  ]
+                }
+              ],
+              "answers": [
+                "nem"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Negación coordinada: «não comemos X nem Y»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Não encontro as minhas chaves em lugar ___!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nenhum",
+                    "ninguém",
+                    "nada",
+                    "algum"
+                  ]
+                }
+              ],
+              "answers": [
+                "nenhum"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Expresión idiomática: «em lugar nenhum» (= en ningún sitio)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ moro em Braga; mudei-me para Aveiro há dois anos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Não já",
+                    "Já não",
+                    "Ainda não",
+                    "Nunca não"
+                  ]
+                }
+              ],
+              "answers": [
+                "Já não"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués «ya no» es siempre «já não» (nunca *não já)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "___ sei onde deixei os óculos esta manhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Não",
+                    "Nem",
+                    "Nada",
+                    "Nenhum"
+                  ]
+                }
+              ],
+              "answers": [
+                "Não"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Negación simple delante del verbo: «Não sei»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Não há ___ problema; podemos marcar a consulta para sexta-feira.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nenhuma",
+                    "nenhum",
+                    "ninguém",
+                    "nada"
+                  ]
+                }
+              ],
+              "answers": [
+                "nenhum"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Problema» es masculino en portugués («o problema»), así que lleva «nenhum»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En portugués, «não» va siempre delante del verbo. Cuando hay otra palabra negativa detrás (ninguém, nada, nunca, nenhum), la doble negación es obligatoria.",
+        "points": [
+          "«Não conheço ninguém» (no conozco a nadie); «Não vi nada» (no vi nada).",
+          "Si la palabra negativa va delante del verbo como sujeto o adverbio, NO se añade «não»: «Ninguém veio», «Nunca estive lá»."
+        ],
+        "table": {
+          "headers": [
+            "Estrutura",
+            "Regra",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "não + verbo + neg.",
+              "Dupla negação obrigatória",
+              "Não tenho nenhum livro."
+            ],
+            [
+              "neg. + verbo",
+              "Sem «não» antes do verbo",
+              "Ninguém sabe. Nunca fui lá."
+            ],
+            [
+              "já não / nem",
+              "Ya no / ni",
+              "Já não moro aqui. Não como carne nem peixe."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Não encontrei ninguém na sala.",
+            "es": "No encontré a nadie en la sala."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Palavras interrogativas",
+      "slug": "perguntas",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Quem, o que, onde, quando, como, quanto",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "___ é aquele senhor de casaco cinzento que está a falar com o diretor?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "O que",
+                    "Quem",
+                    "Qual",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quem"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Quem» se usa siempre para preguntar por personas."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ fica a estação de metro mais próxima daqui?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Onde",
+                    "Como",
+                    "Quanto"
+                  ]
+                }
+              ],
+              "answers": [
+                "Onde"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Onde» pregunta por la ubicación estática («¿dónde está?»)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "___ custam estas laranjas do Algarve ao quilo?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quantas",
+                    "Quanto",
+                    "Como",
+                    "Qual"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quanto"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con el verbo «custar» para preguntar el precio se usa «Quanto» (invariable)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "___ é o teu número de telemóvel?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "O que",
+                    "Qual",
+                    "Quem",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Qual"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Para números, nombres, direcciones o fechas se usa «Qual» (no *O que)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "___ começa o concerto de fado esta noite?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Onde",
+                    "A que horas",
+                    "Quem",
+                    "Quanto"
+                  ]
+                }
+              ],
+              "answers": [
+                "A que horas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Para preguntar la hora exacta de un evento: «A que horas...?»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "___ pessoas convidaste para a tua festa de anos?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quanto",
+                    "Quantas",
+                    "Quais",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quantas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Quantas» concuerda en femenino plural con «pessoas»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ é que vais fazer nas férias da Páscoa?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quem",
+                    "O que",
+                    "Qual",
+                    "Onde"
+                  ]
+                }
+              ],
+              "answers": [
+                "O que"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«O que» (= qué) pregunta por acciones o cosas."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ é que se diz «mesa» em português?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "O que",
+                    "Como",
+                    "Qual",
+                    "Quem"
+                  ]
+                }
+              ],
+              "answers": [
+                "Como"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Como é que se diz...?» pregunta por el modo o traducción."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "___ é que vens visitar-nos ao Porto?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Onde",
+                    "Quando",
+                    "Quanto",
+                    "Qual"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quando"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Quando» pregunta por el momento en el tiempo."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ destas duas camisolas preferes levar hoje?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "O que",
+                    "Qual",
+                    "Quem",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Qual"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Para elegir dentro de un grupo limitado se usa «Qual» (o «Quais» en plural)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___ vais com tanta pressa a esta hora da manhã?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Onde",
+                    "Aonde",
+                    "Quando",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Aonde"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con verbos de movimiento hacia un destino («ir», «chegar») se usa «Aonde»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ é a sua profissão, se me permite a pergunta?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "O que",
+                    "Qual",
+                    "Quem",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Qual"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Qual é a sua profissão?» (con «ser + substantivo» se usa «Qual»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "___ livros leste durante este verão?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quanto",
+                    "Quantos",
+                    "Quais",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quantos"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Quantos» concuerda en masculino plural con «livros»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "De ___ é esta mala preta que ficou no corredor?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "qual",
+                    "quem",
+                    "onde",
+                    "que"
+                  ]
+                }
+              ],
+              "answers": [
+                "quem"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Posesión en pregunta: «De quem é...?»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Las preguntas en portugués no invierten el orden sujeto-verbo obligatoriamente, y en el habla cotidiana de PT-PT es muy común añadir «é que» tras la palabra interrogativa.",
+        "points": [
+          "«Onde é que moras?» (= ¿Dónde vives?), «O que é que queres?» (= ¿Qué quieres?).",
+          "Distingue «onde» (lugar estático) de «aonde» (movimiento hacia un destino: «Aonde vais?»)."
+        ],
+        "table": {
+          "headers": [
+            "Interrogativo",
+            "Pergunta típica (PT-PT)"
+          ],
+          "rows": [
+            [
+              "Quem / O que",
+              "Quem é? / O que é que fazes?"
+            ],
+            [
+              "Qual / Quais",
+              "Qual é o teu nome? / Qual preferes?"
+            ],
+            [
+              "Onde / Aonde",
+              "Onde trabalhas? / Aonde vais?"
+            ],
+            [
+              "Quando / Como / Quanto",
+              "Quando vens? / Como te chamas? / Quanto custa?"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A que horas é que começa o filme?",
+            "es": "¿A qué hora empieza la película?"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Palavras que se confundem (há/a, mas/mais, tem/têm, onde/aonde)",
+      "slug": "confusoes",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Pares homófonos e quase homófonos",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O museu é muito interessante, ___ hoje está fechado para restauro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mais",
+                    "mas",
+                    "mãs",
+                    "más"
+                  ]
+                }
+              ],
+              "answers": [
+                "mas"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Mas» (sin i) = pero. «Mais» = más."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Queres beber ___ um copo de água fresca?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mas",
+                    "mais",
+                    "más",
+                    "mãs"
+                  ]
+                }
+              ],
+              "answers": [
+                "mais"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Mais» indica cantidad adicional («más»)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Não ___ leite no frigorífico; temos de ir comprar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "há",
+                    "à",
+                    "ás"
+                  ]
+                }
+              ],
+              "answers": [
+                "há"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Há» (del verbo haver) significa «hay»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Daqui ___ duas horas já estaremos em Faro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "a",
+                    "à",
+                    "as"
+                  ]
+                }
+              ],
+              "answers": [
+                "a"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Para tiempo futuro se usa la preposición «a» («daqui a duas horas»), nunca «há»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Os meus vizinhos ___ dois cães muito simpáticos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tem",
+                    "têm",
+                    "têem",
+                    "tenhem"
+                  ]
+                }
+              ],
+              "answers": [
+                "têm"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "3.ª persona plural de «ter» lleva acento circunflejo: «eles têm» (singular: «ele tem»)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "A minha irmã ___ uma coleção enorme de selos antigos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "têm",
+                    "tem",
+                    "têem",
+                    "tenha"
+                  ]
+                }
+              ],
+              "answers": [
+                "tem"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "3.ª persona singular de «ter» no lleva tilde: «ela tem»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ é que estás a trabalhar neste momento?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Aonde",
+                    "Onde",
+                    "Donde",
+                    "Para"
+                  ]
+                }
+              ],
+              "answers": [
+                "Onde"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Onde» indica lugar estático (sin movimiento de destino)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ vais com essa mochila tão grande às costas?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Onde",
+                    "Aonde",
+                    "Donde",
+                    "Em onde"
+                  ]
+                }
+              ],
+              "answers": [
+                "Aonde"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Aonde» (a + onde) se usa con verbos que indican destino o dirección («ir aonde»)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Eles ___ sempre de comboio quando vêm visitar Lisboa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vem",
+                    "vêm",
+                    "vêem",
+                    "veem"
+                  ]
+                }
+              ],
+              "answers": [
+                "vêm"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "3.ª persona plural de «vir» lleva acento circunflejo: «eles vêm» (singular: «ele vem»)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "O meu amigo João ___ cá jantar connosco esta sexta-feira.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vêm",
+                    "vem",
+                    "veem",
+                    "vão"
+                  ]
+                }
+              ],
+              "answers": [
+                "vem"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "3.ª persona singular de «vir» no lleva tilde: «ele vem»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___ muito tempo que não como uma boa francesinha no Porto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "A",
+                    "Há",
+                    "À",
+                    "As"
+                  ]
+                }
+              ],
+              "answers": [
+                "Há"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Há muito tempo» = hace mucho tiempo (verbo haver)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Ela fala português muito ___ do que falava no ano passado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mas",
+                    "melhor",
+                    "mais",
+                    "mau"
+                  ]
+                }
+              ],
+              "answers": [
+                "melhor"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En portugués no se dice *mais bom / *mais bem, sino «melhor»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "As crianças ___ televisão depois de acabarem os trabalhos de casa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vê",
+                    "veem",
+                    "vêm",
+                    "vêem"
+                  ]
+                }
+              ],
+              "answers": [
+                "veem"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Tras el Acordo Ortográfico de 1990, «eles veem» (del verbo ver) se escribe sin tilde; «vêm» es del verbo vir."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Não sei ___ foram os meus colegas depois da aula.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "onde",
+                    "aonde",
+                    "donde",
+                    "em onde"
+                  ]
+                }
+              ],
+              "answers": [
+                "aonde"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Con «ir» («foram»): «aonde foram»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Pares de palabras muy parecidas que generan errores frecuentes: mas/mais, há/a, tem/têm, vem/vêm, onde/aonde.",
+        "points": [
+          "mas (= pero) vs mais (= más); há (verbo haver: hay/hace) vs a (preposición: dentro de / a).",
+          "tem / vem (singular, sin tilde) vs têm / vêm (plural, con circunflejo); veem (de ver, sin tilde)."
+        ],
+        "table": {
+          "headers": [
+            "Par",
+            "Diferença"
+          ],
+          "rows": [
+            [
+              "mas / mais",
+              "pero / más"
+            ],
+            [
+              "há / a",
+              "hay, hace / preposición (daqui a...)"
+            ],
+            [
+              "tem / têm",
+              "él tiene / ellos tienen"
+            ],
+            [
+              "vem / vêm / veem",
+              "él viene / ellos vienen / ellos ven"
+            ],
+            [
+              "onde / aonde",
+              "lugar estático / destino (com ir, chegar)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Eles têm tempo, mas querem ir mais cedo.",
+            "es": "Ellos tienen tiempo, pero quieren ir más pronto."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Responder a perguntas (sim, não e repetição do verbo)",
+      "slug": "respostas",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Respostas curtas naturais em português",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "— Gostas de café? — ___, muito!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sim, gosto",
+                    "Sim, eu",
+                    "Gosto não",
+                    "Sim, é"
+                  ]
+                }
+              ],
+              "answers": [
+                "Sim, gosto"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués lo más natural al responder «sí» a una pregunta total es repetir el verbo principal."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "— Já acabaste o trabalho? — ___, ainda não acabei.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sim",
+                    "Não",
+                    "Acabei",
+                    "Já"
+                  ]
+                }
+              ],
+              "answers": [
+                "Não"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "— Vais ao cinema hoje à noite? — ___, comprei o bilhete ontem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Vou",
+                    "Não vou",
+                    "Vais",
+                    "Sou"
+                  ]
+                }
+              ],
+              "answers": [
+                "Vou"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Se responde con el mismo verbo adaptado a la 1.ª persona: «Vou»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "— Tens irmãos? — ___, tenho dois irmãos e uma irmã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Tenho",
+                    "Tens",
+                    "Sim, tens",
+                    "Sou"
+                  ]
+                }
+              ],
+              "answers": [
+                "Tenho"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "— Estás cansado? — ___, dormi muito bem ontem à noite.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Estou",
+                    "Não estou",
+                    "Sim, estou",
+                    "Sou"
+                  ]
+                }
+              ],
+              "answers": [
+                "Não estou"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "— Foste à praia no domingo? — ___, choveu o dia inteiro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Fui",
+                    "Não fui",
+                    "Foste",
+                    "Vou"
+                  ]
+                }
+              ],
+              "answers": [
+                "Não fui"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "— Sabes onde fica a farmácia? — ___, fica ali na esquina.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sei",
+                    "Sabes",
+                    "Conheço",
+                    "Sou"
+                  ]
+                }
+              ],
+              "answers": [
+                "Sei"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "— Podes ajudar-me com esta mala? — Claro que ___!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "podes",
+                    "posso",
+                    "quero",
+                    "vou"
+                  ]
+                }
+              ],
+              "answers": [
+                "posso"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "— Eles moram em Lisboa? — ___, moram em Setúbal.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Moram",
+                    "Não moram",
+                    "Moro",
+                    "São"
+                  ]
+                }
+              ],
+              "answers": [
+                "Não moram"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "— Querem beber alguma coisa? — ___, queremos dois sumos de laranja.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quer",
+                    "Queremos",
+                    "Quero",
+                    "Querem"
+                  ]
+                }
+              ],
+              "answers": [
+                "Queremos"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "— Já viste este filme? — ___, vi-o na semana passada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Já",
+                    "Ainda não",
+                    "Não vi",
+                    "Nunca"
+                  ]
+                }
+              ],
+              "answers": [
+                "Já"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "A preguntas con «Já...?», se puede responder afirmativamente con «Já»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "— Já almoçaste? — ___, vou almoçar agora mesmo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Já",
+                    "Ainda não",
+                    "Sim, almocei",
+                    "Almoço"
+                  ]
+                }
+              ],
+              "answers": [
+                "Ainda não"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "A «Já...?» en negativa se responde «Ainda não»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "— Costumas vir aqui muitas vezes? — ___, venho quase todos os dias.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Costumo",
+                    "Costumas",
+                    "Venho não",
+                    "Sou"
+                  ]
+                }
+              ],
+              "answers": [
+                "Costumo"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "— Trouxeste o guarda-chuva? — Não, não ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "trouxeste",
+                    "trouxe",
+                    "trago",
+                    "trouxeram"
+                  ]
+                }
+              ],
+              "answers": [
+                "trouxe"
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En portugués, la forma más natural de responder «sí» a una pregunta total es repetir el verbo principal en la persona adecuada (en lugar de decir solo «sim»).",
+        "points": [
+          "— Gostas de música? — Gosto! (o «Sim, gosto»).",
+          "— Já acabaste? — Já! (afirmativo) / Ainda não (negativo)."
+        ],
+        "table": {
+          "headers": [
+            "Pergunta",
+            "Resposta afirmativa",
+            "Resposta negativa"
+          ],
+          "rows": [
+            [
+              "Vais ao cinema?",
+              "Vou. / Sim, vou.",
+              "Não, não vou."
+            ],
+            [
+              "Tens irmãos?",
+              "Tenho.",
+              "Não tenho."
+            ],
+            [
+              "Já almoçaste?",
+              "Já.",
+              "Ainda não."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "— Sabes onde fica? — Sei, fica ali.",
+            "es": "— ¿Sabes dónde está? — Sí, está allí."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Transformação de singular para plural",
+      "slug": "singular-plural",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Passar a frase ou expressão para o plural",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O livro é novo. → ___ são novos.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os livros"
+              ],
+              "alternatives": [
+                [
+                  "os livros"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "A casa é grande. → ___ são grandes.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As casas"
+              ],
+              "alternatives": [
+                [
+                  "as casas"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "O cão ladra muito. → ___ ladram muito.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os cães"
+              ],
+              "alternatives": [
+                [
+                  "os cães"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Cão» → «cães»; verbo: «ladram»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O pão está quente. → ___ estão quentes.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os pães"
+              ],
+              "alternatives": [
+                [
+                  "os pães"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A lição é fácil. → ___ são fáceis.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As lições"
+              ],
+              "alternatives": [
+                [
+                  "as lições"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Fácil» → «fáceis»; «lição» → «lições»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O jornal chegou cedo. → ___ chegaram cedo.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os jornais"
+              ],
+              "alternatives": [
+                [
+                  "os jornais"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A flor é amarela. → ___ são amarelas.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As flores"
+              ],
+              "alternatives": [
+                [
+                  "as flores"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Sustantivos en -r añaden -es: «flores»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "O país é bonito. → ___ são bonitos.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os países"
+              ],
+              "alternatives": [
+                [
+                  "os países"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«País» → «países»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "O homem trabalha aqui. → ___ trabalham aqui.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os homens"
+              ],
+              "alternatives": [
+                [
+                  "os homens"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Homem» → «homens» (-m → -ns)."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A mão está limpa. → ___ estão limpas.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As mãos"
+              ],
+              "alternatives": [
+                [
+                  "as mãos"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O carro azul é meu. → ___ são meus.",
+              "hints": [
+                "plural (os carros...)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os carros azuis"
+              ],
+              "alternatives": [
+                [
+                  "os carros azuis"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Azul» → «azuis»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O animal corre rápido. → ___ correm rápido.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os animais"
+              ],
+              "alternatives": [
+                [
+                  "os animais"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "A viagem foi longa. → ___ foram longas.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As viagens"
+              ],
+              "alternatives": [
+                [
+                  "as viagens"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "O irmão chegou ontem. → ___ chegaram ontem.",
+              "hints": [
+                "plural"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os irmãos"
+              ],
+              "alternatives": [
+                [
+                  "os irmãos"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Al pasar una oración entera al plural, deben concordar el artículo, el sustantivo, los adjetivos y el verbo.",
+        "points": [
+          "o/a → os/as; é → são; está → estão; trabalha → trabalham; foi → foram.",
+          "Recuerda los plurales especiales: cão → cães, pão → pães, jornal → jornais, lição → lições, homem → homens."
+        ],
+        "table": {
+          "headers": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "O livro é novo.",
+              "Os livros são novos."
+            ],
+            [
+              "O cão ladra muito.",
+              "Os cães ladram muito."
+            ],
+            [
+              "A lição é fácil.",
+              "As lições são fáceis."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "As viagens foram longas.",
+            "es": "Los viajes fueron largos."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Orações subordinadas",
+      "slug": "subordinadas",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Causa, concessão, fim e tempo",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Não saímos de casa ___ estava uma tempestade enorme.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "porque",
+                    "para que",
+                    "caso"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ tivéssemos pouco tempo, conseguimos visitar o museu.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Porque",
+                    "Embora",
+                    "Como",
+                    "Se"
+                  ]
+                }
+              ],
+              "answers": [
+                "Embora"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Falei mais alto ___ todos me pudessem ouvir no fundo da sala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "para que",
+                    "porque",
+                    "visto que"
+                  ]
+                }
+              ],
+              "answers": [
+                "para que"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "___ o trânsito estava parado, decidimos ir de metro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Embora",
+                    "Visto que",
+                    "Caso",
+                    "Para que"
+                  ]
+                }
+              ],
+              "answers": [
+                "Visto que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Visto que» introduce una causa conocida (= dado que / puesto que)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "___ chova amanhã, levo o guarda-chuva na mala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Embora",
+                    "Caso",
+                    "Porque",
+                    "Desde que"
+                  ]
+                }
+              ],
+              "answers": [
+                "Caso"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Ele continuou a trabalhar ___ estivesse muito cansado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "ainda que",
+                    "como",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "ainda que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Ainda que» es concesiva (= aunque) y rige conjuntivo."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ cheguei ao aeroporto, o meu voo já tinha partido.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Enquanto",
+                    "Quando",
+                    "Caso",
+                    "Embora"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quando"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Podes ficar com o livro ___ o devolvas na próxima semana.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "desde que",
+                    "porque",
+                    "antes que"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde que"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Fechei as janelas todas ___ começasse a chover.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "antes que",
+                    "porque",
+                    "visto que"
+                  ]
+                }
+              ],
+              "answers": [
+                "antes que"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ não conhecia a cidade, usei o mapa do telemóvel.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Embora",
+                    "Como",
+                    "Caso",
+                    "Para que"
+                  ]
+                }
+              ],
+              "answers": [
+                "Como"
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Ela sorriu ___ viu os amigos à espera na estação.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "assim que",
+                    "caso",
+                    "para que"
+                  ]
+                }
+              ],
+              "answers": [
+                "assim que"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Não digas nada ___ eu fale primeiro com o diretor.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "até que",
+                    "embora",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "até que"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "___ o preço seja alto, a qualidade do produto compensa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Visto que",
+                    "Ainda que",
+                    "Porque",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Ainda que"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Fizemos silêncio ___ o bebé não acordasse.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "para que",
+                    "porque",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "para que"
+              ],
+              "level": "B1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Articulación de oraciones subordinadas causales, concesivas, temporales, condicionales y finales con el modo verbal correcto (indicativo o conjuntivo).",
+        "points": [
+          "Indicativo: porque, como, visto que, quando (pasado/presente).",
+          "Conjuntivo: embora, ainda que, para que, caso, desde que, antes que."
+        ],
+        "table": {
+          "headers": [
+            "Relação",
+            "Conector",
+            "Modo"
+          ],
+          "rows": [
+            [
+              "Causa",
+              "porque, como, visto que",
+              "Indicativo"
+            ],
+            [
+              "Concessão",
+              "embora, ainda que",
+              "Conjuntivo"
+            ],
+            [
+              "Fim / Condição",
+              "para que, caso, desde que",
+              "Conjuntivo"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Visto que chovia, ficámos em casa.",
+            "es": "Puesto que llovía, nos quedamos en casa."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Orações relativas",
+      "slug": "relativas",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Construção e preposição nas relativas",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O restaurante ___ jantámos ontem serve peixe fresquíssimo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "onde",
+                    "quem",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "onde"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "A amiga de ___ te falei vai visitar-nos no sábado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "quem",
+                    "onde",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "quem"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Persona precedida de preposición («de»): «de quem»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "O filme ___ estou a ver é baseado num romance português.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "onde",
+                    "que",
+                    "quem",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "A empresa ___ trabalho fica perto do Marquês de Pombal.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "onde",
+                    "quem",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "onde"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O livro ___ autor ganhou o Nobel está esgotado na livraria.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "cujo",
+                    "quem",
+                    "onde"
+                  ]
+                }
+              ],
+              "answers": [
+                "cujo"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "As razões ___ não pude ir à reunião são pessoais.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "onde",
+                    "pelas quais",
+                    "quem",
+                    "cujas"
+                  ]
+                }
+              ],
+              "answers": [
+                "pelas quais"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«As razões pelas quais» (por + as quais)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "O rapaz ___ me vendeu os bilhetes foi muito simpático.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quem",
+                    "que",
+                    "onde",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "A cidade ___ vou viajar amanhã fica no Alentejo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "onde",
+                    "para onde",
+                    "quem",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "para onde"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Con verbo de movimiento con destino («viajar para»): «para onde»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O projeto em ___ estamos a trabalhar termina em dezembro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "onde",
+                    "que",
+                    "quem",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Cosa precedida de preposición: «em que» (o «no qual»)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A aluna ___ redação ficou em primeiro lugar recebeu um prémio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "cujo",
+                    "cuja",
+                    "quem",
+                    "que"
+                  ]
+                }
+              ],
+              "answers": [
+                "cuja"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Não encontrei a pessoa a ___ devia entregar a encomenda.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "quem",
+                    "onde",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "quem"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O hotel ___ ficámos hospedados tinha vista para o mar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "em que",
+                    "quem",
+                    "cujo"
+                  ]
+                }
+              ],
+              "answers": [
+                "em que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Ficar em» → «o hotel em que ficámos» (o «onde ficámos»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Tudo ___ precisas para a viagem está dentro da mala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o que",
+                    "de que",
+                    "onde",
+                    "quem"
+                  ]
+                }
+              ],
+              "answers": [
+                "de que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Precisar de» → «tudo de que precisas»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Os colegas com ___ almoço todos os dias são muito divertidos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "quem",
+                    "onde",
+                    "cujos"
+                  ]
+                }
+              ],
+              "answers": [
+                "quem"
+              ],
+              "level": "B1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Construcción de oraciones de relativo conservando la preposición que rige el verbo antes del pronombre relativo.",
+        "points": [
+          "«Precisar de» → «os livros de que preciso»; «gostar de» → «o filme de que gostei».",
+          "«Viajar para» → «a cidade para onde vou»; «falar com» → «a pessoa com quem falei»."
+        ],
+        "table": {
+          "headers": [
+            "Verbo + Prep.",
+            "Oração relativa"
+          ],
+          "rows": [
+            [
+              "precisar de",
+              "Tudo de que precisas está aqui."
+            ],
+            [
+              "falar com",
+              "A amiga com quem falei."
+            ],
+            [
+              "ficar em",
+              "O hotel em que (onde) ficámos."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "As razões pelas quais não fui são pessoais.",
+            "es": "Las razones por las cuales no fui son personales."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Orações condicionais (se + indicativo, imperfeito ou futuro)",
+      "slug": "condicionais",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Os três tipos de orações condicionais",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Se amanhã ___ bom tempo, vamos dar um passeio à praia.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "faz",
+                    "fizer",
+                    "fazia",
+                    "fizesse"
+                  ]
+                }
+              ],
+              "answers": [
+                "fizer"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Condición real/posible en el futuro: «se + conjuntivo futuro (fizer)»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Se eu ___ mais dinheiro, comprava já uma casa junto ao mar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tenho",
+                    "tiver",
+                    "tivesse",
+                    "terei"
+                  ]
+                }
+              ],
+              "answers": [
+                "tivesse"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Condición hipotética/irreal en el presente: «se + imperfeito do conjuntivo (tivesse)»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Se tiveres dúvidas, ___ -me uma mensagem sem hesitar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "envias",
+                    "envia",
+                    "enviaste",
+                    "enviarias"
+                  ]
+                }
+              ],
+              "answers": [
+                "envia"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«Se + conjuntivo futuro, imperativo»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Se nós ___ saído mais cedo, não tínhamos perdido o comboio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "temos",
+                    "tivéssemos",
+                    "tivermos",
+                    "tínhamos"
+                  ]
+                }
+              ],
+              "answers": [
+                "tivéssemos"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Condición irreal en el pasado: «se + mais-que-perfeito do conjuntivo (tivéssemos saído)»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Se ele ___ a verdade, todos o perdoarão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "diz",
+                    "disser",
+                    "dissesse",
+                    "dirá"
+                  ]
+                }
+              ],
+              "answers": [
+                "disser"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Conjuntivo futuro de «dizer»: «disser»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Se eu ___ tu, aceitava essa proposta de trabalho imediatamente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sou",
+                    "for",
+                    "fosse",
+                    "serei"
+                  ]
+                }
+              ],
+              "answers": [
+                "fosse"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Consejo hipotético: «Se eu fosse tu...»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Se chover muito no domingo, ___ em casa a ver filmes.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ficávamos",
+                    "ficaremos",
+                    "ficássemos",
+                    "ficámos"
+                  ]
+                }
+              ],
+              "answers": [
+                "ficaremos"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Se + conjuntivo futuro, futuro/presente do indicativo»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Se eles ___ português, conseguiriam o emprego em Lisboa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "falam",
+                    "falarem",
+                    "falassem",
+                    "falarão"
+                  ]
+                }
+              ],
+              "answers": [
+                "falassem"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Se ___ algum problema com a reserva, liga para a receção.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "houver",
+                    "houvesse",
+                    "haverá"
+                  ]
+                }
+              ],
+              "answers": [
+                "houver"
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Eu iria contigo ao concerto se não ___ de trabalhar até tarde.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tenho",
+                    "tiver",
+                    "tivesse",
+                    "terei"
+                  ]
+                }
+              ],
+              "answers": [
+                "tivesse"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Quando ___ frio no inverno, ligo sempre o aquecimento.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "faz",
+                    "fez",
+                    "faria",
+                    "fizesse"
+                  ]
+                }
+              ],
+              "answers": [
+                "faz"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Verdad general o hábito repetido: presente de indicativo."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Se nós ___ tempo amanhã, passamos por tua casa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "temos",
+                    "tivermos",
+                    "tivéssemos",
+                    "teremos"
+                  ]
+                }
+              ],
+              "answers": [
+                "tivermos"
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Se tu ___ mais devagar, eu percebia tudo o que dizes.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "falas",
+                    "falares",
+                    "falasses",
+                    "falaste"
+                  ]
+                }
+              ],
+              "answers": [
+                "falasses"
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Se vocês ___ o comboio das oito, chegam ao Porto antes do almoço.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "apanham",
+                    "apanharem",
+                    "apanhassem",
+                    "apanharam"
+                  ]
+                }
+              ],
+              "answers": [
+                "apanharem"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Conjuntivo futuro (3.ª p. pl.): «apanharem»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Las oraciones condicionales con «se» se dividen en tres tipos según su grado de probabilidad.",
+        "points": [
+          "Real/posible en el futuro: Se + conjuntivo futuro + presente/futuro/imperativo («Se fizer sol, vamos à praia»).",
+          "Hipotética/irreal en el presente: Se + imperfeito do conjuntivo + condicional/imperfeito («Se tivesse dinheiro, comprava uma casa»).",
+          "Irreal en el pasado: Se + mais-que-perfeito do conjuntivo + condicional composto/mais-que-perfeito («Se tivéssemos saído cedo, não tínhamos perdido o comboio»)."
+        ],
+        "table": {
+          "headers": [
+            "Tipo",
+            "Oração com «se»",
+            "Oração principal"
+          ],
+          "rows": [
+            [
+              "1.º Possível (futuro)",
+              "Se + conj. futuro (fizer, tiver)",
+              "Presente / Futuro / Imperativo"
+            ],
+            [
+              "2.º Hipotética (presente)",
+              "Se + conj. imperfeito (fizesse, tivesse)",
+              "Condicional / Imperfeito"
+            ],
+            [
+              "3.º Irreal (passado)",
+              "Se + m-q-p conj. (tivesse feito)",
+              "Condicional / M-q-p indicativo"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Se eu fosse tu, aceitava a proposta.",
+            "es": "Si yo fuera tú, aceptaría la propuesta."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Discurso indireto",
+      "slug": "discurso-indireto",
+      "level": "B2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Passar do discurso direto para o indireto",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "A Ana disse: «Estou muito cansada.» → A Ana disse que ___ muito cansada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "está",
+                    "estava",
+                    "esteve",
+                    "estará"
+                  ]
+                }
+              ],
+              "answers": [
+                "estava"
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "Presente de indicativo pasa a pretérito imperfeito («estava»)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "O Pedro disse: «Vou ao Porto amanhã.» → O Pedro disse que ia ao Porto ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "amanhã",
+                    "no dia seguinte",
+                    "ontem",
+                    "na véspera"
+                  ]
+                }
+              ],
+              "answers": [
+                "no dia seguinte"
+              ],
+              "level": "B2",
+              "variant": "pt",
+              "note": "«Amanhã» cambia a «no dia seguinte»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Eles disseram: «Comprámos os bilhetes ontem.» → Eles disseram que ___ os bilhetes na véspera.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "compram",
+                    "tinham comprado",
+                    "comprariam",
+                    "compraram"
+                  ]
+                }
+              ],
+              "answers": [
+                "tinham comprado"
+              ],
+              "level": "B2",
+              "variant": "pt",
+              "note": "Pretérito perfeito pasa a mais-que-perfeito («tinham comprado»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Ela perguntou-me: «Podes ajudar-me?» → Ela perguntou-me ___ a podia ajudar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "se",
+                    "como",
+                    "quando"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "Pregunta total en estilo indirecto se introduce con «se»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O chefe disse: «Terminarei o relatório na sexta.» → O chefe disse que ___ o relatório na sexta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "termina",
+                    "terminaria",
+                    "terminou",
+                    "terminava"
+                  ]
+                }
+              ],
+              "answers": [
+                "terminaria"
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "Futuro simples pasa a condicional («terminaria»)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O João disse: «Moro aqui há cinco anos.» → O João disse que morava ___ havia cinco anos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "aqui",
+                    "ali",
+                    "cá",
+                    "neste lugar"
+                  ]
+                }
+              ],
+              "answers": [
+                "ali"
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "«Aqui» cambia a «ali / lá» en estilo indirecto."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "A professora disse: «Façam os exercícios!» → A professora pediu que ___ os exercícios.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "fazem",
+                    "fizessem",
+                    "façam",
+                    "farão"
+                  ]
+                }
+              ],
+              "answers": [
+                "fizessem"
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "Imperativo pasa a imperfeito do conjuntivo («fizessem»)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Ele afirmou: «Não vi ninguém na sala.» → Ele afirmou que não ___ ninguém na sala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vê",
+                    "tinha visto",
+                    "veria",
+                    "via"
+                  ]
+                }
+              ],
+              "answers": [
+                "tinha visto"
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "A Marta disse: «Este livro é meu.» → A Marta disse que ___ livro era dela.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "este",
+                    "aquele",
+                    "isto",
+                    "esse"
+                  ]
+                }
+              ],
+              "answers": [
+                "aquele"
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "«Este» cambia a «aquele»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Eles perguntaram: «Onde fica o museu?» → Eles perguntaram onde ___ o museu.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "fica",
+                    "ficava",
+                    "ficou",
+                    "ficará"
+                  ]
+                }
+              ],
+              "answers": [
+                "ficava"
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O médico disse-me: «Não coma doces.» → O médico recomendou-me que não ___ doces.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "como",
+                    "comesse",
+                    "coma",
+                    "comia"
+                  ]
+                }
+              ],
+              "answers": [
+                "comesse"
+              ],
+              "level": "B2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Ela disse: «Hoje tenho muito trabalho.» → Ela disse que ___ tinha muito trabalho.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "hoje",
+                    "naquele dia",
+                    "amanhã",
+                    "ontem"
+                  ]
+                }
+              ],
+              "answers": [
+                "naquele dia"
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "«Hoje» cambia a «naquele dia»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Tu disseste: «Quero aprender português.» → Tu disseste que ___ aprender português.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "queres",
+                    "querias",
+                    "quiseste",
+                    "quererás"
+                  ]
+                }
+              ],
+              "answers": [
+                "querias"
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Ele contou: «Ontem fui ao teatro.» → Ele contou que ___ tinha ido ao teatro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ontem",
+                    "na véspera",
+                    "amanhã",
+                    "hoje"
+                  ]
+                }
+              ],
+              "answers": [
+                "na véspera"
+              ],
+              "level": "B2",
+              "variant": "both",
+              "note": "«Ontem» cambia a «na véspera» (o «no dia anterior»)."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Al pasar del discurso directo al indirecto con un verbo introductor en pasado («disse que...»), retroceden los tiempos verbales, los pronombres y las referencias de lugar y tiempo.",
+        "points": [
+          "Presente → imperfeito (estou → estava); Perfeito → mais-que-perfeito (comprei → tinha comprado); Futuro → condicional (farei → faria); Imperativo → imperfeito do conjuntivo (façam → fizessem).",
+          "hoje → naquele dia; amanhã → no dia seguinte; ontem → na véspera; aqui → ali; este → aquele."
+        ],
+        "table": {
+          "headers": [
+            "Discurso direto",
+            "Discurso indireto"
+          ],
+          "rows": [
+            [
+              "Presente (estou)",
+              "Imperfeito (estava)"
+            ],
+            [
+              "Perfeito (comprei)",
+              "Mais-que-perfeito (tinha comprado)"
+            ],
+            [
+              "Futuro (terminarei)",
+              "Condicional (terminaria)"
+            ],
+            [
+              "hoje / amanhã / ontem",
+              "naquele dia / no dia seguinte / na véspera"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Ele disse que ia viajar no dia seguinte.",
+            "es": "Él dijo que iba a viajar al día siguiente."
+          }
+        ]
+      }
+    }
+  ]
+}

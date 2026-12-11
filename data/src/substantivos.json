@@ -1,0 +1,4096 @@
+{
+  "category": "Nouns and Articles",
+  "slug": "substantivos",
+  "topics": [
+    {
+      "title": "Género do substantivo (-ção, -dade, -agem, -ema)",
+      "slug": "genero",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Terminações típicas",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Gostei muito de ouvir ___ canção portuguesa na rádio.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los sustantivos terminados en «-ção» (equivalente a -ción en español) son casi siempre femeninos."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Qual é ___ estação de comboios mais próxima daqui?",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Estação» termina en «-ção», por lo que es femenino. En PT-PT el tren es «comboio»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Lisboa é ___ cidade onde o meu irmão vive há cinco anos.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los sustantivos terminados en «-dade» (como «-dad» en español) son siempre femeninos."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Tens de dizer ___ verdade aos teus pais antes do jantar.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Verdade» termina en «-dade», por lo que es femenino."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Fizemos ___ viagem de autocarro até ao Porto sem problemas.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "¡Ojo! Los sustantivos en «-agem» son femeninos en portugués («a viagem»), aunque en español sean masculinos (el viaje)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Não deixes ___ bagagem sozinha no átrio do aeroporto.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Bagagem» termina en «-agem», por lo que es femenino."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Recebi ___ mensagem da Catarina ontem à noite.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Mensagem» termina en «-agem» y es femenino («a mensagem»), al contrario que «el mensaje» en español."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O meu pai estacionou o carro dentro d___ garagem.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Garagem» es femenino («a garagem» / «da garagem»), a diferencia de «el garaje» en español."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Temos de resolver ___ problema do frigorífico ainda hoje.",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Las palabras de origen griego terminadas en «-ema» son masculinas («o problema»)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Qual é ___ tema da nossa reunião de sexta-feira?",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Tema» termina en «-ema» y es masculino («o tema»)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Atualizaste ___ sistema do teu telemóvel esta manhã?",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Sistema» termina en «-ema» y es masculino («o sistema»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Viste ___ programa de culinária que deu ontem na televisão?",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los sustantivos de origen griego en «-ama» (como «programa», «drama») son masculinos."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Preciso de confirmar ___ informação sobre os horários da aula.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Informação» termina en «-ção», por lo que es femenino."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Em Portugal, ___ maioridade começa aos dezoito anos.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Maioridade» termina en «-dade» y es femenino."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El género de los sustantivos en portugués coincide muchas veces con el español, pero hay terminaciones clave que permiten predecirlo.",
+        "points": [
+          "Femeninos habituales: -ção (a canção), -são (a decisão), -dade (a cidade), -agem (a viagem, a garagem).",
+          "Masculinos habituales: -ema / -oma (o problema, o tema, o idioma), -ão en muchos objetos (o coração, o avião — salvo excepciones como a mão)."
+        ],
+        "table": {
+          "headers": [
+            "Terminação",
+            "Género",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "-ção, -são, -dade",
+              "Feminino (a)",
+              "a informação, a cidade"
+            ],
+            [
+              "-agem",
+              "Feminino (a)",
+              "a viagem, a paisagem, a mensagem"
+            ],
+            [
+              "-ema, -oma",
+              "Masculino (o)",
+              "o problema, o sistema, o diploma"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A viagem foi ótima e não houve nenhum problema.",
+            "es": "El viaje fue genial y no hubo ningún problema."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Artigos definidos (o, a, os, as)",
+      "slug": "artigos-definidos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: O, a, os, as",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "___ pequeno-almoço está pronto na cozinha.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "O"
+              ],
+              "alternatives": [
+                [
+                  "o"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el desayuno es «o pequeno-almoço» (masculino singular)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Onde puseste ___ minha chávena de café?",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Chávena» (taza en PT-PT) es femenino singular: «a»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "___ comboios para Coimbra costumam chegar a horas.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os"
+              ],
+              "alternatives": [
+                [
+                  "os"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Comboios» es masculino plural: «os»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Já lavaste ___ mãos antes de vir para a mesa?",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "as"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Mãos» es femenino plural: «as»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "___ ecrã do computador está muito sujo hoje.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "O"
+              ],
+              "alternatives": [
+                [
+                  "o"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT la pantalla es «o ecrã» (masculino singular)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "___ casa de banho fica ao fundo do corredor, à direita.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "A"
+              ],
+              "alternatives": [
+                [
+                  "a"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Casa de banho» es femenino singular: «a»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Vou buscar ___ meus óculos porque não vejo bem as letras.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "os"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Óculos» siempre va en masculino plural: «os óculos»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "___ crianças estão a brincar no jardim desde as quatro.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As"
+              ],
+              "alternatives": [
+                [
+                  "as"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Crianças» es femenino plural: «as»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Fecha ___ porta do frigorífico, por favor!",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Porta» es femenino singular: «a»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "___ sumo de laranja natural acabou agora mesmo.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "O"
+              ],
+              "alternatives": [
+                [
+                  "o"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el zumo es «o sumo» (masculino singular)."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Comprei ___ bilhetes para o concerto de sábado.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "os"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Bilhetes» es masculino plural: «os»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "___ lojas do centro fecham às sete da tarde aos sábados.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As"
+              ],
+              "alternatives": [
+                [
+                  "as"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Lojas» es femenino plural: «as»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "___ bebé já adormeceu no berço.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "O"
+              ],
+              "alternatives": [
+                [
+                  "o"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT «bebé» lleva acento agudo y aquí concuerda en masculino singular: «o bebé»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Traz ___ toalha limpa que está em cima da cama.",
+              "hints": [
+                "artigo definido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Toalha» es femenino singular: «a»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los artículos definidos en portugués son «o, a, os, as» (equivalentes a el, la, los, las).",
+        "points": [
+          "¡No existen *el ni *la! Siempre «o» (masculino) y «a» (femenino).",
+          "Se usan delante de países con género (o Brasil, a Espanha, a França, mas Portugal va sin artículo)."
+        ],
+        "table": {
+          "headers": [
+            "Número",
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "Singular",
+              "o (o livro)",
+              "a (a casa)"
+            ],
+            [
+              "Plural",
+              "os (os livros)",
+              "as (as casas)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O carro está na garagem.",
+            "es": "El coche está en el garaje."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Artigos indefinidos (um, uma, uns, umas)",
+      "slug": "artigos-indefinidos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Um, uma, uns, umas",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Quero pedir ___ café e um pastel de nata, por favor.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Café» es masculino singular: «um» (equivalente a «un» en español)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "A minha irmã comprou ___ camisola azul muito quentinha.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uma"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Camisola» (jersey/suéter en PT-PT) es femenino singular: «uma»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Preciso de comprar ___ sapatos novos para o casamento.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uns"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El plural masculino de «um» es «uns» (¡con «n», nunca *unos!)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Ontem encontrei ___ moedas antigas dentro desta caixa.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "umas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El plural femenino de «uma» es «umas» (sin «n» ni «s» extra: nunca *unas)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Tenho ___ amigo brasileiro que mora em Braga.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Amigo» es masculino singular: «um»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Há ___ farmácia aberta mesmo aqui ao virar da esquina.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uma"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Farmácia» es femenino singular: «uma»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Vou passar ___ dias a casa dos meus avós no Alentejo.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uns"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Dias» es masculino plural: «uns dias» (unos días)."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Trouxe ___ flores para pôr na jarra da sala.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "umas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Flores» es femenino plural: «umas»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Estou à procura de ___ apartamento perto do metro.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Apartamento» es masculino singular: «um»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Ele deu-me ___ boa ideia para a festa de aniversário.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uma"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Boa ideia» es femenino singular: «uma»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Comprámos ___ livros usados na feira da ladra.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uns"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Livros» es masculino plural: «uns»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Ainda faltam ___ semanas para as férias de verão.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "umas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Semanas» es femenino plural: «umas»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Podes emprestar-me ___ guarda-chuva? Está a chover muito.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Guarda-chuva» es masculino singular: «um»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Conheço ___ padaria excelente perto do meu trabalho.",
+              "hints": [
+                "artigo indefinido"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uma"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Padaria» es femenino singular: «uma»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los artículos indefinidos son «um, uma, uns, umas» (equivalentes a un, una, unos, unas).",
+        "points": [
+          "Fíjate en que los plurales terminan en -ns / -mas («uns», «umas»), nunca *unos/*unas.",
+          "Con «em» y «de» pueden contraerse en «num, numa, nuns, numas» y «dum, duma»."
+        ],
+        "table": {
+          "headers": [
+            "Número",
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "Singular",
+              "um (um amigo)",
+              "uma (uma amiga)"
+            ],
+            [
+              "Plural",
+              "uns (uns amigos)",
+              "umas (umas amigas)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Comprei uns livros e uma revista.",
+            "es": "Compré unos libros y una revista."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Definido ou indefinido?",
+      "slug": "artigos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Escolha no contexto",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Ontem adotei ___ cão muito meigo que estava no canil.",
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "um",
+                    "o",
+                    "uns",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Primera mención de un perro no conocido previamente por el interlocutor: se usa el indefinido «um»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ sol nasce todos os dias a este.",
+              "blanks": 1,
+              "answers": [
+                "O"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "O",
+                    "Um",
+                    "A",
+                    "Uma"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Para elementos únicos en la naturaleza («o sol», «a lua») se usa siempre el artículo definido."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Preciso de ___ caneta qualquer para assinar este papel.",
+              "blanks": 1,
+              "answers": [
+                "uma"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "uma",
+                    "a",
+                    "um",
+                    "o"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Qualquer» indica un bolígrafo cualquiera, no uno específico: se usa «uma»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Podes passar-me ___ sal que está ao teu lado?",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "um",
+                    "a",
+                    "uma"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Es una sal específica («que está ao teu lado»), por eso va con artículo definido «o»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Ali à frente há ___ banco onde nos podemos sentar.",
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "um",
+                    "o",
+                    "uns",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con el verbo «haver» (hay) para presentar algo nuevo en el contexto se usa el indefinido «um»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "___ diretora da nossa escola vai falar connosco às dez.",
+              "blanks": 1,
+              "answers": [
+                "A"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "A",
+                    "Uma",
+                    "O",
+                    "Um"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Solo hay una directora en nuestra escuela («da nossa escola»): se usa el definido «A»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Vimos ___ filme ótimo ontem, mas já não me lembro do título.",
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "um",
+                    "o",
+                    "uma",
+                    "a"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Mencionas la película por primera vez sin identificarla: se usa «um»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Adoro ___ praias do Algarve no mês de setembro.",
+              "blanks": 1,
+              "answers": [
+                "as"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "as",
+                    "umas",
+                    "os",
+                    "uns"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Tras «adorar/gostar de» hablando de un conjunto específico («do Algarve») se usa el definido «as»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Tenho ___ dúvida sobre este exercício de gramática.",
+              "blanks": 1,
+              "answers": [
+                "uma"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "uma",
+                    "a",
+                    "umas",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Indicas que tienes una duda (sin especificar todavía cuál): «uma dúvida»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ chaves que encontraste no chão são minhas.",
+              "blanks": 1,
+              "answers": [
+                "As"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "As",
+                    "Umas",
+                    "Os",
+                    "Uns"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Son unas llaves concretas («que encontraste no chão»): se usa «As»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Queres beber ___ copo de água antes de sairmos?",
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "um",
+                    "o",
+                    "uma",
+                    "a"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Para ofrecer una cantidad o unidad indeterminada («un vaso de agua») se usa «um»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ comboio das oito para Lisboa já partiu.",
+              "blanks": 1,
+              "answers": [
+                "O"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "O",
+                    "Um",
+                    "Os",
+                    "Uns"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Está perfectamente identificado («das oito para Lisboa»), por lo que lleva «O»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Conheci ___ rapazes simpáticos no curso de verão.",
+              "blanks": 1,
+              "answers": [
+                "uns"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "uns",
+                    "os",
+                    "umas",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Algunos chicos nuevos que el oyente no conoce: «uns rapazes»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Fecha ___ janela da sala porque está muito frio lá fora.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "uma",
+                    "as",
+                    "umas"
+                  ]
+                }
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Ambos interlocutores saben qué ventana es («a janela da sala»): se usa «a»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Usa el artículo definido (o, a, os, as) para algo concreto o ya conocido, y el indefinido (um, uma, uns, umas) para presentar algo por primera vez o indeterminado.",
+        "points": [
+          "En PT-PT, los posesivos y nombres propios de persona suelen llevar artículo definido («o meu carro», «a Maria»).",
+          "Para profesiones o tras «ser» sin adjetivo, suele omitirse el indefinido («Ela é médica»)."
+        ],
+        "table": {
+          "headers": [
+            "Tipo",
+            "Formas",
+            "Uso"
+          ],
+          "rows": [
+            [
+              "Definido",
+              "o, a, os, as",
+              "Algo específico, conhecido ou único"
+            ],
+            [
+              "Indefinido",
+              "um, uma, uns, umas",
+              "Algo novo, não específico ou aproximado"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Tenho um cão. O cão chama-se Bobi.",
+            "es": "Tengo un perro. El perro se llama Bobi."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Plural regular",
+      "slug": "plural",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Substantivos terminados em vogal e ditongo",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Comprei três ___ novos para ler nas férias.",
+              "hints": [
+                "livro"
+              ],
+              "blanks": 1,
+              "answers": [
+                "livros"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Há muitas ___ antigas nesta rua do centro.",
+              "hints": [
+                "casa"
+              ],
+              "blanks": 1,
+              "answers": [
+                "casas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Põe duas ___ de chá em cima da mesa, se faz favor.",
+              "hints": [
+                "chávena"
+              ],
+              "blanks": 1,
+              "answers": [
+                "chávenas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT «chávena» (taza) forma el plural añadiendo -s: «chávenas»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Os meus ___ vêm visitar-nos no próximo domingo.",
+              "hints": [
+                "pai"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Las palabras terminadas en diptongo oral («pai») añaden simplemente -s: «pais»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Todas as ___ do grupo trouxeram bolos para a festa.",
+              "hints": [
+                "mãe"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mães"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Mãe» termina en diptongo nasal y hace el plural regular en -s: «mães»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Tenho duas ___ mais novas que vivem em Aveiro.",
+              "hints": [
+                "irmã"
+              ],
+              "blanks": 1,
+              "answers": [
+                "irmãs"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los sustantivos terminados en «-ã» forman el plural en «-ãs»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Os ___ rápidos ligam Lisboa ao Porto em menos de três horas.",
+              "hints": [
+                "comboio"
+              ],
+              "blanks": 1,
+              "answers": [
+                "comboios"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Já visitaste muitos ___ de arte moderna em Portugal?",
+              "hints": [
+                "museu"
+              ],
+              "blanks": 1,
+              "answers": [
+                "museus"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Terminado en diptongo «-eu», añade -s: «museus»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "As ___ de trânsito são muito claras nesta avenida.",
+              "hints": [
+                "lei"
+              ],
+              "blanks": 1,
+              "answers": [
+                "leis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "¡Ojo! En español es «leyes», pero en portugués «lei» termina en diptongo y solo añade -s: «leis»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Estes ___ grelhados estão deliciosos com batatas cozidas.",
+              "hints": [
+                "peixe"
+              ],
+              "blanks": 1,
+              "answers": [
+                "peixes"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Abre todas as ___ para entrar ar fresco no quarto.",
+              "hints": [
+                "janela"
+              ],
+              "blanks": 1,
+              "answers": [
+                "janelas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Conheço várias ___ bonitas no norte do país.",
+              "hints": [
+                "cidade"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cidades"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Os meus ___ vão jantar connosco na sexta-feira.",
+              "hints": [
+                "amigo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "amigos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Tomámos dois ___ bem quentes depois do almoço.",
+              "hints": [
+                "café"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cafés"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con vocal tónica «-é», simplemente añade -s y mantiene el acento: «cafés»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los sustantivos terminados en vocal o diptongo oral forman el plural añadiendo simplemente «-s».",
+        "points": [
+          "casa → casas; livro → livros; pai → pais.",
+          "Los terminados en -r o -z añaden «-es»: flor → flores, luz → luzes, vez → vezes."
+        ],
+        "table": {
+          "headers": [
+            "Terminação",
+            "Regra",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "Vogal (a, e, i, o, u)",
+              "+ s",
+              "casa → casas, livro → livros"
+            ],
+            [
+              "-r, -z",
+              "+ es",
+              "flor → flores, rapaz → rapazes"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Comprei duas flores e três livros.",
+            "es": "Compré dos flores y tres libros."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Plural especial (-ão, -l, -m, -s, -r)",
+      "slug": "plural-especial",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Plurais em -ão (-ões, -ães, -ãos)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Comprei quatro ___ no mercado para fazer sumo.",
+              "hints": [
+                "limão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "limões"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "La mayoría de los sustantivos en «-ão» forman el plural en «-ões» (como en español -ón → -ones)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Faltam alguns ___ nesta camisa branca.",
+              "hints": [
+                "botão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "botões"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Desenhámos dois ___ vermelhos no cartão de aniversário.",
+              "hints": [
+                "coração"
+              ],
+              "blanks": 1,
+              "answers": [
+                "corações"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Quantos ___ aterram neste aeroporto por hora?",
+              "hints": [
+                "avião"
+              ],
+              "blanks": 1,
+              "answers": [
+                "aviões"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Estudei todas as ___ de português durante o fim de semana.",
+              "hints": [
+                "lição"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lições"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O comboio para em três ___ antes de chegar ao destino.",
+              "hints": [
+                "estação"
+              ],
+              "blanks": 1,
+              "answers": [
+                "estações"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Fui à padaria buscar dois ___ quentes para o lanche.",
+              "hints": [
+                "pão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pães"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Pão» hace el plural en «-ães»: «pães»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os ___ do vizinho ladram sempre que alguém toca à campainha.",
+              "hints": [
+                "cão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cães"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Cão» hace el plural en «-ães»: «cães»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Conhecemos dois ___ muito simpáticos no Algarve.",
+              "hints": [
+                "alemão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "alemães"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Alemão» forma el plural en «-ães»: «alemães»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Os ___ das duas equipas cumprimentaram-se antes do jogo.",
+              "hints": [
+                "capitão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "capitães"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Capitão» forma el plural en «-ães»: «capitães»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Tens as ___ muito frias, queres umas luvas?",
+              "hints": [
+                "mão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mãos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Mão» es una excepción muy frecuente y forma el plural en «-ãos»: «mãos»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Os meus ___ mais velhos já estão casados.",
+              "hints": [
+                "irmão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "irmãos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Irmão» forma el plural en «-ãos»: «irmãos»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Todos os ___ têm direito a participar nas eleições.",
+              "hints": [
+                "cidadão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cidadãos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Las palabras átonas en «-ão» (como «cidadão», «órgão») forman el plural en «-ãos»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Há muitos ___ antigos na biblioteca da universidade.",
+              "hints": [
+                "cristão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cristãos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Cristão» forma el plural en «-ãos»: «cristãos»."
+            }
+          ]
+        },
+        {
+          "title": "Sheet 2: Plurais em -l, -m, -r, -s, -z",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Os ___ da quinta precisam de água fresca todos os dias.",
+              "hints": [
+                "animal"
+              ],
+              "blanks": 1,
+              "answers": [
+                "animais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Las palabras terminadas en «-al» cambian la -l por «-is»: «animais»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "O meu avô lê dois ___ portugueses todas as manhãs.",
+              "hints": [
+                "jornal"
+              ],
+              "blanks": 1,
+              "answers": [
+                "jornais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Os ___ perto da praia estão todos cheios em agosto.",
+              "hints": [
+                "hotel"
+              ],
+              "blanks": 1,
+              "answers": [
+                "hotéis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Terminadas en «-el» tónico: cambian -el por «-éis» con tilde aguda («hotéis»)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Não deixes os ___ importantes em cima da secretária.",
+              "hints": [
+                "papel"
+              ],
+              "blanks": 1,
+              "answers": [
+                "papéis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Desliguem os ___ antes de entrar na sala de cinema.",
+              "hints": [
+                "telemóvel"
+              ],
+              "blanks": 1,
+              "answers": [
+                "telemóveis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En palabras llanas en «-el» (como «telemóvel»), la -l cambia a «-is» y se mantiene el acento: «telemóveis»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Comprei uns ___ brancos novos para a nossa cama.",
+              "hints": [
+                "lençol"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lençóis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Terminadas en «-ol» tónico: cambian -ol por «-óis» («lençóis»)."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Guardaram os ___ de vinho na cave durante anos.",
+              "hints": [
+                "barril"
+              ],
+              "blanks": 1,
+              "answers": [
+                "barris"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Terminadas en «-il» tónico: pierden la -l y añaden -s («barris»)."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Aqueles dois ___ estão a trabalhar na obra desde cedo.",
+              "hints": [
+                "homem"
+              ],
+              "blanks": 1,
+              "answers": [
+                "homens"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Las palabras terminadas en «-m» cambian la -m por «-ns» en plural: «homens»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Fizemos muitas ___ de comboio pela Europa no ano passado.",
+              "hints": [
+                "viagem"
+              ],
+              "blanks": 1,
+              "answers": [
+                "viagens"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Viagem» termina en -m, así que su plural es «viagens» (con «ns»)."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Lisboa tem ___ lindíssimos onde podemos passear à tarde.",
+              "hints": [
+                "jardim"
+              ],
+              "blanks": 1,
+              "answers": [
+                "jardins"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Jardim» → «jardins» (-m cambia a -ns)."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Os nossos ___ de português explicam a matéria muito bem.",
+              "hints": [
+                "professor"
+              ],
+              "blanks": 1,
+              "answers": [
+                "professores"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Las palabras terminadas en «-r» añaden «-es»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Faltam dois ___ para acabarmos este projeto.",
+              "hints": [
+                "mês"
+              ],
+              "blanks": 1,
+              "answers": [
+                "meses"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Mês» pierde el acento circunflejo en plural: «meses»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Já visitaste quantos ___ diferentes até hoje?",
+              "hints": [
+                "país"
+              ],
+              "blanks": 1,
+              "answers": [
+                "países"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«País» mantiene la tilde de hiato en plural: «países»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Acendam as ___ da sala, já está a ficar escuro.",
+              "hints": [
+                "luz"
+              ],
+              "blanks": 1,
+              "answers": [
+                "luzes"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "¡Ojo! En español es «luces» (con c), pero en portugués se mantiene la z: «luzes»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los sustantivos terminados en -ão, -l, -m y -s tienen reglas especiales de plural en portugués.",
+        "points": [
+          "-m cambia siempre a -ns: homem → homens, viagem → viagens, jardim → jardins.",
+          "-al/-el/-ol/-ul cambian -l por -is: jornal → jornais, papel → papéis, azul → azuis.",
+          "-ão tiene 3 plurales: -ões (la mayoría: lição → lições), -ães (pão → pães, cão → cães, alemão → alemães) y -ãos (mão → mãos, irmão → irmãos)."
+        ],
+        "table": {
+          "headers": [
+            "Terminação",
+            "Plural",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "-m",
+              "-ns",
+              "homem → homens, jardim → jardins"
+            ],
+            [
+              "-al / -el / -ol",
+              "-ais / -éis / -óis",
+              "jornal → jornais, hotel → hotéis"
+            ],
+            [
+              "-il (tónico / átono)",
+              "-is / -eis",
+              "barril → barris / fácil → fáceis"
+            ],
+            [
+              "-ão",
+              "-ões / -ães / -ãos",
+              "avião → aviões / pão → pães / mão → mãos"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Comprei dois pães e três jornais.",
+            "es": "Compré dos panes y tres periódicos."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Artigo com preposição (do, da, num, numa, pelo)",
+      "slug": "artigos-contraidos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Contrações com de, em, a, por",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O carro ___ meu tio é azul escuro.",
+              "hints": [
+                "de + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "do"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«de + o» se contrae obligatoriamente en «do»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "A porta ___ cozinha precisa de ser pintada.",
+              "hints": [
+                "de + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "da"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«de + a» = «da»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Gosto muito ___ pastéis de nata desta pastelaria.",
+              "hints": [
+                "de + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«de + os» = «dos»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Os livros estão guardados ___ armário do corredor.",
+              "hints": [
+                "em + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "no"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«em + o» se contrae en «no»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Deixei o teu casaco ___ cadeira da entrada.",
+              "hints": [
+                "em + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "na"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«em + a» se contrae en «na»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Encontrámo-nos ___ cafés da baixa depois das aulas.",
+              "hints": [
+                "em + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«em + os» = «nos»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Vou ___ talho comprar carne para o almoço.",
+              "hints": [
+                "a + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ao"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«a + o» = «ao» (como «al» en español). En PT-PT la carnicería es «o talho»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "A minha mãe foi ___ farmácia buscar uns comprimidos.",
+              "hints": [
+                "a + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "à"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«a + a» lleva acento grave obligatorio: «à» (crase)."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Aos fins de semana vamos ___ jardins do palácio.",
+              "hints": [
+                "a + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "aos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«a + os» = «aos»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Passeámos ___ parque antes de começar a chover.",
+              "hints": [
+                "por + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pelo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«por + o» se contrae obligatoriamente en «pelo»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Obrigado ___ ajuda que me deste ontem com as malas.",
+              "hints": [
+                "por + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pela"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«por + a» = «pela»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Eles moram ___ apartamento pequeno perto da estação.",
+              "hints": [
+                "em + um"
+              ],
+              "blanks": 1,
+              "answers": [
+                "num"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT «em + um» se contrae normalmente en «num»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Jantámos ___ tasca tradicional no centro de Coimbra.",
+              "hints": [
+                "em + uma"
+              ],
+              "blanks": 1,
+              "answers": [
+                "numa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«em + uma» se contrae normalmente en «numa»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "As chaves estão dentro ___ gavetas da sala.",
+              "hints": [
+                "de + as"
+              ],
+              "blanks": 1,
+              "answers": [
+                "das"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«de + as» = «das»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En portugués es obligatorio contraer las preposiciones «de, em, a, por» con los artículos definidos.",
+        "points": [
+          "Nunca digas *em o, *de a, *a o, *por a: siempre «no, da, ao, pela».",
+          "«a + a» lleva acento grave: «à» (voy a la playa = vou à praia)."
+        ],
+        "table": {
+          "headers": [
+            "Prep. \\ Art.",
+            "o",
+            "a",
+            "os",
+            "as"
+          ],
+          "rows": [
+            [
+              "de",
+              "do",
+              "da",
+              "dos",
+              "das"
+            ],
+            [
+              "em",
+              "no",
+              "na",
+              "nos",
+              "nas"
+            ],
+            [
+              "a",
+              "ao",
+              "à",
+              "aos",
+              "às"
+            ],
+            [
+              "por",
+              "pelo",
+              "pela",
+              "pelos",
+              "pelas"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Estou no trabalho e depois vou à praia.",
+            "es": "Estoy en el trabajo y después voy a la playa."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Género diferente do espanhol (o leite, a ponte, o sangue)",
+      "slug": "genero-es-pt",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Armadilhas de género ES → PT",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Queres beber ___ leite quente antes de ir dormir?",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «la leche» (femenino), pero en portugués es masculino: «o leite»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Atravessámos ___ ponte 25 de Abril de comboio.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Trampa ES→PT: en español es «el puente» (masculino), pero en portugués es femenino: «a ponte»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Fiz análises a___ sangue no centro de saúde esta manhã.",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «la sangre» (femenino), pero en portugués es masculino: «o sangue» («ao sangue»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Acho que esta sopa precisa de mais um pouco d___ sal.",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «la sal» (femenino), pero en portugués es masculino: «o sal» («do sal»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Sentámo-nos à sombra d___ árvore grande do jardim.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «el árbol» (masculino), pero en portugués es femenino: «a árvore» («da árvore»)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Como correu ___ viagem até ao Algarve no sábado?",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «el viaje» (masculino), pero en portugués es femenino: «a viagem»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Ainda tens ___ dor de cabeça forte de ontem?",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «el dolor» (masculino), pero en portugués es femenino: «a dor»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Qual é ___ cor preferida da tua irmã?",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «el color» (masculino), pero en portugués es femenino: «a cor»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O bebé tem ___ nariz muito parecido com o do pai.",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Trampa ES→PT: en español es «la nariz» (femenino), pero en portugués es masculino: «o nariz»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Em Portugal, temos ___ costume de tomar café depois do almoço.",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «la costumbre» (femenino), pero en portugués es masculino: «o costume»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Já leste ___ mensagem que te mandei pelo telemóvel?",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Trampa ES→PT: en español es «el mensaje» (masculino), pero en portugués es femenino: «a mensagem»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "A bicicleta está guardada n___ garagem desde outubro.",
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "o",
+                    "as",
+                    "os"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «el garaje» (masculino), pero en portugués es femenino: «a garagem» («na garagem»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Gosto de pôr ___ mel de rosmaninho no chá quando estou constipado.",
+              "blanks": 1,
+              "answers": [
+                "o"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "a",
+                    "os",
+                    "as"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Trampa ES→PT: en español es «la miel» (femenino), pero en portugués es masculino: «o mel»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "___ riso daquela criança alegra toda a casa.",
+              "blanks": 1,
+              "answers": [
+                "O"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "O",
+                    "A",
+                    "Os",
+                    "As"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Trampa ES→PT: en español es «la risa» (femenino), pero en portugués es masculino: «o riso»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Muchos sustantivos frecuentes cambian de género entre el español y el portugués.",
+        "points": [
+          "Masculinos en PT (femeninos en ES): o leite, o sangue, o sal, o mel, o nariz, o sorriso, o costume.",
+          "Femeninos en PT (masculinos en ES): a ponte, a árvore, a cor, a dor, a viagem, a garagem, a ordem."
+        ],
+        "table": {
+          "headers": [
+            "Masculino em PT",
+            "Feminino em PT"
+          ],
+          "rows": [
+            [
+              "o leite (la leche)",
+              "a ponte (el puente)"
+            ],
+            [
+              "o sangue (la sangre)",
+              "a árvore (el árbol)"
+            ],
+            [
+              "o sal (la sal)",
+              "a cor (el color)"
+            ],
+            [
+              "o nariz (la nariz)",
+              "a viagem (el viaje)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O leite está frio. A ponte é comprida.",
+            "es": "La leche está fría. El puente es largo."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Artigo com nomes próprios e possessivos",
+      "slug": "artigo-nomes",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: A Maria, o João e o meu livro em PT-PT",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "___ vai almoçar connosco hoje à uma hora.",
+              "blanks": 1,
+              "answers": [
+                "A Maria"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "A Maria",
+                    "Maria",
+                    "O Maria",
+                    "Uma Maria"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT es habitual y natural usar el artículo definido delante de los nombres de pila cuando se habla de alguien («A Maria», «O João»)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ chegou atrasado ao trabalho por causa do trânsito.",
+              "blanks": 1,
+              "answers": [
+                "O João"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "O João",
+                    "João",
+                    "A João",
+                    "Um João"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT se usa «O João» en tercera persona, al contrario que en español (donde no se pone artículo ante nombres)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Olá, ___! Como estás hoje?",
+              "blanks": 1,
+              "answers": [
+                "Maria"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "Maria",
+                    "a Maria",
+                    "da Maria",
+                    "uma Maria"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "¡Atención! Cuando hablas DIRECTAMENTE con la persona (vocativo), NUNCA se usa artículo: «Olá, Maria!»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Estes óculos de sol são ___.",
+              "blanks": 1,
+              "answers": [
+                "do Pedro"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "do Pedro",
+                    "de Pedro",
+                    "da Pedro",
+                    "ao Pedro"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con nombres de pila conocidos en PT-PT, la preposición «de» se contrae con el artículo: «de + o Pedro = do Pedro»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Fui ao cinema ___ no sábado à noite.",
+              "blanks": 1,
+              "answers": [
+                "com a Sofia"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "com a Sofia",
+                    "com Sofia",
+                    "com o Sofia",
+                    "na Sofia"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT decimos «com a Sofia» (con artículo definido ante el nombre propio)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Já entregaste o trabalho ___?",
+              "blanks": 1,
+              "answers": [
+                "à Catarina"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "à Catarina",
+                    "a Catarina",
+                    "ao Catarina",
+                    "na Catarina"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«a + a Catarina» se contrae obligatoriamente en «à Catarina»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Onde puseste ___ de português?",
+              "blanks": 1,
+              "answers": [
+                "o meu livro"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "o meu livro",
+                    "meu livro",
+                    "a minha livro",
+                    "um meu livro"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT el artículo definido delante del posesivo («o meu livro», «a tua casa») es prácticamente obligatorio."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ fica perto da praia, não fica?",
+              "blanks": 1,
+              "answers": [
+                "A tua casa"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "A tua casa",
+                    "Tua casa",
+                    "O teu casa",
+                    "Uma tua casa"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT se dice «A tua casa» (con artículo definido), a diferencia del español «tu casa»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "___ chegam de Lisboa no comboio das cinco.",
+              "blanks": 1,
+              "answers": [
+                "Os nossos amigos"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "Os nossos amigos",
+                    "Nossos amigos",
+                    "As nossas amigos",
+                    "Uns nossos amigos"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En plural también se usa el artículo definido ante el posesivo en PT-PT: «Os nossos amigos»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Perdi ___ do carro e não consigo entrar.",
+              "blanks": 1,
+              "answers": [
+                "as minhas chaves"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "as minhas chaves",
+                    "minhas chaves",
+                    "os meus chaves",
+                    "umas minhas chaves"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«As minhas chaves» lleva el artículo femenino plural «as»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O carro ___ está estacionado na garagem.",
+              "blanks": 1,
+              "answers": [
+                "do meu pai"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "do meu pai",
+                    "de meu pai",
+                    "da minha pai",
+                    "no meu pai"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Como lleva artículo, «de + o meu pai» se contrae en «do meu pai»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Tens o carregador ___?",
+              "blanks": 1,
+              "answers": [
+                "na tua mochila"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "na tua mochila",
+                    "em tua mochila",
+                    "no teu mochila",
+                    "da tua mochila"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«em + a tua mochila» se contrae en «na tua mochila»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Fernando Pessoa foi um grande poeta; os poemas ___ são famosos no mundo inteiro.",
+              "blanks": 1,
+              "answers": [
+                "de Pessoa"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "de Pessoa",
+                    "do Pessoa",
+                    "da Pessoa",
+                    "no Pessoa"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con figuras históricas o literarias famosas (sobre todo por el apellido) se suele omitir el artículo: «de Pessoa»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Bom dia, ___! Posso fazer uma pergunta sobre a lição?",
+              "blanks": 1,
+              "answers": [
+                "Tiago"
+              ],
+              "options": [
+                {
+                  "options": [
+                    "Tiago",
+                    "o Tiago",
+                    "do Tiago",
+                    "ao Tiago"
+                  ]
+                }
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En vocativo (llamando directamente a alguien) no se usa artículo: «Bom dia, Tiago!»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En PT-PT es muy natural poner artículo definido delante de nombres propios de persona y delante de posesivos.",
+        "points": [
+          "Con personas cercanas: «A Maria chegou», «Vou falar com o João» (pero sin artículo al llamarlos directamente: «Olá, João!»).",
+          "Con posesivos: «o meu livro», «a tua casa» (con contracción: «do meu pai», «na tua escola»)."
+        ],
+        "table": {
+          "headers": [
+            "Uso em PT-PT",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Nome próprio",
+              "A Ana mora no Porto. / O Pedro ligou."
+            ],
+            [
+              "Vocativo (chamar)",
+              "Ana, podes vir aqui? (sem artigo)"
+            ],
+            [
+              "Possessivo",
+              "O meu carro é novo. / A nossa rua."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A minha irmã e o Pedro vêm jantar.",
+            "es": "Mi hermana y Pedro vienen a cenar."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Plural do substantivo e do artigo",
+      "slug": "plural-artigos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Passar artigo e substantivo para o plural",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Comprei ___ na banca da estação.",
+              "hints": [
+                "o jornal (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "os jornais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Artículo «os» + sustantivo en -al → -ais («os jornais»)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "___ da cidade são muito antigos e bonitos.",
+              "hints": [
+                "o jardim (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os jardins"
+              ],
+              "alternatives": [
+                [
+                  "os jardins"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Sustantivos en -m pasan a -ns: «os jardins»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A minha mãe comprou ___ frescas no mercado.",
+              "hints": [
+                "a maçã (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "as maçãs"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«a maçã» → «as maçãs»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "___ estão a dormir no sofá da sala.",
+              "hints": [
+                "o cão (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os cães"
+              ],
+              "alternatives": [
+                [
+                  "os cães"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Plural irregular de «cão»: «os cães»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Preciso de limpar ___ da sala de estar.",
+              "hints": [
+                "a janela (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "as janelas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "___ de Portugal têm água fresca mas limpa.",
+              "hints": [
+                "a praia (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As praias"
+              ],
+              "alternatives": [
+                [
+                  "as praias"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "O professor corrigiu ___ todos ontem à noite.",
+              "hints": [
+                "o exame (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "os exames"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Esta receita leva ___ bem maduros.",
+              "hints": [
+                "um limão (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uns limões"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«um» → «uns»; «limão» → «limões»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "___ do restaurante foram muito simpáticos connosco.",
+              "hints": [
+                "o empregado (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os empregados"
+              ],
+              "alternatives": [
+                [
+                  "os empregados"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Já arrumei ___ todas na estante do quarto.",
+              "hints": [
+                "a caixa (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "as caixas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "___ daquela escola aprendem duas línguas.",
+              "hints": [
+                "o aluno (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os alunos"
+              ],
+              "alternatives": [
+                [
+                  "os alunos"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Comprei ___ muito confortáveis para caminhar.",
+              "hints": [
+                "um sapato (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uns sapatos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "___ de comboio pelo norte são lindas.",
+              "hints": [
+                "a viagem (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "As viagens"
+              ],
+              "alternatives": [
+                [
+                  "as viagens"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«a viagem» → «as viagens» (-m pasa a -ns)."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "___ chegaram cedo para a cerimónia.",
+              "hints": [
+                "o convidado (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Os convidados"
+              ],
+              "alternatives": [
+                [
+                  "os convidados"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En portugués, tanto el artículo como el sustantivo (y el adjetivo) concuerdan obligatoriamente en plural.",
+        "points": [
+          "o → os; a → as; um → uns; uma → umas.",
+          "Aplica a la vez la regla de plural del sustantivo (-s, -es, -ns, -is, -ões/-ães)."
+        ],
+        "table": {
+          "headers": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "o jornal",
+              "os jornais"
+            ],
+            [
+              "o jardim",
+              "os jardins"
+            ],
+            [
+              "o cão",
+              "os cães"
+            ],
+            [
+              "a viagem",
+              "as viagens"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Os jardins da cidade estão floridos.",
+            "es": "Los jardines de la ciudad están floridos."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Feminino de profissões (professora, atriz, poetisa)",
+      "slug": "feminino",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Formar o feminino de profissões e títulos",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "A minha tia é ___ de História numa escola secundária.",
+              "hints": [
+                "professor (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "professora"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Terminados en -or añaden -a: «professora»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Aquela ___ portuguesa ganhou um prémio internacional de cinema.",
+              "hints": [
+                "ator (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "atriz"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Femenino irregular de «ator»: «atriz»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Florbela Espanca foi uma grande ___ portuguesa do século XX.",
+              "hints": [
+                "poeta (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "poetisa"
+              ],
+              "alternatives": [
+                [
+                  "poeta"
+                ]
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Femenino tradicional de «poeta»: «poetisa» (también se usa «a poeta»)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "A ___ explicou o funcionamento do projeto na reunião.",
+              "hints": [
+                "diretor (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "diretora"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A nova ___ do romance apresentou o livro em Lisboa.",
+              "hints": [
+                "autor (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "autora"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "A ___ de família receitou-me repouso durante três dias.",
+              "hints": [
+                "médico (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "médica"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A ___ do processo disse que o contrato está correto.",
+              "hints": [
+                "advogado (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "advogada"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "A minha prima trabalha como ___ civil numa empresa do Porto.",
+              "hints": [
+                "engenheiro (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "engenheira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "A ___ principal do jornal publicou uma entrevista hoje.",
+              "hints": [
+                "jornalista (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "jornalista"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Los sustantivos terminados en -ista son invariables: «o/a jornalista»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A ___ do hotel foi muito prestável quando chegámos.",
+              "hints": [
+                "rececionista (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "rececionista"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Invariable en -ista: «a rececionista»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "A ___ do restaurante preparou um prato especial de bacalhau.",
+              "hints": [
+                "cozinheiro (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cozinheira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "A ___ deu a sentença no final do julgamento.",
+              "hints": [
+                "juiz (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "juíza"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Juiz» → «juíza» (lleva tilde en la í por hiato)."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "A ___ de violino tocou uma peça de Mozart.",
+              "hints": [
+                "músico (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "música"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«O músico / a música» (también «a musicista»)."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A ___ da loja ajudou-me a escolher o tamanho certo.",
+              "hints": [
+                "vendedor (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vendedora"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El femenino de las profesiones sigue reglas parecidas al español, pero con algunas formas propias que conviene recordar.",
+        "points": [
+          "-o → -a (médico → médica); -or → -ora (professor → professora, diretor → diretora).",
+          "Irregulares frecuentes: ator → atriz; poeta → poetisa (o a poeta); juiz → juíza.",
+          "Terminados en -ista son invariables: o/a jornalista, o/a rececionista."
+        ],
+        "table": {
+          "headers": [
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "o professor",
+              "a professora"
+            ],
+            [
+              "o ator",
+              "a atriz"
+            ],
+            [
+              "o juiz",
+              "a juíza"
+            ],
+            [
+              "o jornalista",
+              "a jornalista"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Ela é uma ótima atriz e escritora.",
+            "es": "Ella es una gran actriz y escritora."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Diminutivos e aumentativos (-inho, -zinho, -ão)",
+      "slug": "diminutivos",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Formação afetiva e de tamanho",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Que ___ tão bonito e fofinho tens ao colo!",
+              "hints": [
+                "cão (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cãozinho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Palabras terminadas en diptongo nasal (-ão) forman el diminutivo con «-zinho»: «cãozinho»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Moro numa ___ branca mesmo junto ao mar.",
+              "hints": [
+                "casa (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "casinha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Casa» → «casinha»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Espera só um ___, já vou ter contigo!",
+              "hints": [
+                "bocado (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "bocadinho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Muy frecuente en PT-PT: «um bocadinho» (= un ratito / un poquito)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "A minha sobrinha tem umas ___ muito pequeninas.",
+              "hints": [
+                "mão (diminutivo pl.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mãozinhas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Mão» → «mãozinha» (pl. «mãozinhas»)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O meu avô tem um ___ antigo muito grande na sala.",
+              "hints": [
+                "carro (aumentativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "carrão"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Aumentativo habitual en «-ão»: «carrão»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Hoje está um ___ delicioso; vamos almoçar na esplanada.",
+              "hints": [
+                "sol (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "solzinho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Palabras terminadas en -l usan «-zinho»: «solzinho»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Comi uma fatia de bolo e tomei um ___ depois do almoço.",
+              "hints": [
+                "café (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cafezinho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Agudas terminadas en vocal tónica usan «-zinho» (sin tilde): «cafezinho»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Que ___ enorme compraste para a festa!",
+              "hints": [
+                "casa (aumentativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "casarão"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Aumentativo irregular de «casa»: «casarão»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "O bebé dormiu na sua ___ de madeira.",
+              "hints": [
+                "cama (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "caminha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Aquele jogador marcou um ___ incrível no último minuto!",
+              "hints": [
+                "golo (aumentativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "golaço"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Aumentativo expresivo de «golo»: «golaço» (o «golão»)."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Podes cortar-me uma ___ de queijo bem fina?",
+              "hints": [
+                "fatia (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "fatinha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Passa cá por casa ao fim da tarde; fazemos um ___ rápido.",
+              "hints": [
+                "lanche (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lanchinho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Traz um ___ de água fresca, por favor.",
+              "hints": [
+                "copo (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "copinho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Aquela é uma ___ muito simpática e acolhedora.",
+              "hints": [
+                "flor (diminutivo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "florzinha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Terminadas en -r añaden «-zinha»: «florzinha»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los diminutivos (-inho/-zinho) y aumentativos (-ão/-aço) son muy usados en portugués con valor afectivo, amable o de tamaño.",
+        "points": [
+          "Se usa «-inho/-inha» tras consonante o vocal átona final (casa → casinha, copo → copinho).",
+          "Se usa «-zinho/-zinha» tras vocal tónica, diptongo o -r/-l/-m/-ão (café → cafezinho, cão → cãozinho, flor → florzinha)."
+        ],
+        "table": {
+          "headers": [
+            "Sufixo",
+            "Quando usar",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "-inho / -inha",
+              "Regra geral (vogal átona cai)",
+              "casa → casinha, bocado → bocadinho"
+            ],
+            [
+              "-zinho / -zinha",
+              "Vogal tónica, nasal, -r, -l",
+              "cão → cãozinho, café → cafezinho, flor → florzinha"
+            ],
+            [
+              "-ão / -ona / -aço",
+              "Aumentativo",
+              "carro → carrão, casa → casarão, golo → golaço"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Espera um bocadinho, já vou!",
+            "es": "Espera un ratito, ¡ya voy!"
+          }
+        ]
+      }
+    }
+  ]
+}

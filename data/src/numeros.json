@@ -1,0 +1,2133 @@
+{
+  "category": "Numbers, Time and Dates",
+  "slug": "numeros",
+  "topics": [
+    {
+      "title": "Números de 0 a 20",
+      "slug": "0-20",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Escrever de zero a vinte (um/uma, dois/duas, dezasseis, dezassete, dezanove)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Hoje está muito frio: os termómetros marcam ___ graus.",
+              "hints": [
+                "0"
+              ],
+              "blanks": 1,
+              "answers": [
+                "zero"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués se escribe «zero» con «z» inicial (en español, cero)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Quero pedir ___ café curto no balcão, por favor.",
+              "hints": [
+                "1 (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El masculino «um» no se acorta a *un como en español."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "De manhã bebo sempre ___ chávena de chá verde.",
+              "hints": [
+                "1 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uma"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Femenino: «uma». En PT-PT la taza se llama «chávena»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O bilhete do autocarro custa apenas ___ euros.",
+              "hints": [
+                "2 (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dois"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Masculino «dois» (nunca *dos). En PT-PT el autobús es «autocarro»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Comprei ___ camisolas novas para o inverno.",
+              "hints": [
+                "2 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "duas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués el número 2 tiene género: «dois» (masc.) y «duas» (fem.)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "A minha irmã tem ___ filhos pequenos.",
+              "hints": [
+                "6"
+              ],
+              "blanks": 1,
+              "answers": [
+                "seis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Há ___ ovos frescos na caixa do frigorífico.",
+              "hints": [
+                "12"
+              ],
+              "blanks": 1,
+              "answers": [
+                "doze"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Se escribe «doze» con «z» (en español, doce). En PT-PT, «frigorífico» = nevera."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "O meu primo João faz ___ anos na próxima semana.",
+              "hints": [
+                "14"
+              ],
+              "blanks": 1,
+              "answers": [
+                "catorze"
+              ],
+              "alternatives": [
+                [
+                  "quatorze"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT la grafía habitual es «catorze» con «c» y «z»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Esperei pelo comboio durante ___ minutos na estação.",
+              "hints": [
+                "15"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quinze"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«quinze» con «z» (en español, quince). En PT-PT, «comboio» = tren."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Na minha turma de português somos ___ alunos.",
+              "hints": [
+                "16"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dezasseis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "¡Forma 100% PT-PT: «dezasseis» (con «a» y «ss»)! En Brasil es *dezesseis."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "A minha sobrinha tem ___ anos e estuda no liceu.",
+              "hints": [
+                "17"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dezassete"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "¡Forma 100% PT-PT: «dezassete» (con «a» y «ss»)! En Brasil es *dezessete."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O restaurante fecha às ___ horas aos domingos.",
+              "hints": [
+                "18"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dezoito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués es «dezoito» (sin «i» antes de la «z», distinto de dieciocho)."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Comprei este casaco numa loja por ___ euros.",
+              "hints": [
+                "19"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dezanove"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "¡Forma 100% PT-PT: «dezanove» (con «a»)! En Brasil es *dezenove."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "O supermercado fica a ___ metros da minha casa.",
+              "hints": [
+                "20"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vinte"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«vinte» (no *veinte)."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los números del 0 al 20 tienen formas propias. Presta especial atención a la concordancia de género de 1 y 2.",
+        "points": [
+          "1 y 2 varían según el género: um/uma, dois/duas (nunca *dos).",
+          "Fíjate en la ortografía: seis, sete, dez, onze, doze, treze, catorze (o quatorze), quinze, dezasseis (PT-PT), dezassete, dezoito, dezanove, vinte."
+        ],
+        "table": {
+          "headers": [
+            "0–5",
+            "6–10",
+            "11–15",
+            "16–20"
+          ],
+          "rows": [
+            [
+              "0 zero",
+              "6 seis",
+              "11 onze",
+              "16 dezasseis (PT)"
+            ],
+            [
+              "1 um / uma",
+              "7 sete",
+              "12 doze",
+              "17 dezassete (PT)"
+            ],
+            [
+              "2 dois / duas",
+              "8 oito",
+              "13 treze",
+              "18 dezoito"
+            ],
+            [
+              "3 três",
+              "9 nove",
+              "14 catorze",
+              "19 dezanove (PT)"
+            ],
+            [
+              "4 quatro / 5 cinco",
+              "10 dez",
+              "15 quinze",
+              "20 vinte"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Tenho dois irmãos e duas irmãs.",
+            "es": "Tengo dos hermanos y dos hermanas."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Números de 1 a 100",
+      "slug": "1-100",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Dezenas e compostos com «e»",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O mês de fevereiro tem quase sempre vinte e oito dias, mas o meu aniversário é no dia ___.",
+              "hints": [
+                "21"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vinte e um"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Las decenas y unidades se unen siempre con «e»: «vinte e um»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Paguei ___ euros pelo jantar de ontem à noite.",
+              "hints": [
+                "25"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vinte e cinco"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Nunca se escribe en una sola palabra: «vinte e cinco» (no *veinticinco)."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Na estante da sala há ___ revistas de música.",
+              "hints": [
+                "32 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "trinta e duas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con sustantivos femeninos, 2 sigue siendo «duas»: «trinta e duas»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O meu pai tem ___ anos de idade.",
+              "hints": [
+                "38"
+              ],
+              "blanks": 1,
+              "answers": [
+                "trinta e oito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O prédio onde moro tem ___ apartamentos.",
+              "hints": [
+                "42"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quarenta e dois"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«quarenta» se escribe con «qu» (en español, cuarenta)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Esta nota vale ___ euros na carteira.",
+              "hints": [
+                "50"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cinquenta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Según el Acordo Ortográfico de 1990, «cinquenta» se escribe sin diéresis y con «q»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A viagem de autocarro até Coimbra demora ___ minutos.",
+              "hints": [
+                "56"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cinquenta e seis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "O livro que estou a ler tem ___ páginas.",
+              "hints": [
+                "64"
+              ],
+              "blanks": 1,
+              "answers": [
+                "sessenta e quatro"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "¡Ojo! 60 es «sessenta» (con «ss») y 4 es «quatro» (con «qu»)."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "O meu avô reformou-se quando fez ___ anos.",
+              "hints": [
+                "70"
+              ],
+              "blanks": 1,
+              "answers": [
+                "setenta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "No confundas «sessenta» (60) con «setenta» (70)."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A minha tia Maria mora no número ___ da Rua da Prata.",
+              "hints": [
+                "77"
+              ],
+              "blanks": 1,
+              "answers": [
+                "setenta e sete"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Na festa de ontem estavam ___ convidados.",
+              "hints": [
+                "83"
+              ],
+              "blanks": 1,
+              "answers": [
+                "oitenta e três"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«oitenta» (80) y «três» (con acento circunflejo ^)."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Este ano colhemos ___ laranjas no quintal.",
+              "hints": [
+                "91 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "noventa e uma"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«noventa» (con «o», no *noventa y...); «uma» concuerda con «laranjas»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Estes ténis estão em promoção por ___ euros.",
+              "hints": [
+                "99"
+              ],
+              "blanks": 1,
+              "answers": [
+                "noventa e nove"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT las zapatillas se llaman «ténis» (con acento agudo)."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A minha bisavó vai festejar ___ anos no próximo mês.",
+              "hints": [
+                "100"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cem"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "100 exacto es «cem» (con «m» final). De 101 a 199 se usa «cento e...»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En portugués, las decenas y unidades se unen siempre con la conjunción «e» (vinte e um, trinta e cinco, noventa e nove).",
+        "points": [
+          "Atención a la ortografía de las decenas: vinte, trinta, quarenta, cinquenta, sessenta (ss), setenta (solo t), oitenta, noventa, cem.",
+          "21 = vinte e um / vinte e uma (concuerda en género si acompaña a un sustantivo)."
+        ],
+        "table": {
+          "headers": [
+            "Dezena",
+            "Exemplo com unidade"
+          ],
+          "rows": [
+            [
+              "20 vinte",
+              "21 vinte e um / uma"
+            ],
+            [
+              "30 trinta",
+              "34 trinta e quatro"
+            ],
+            [
+              "40 quarenta / 50 cinquenta",
+              "52 cinquenta e dois / duas"
+            ],
+            [
+              "60 sessenta / 70 setenta",
+              "68 sessenta e oito"
+            ],
+            [
+              "80 oitenta / 90 noventa / 100 cem",
+              "99 noventa e nove"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A minha mãe tem quarenta e cinco anos.",
+            "es": "Mi madre tiene cuarenta y cinco años."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Compreensão de números",
+      "slug": "compreensao",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Ler por extenso e escrever em algarismos",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O bilhete de comboio custa dezassete euros → ___ €.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "17"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«dezassete» (PT-PT) = 17."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Faltam dezasseis dias para as férias de verão → ___ dias.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "16"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«dezasseis» (PT-PT) = 16."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A minha irmã comprou dezanove velas para o bolo → ___ velas.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "19"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«dezanove» (PT-PT) = 19."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O pequeno-almoço no café ficou por catorze euros → ___ €.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "14"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O autocarro número cinquenta e dois passa de dez em dez minutos → autocarro ___.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "52"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "A avó da Rita tem sessenta e oito anos → ___ anos.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "68"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Recuerda: «sessenta» = 60, «setenta» = 70."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A bateria do meu telemóvel está a setenta e quatro por cento → ___ %.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "74"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el móvil se llama «telemóvel»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "O casaco de lã estava a oitenta e nove euros na montra → ___ €.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "89"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el escaparate se llama «montra»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "A conta do talho deu noventa e cinco euros → ___ €.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "95"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT la carnicería se llama «talho»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Corri cem metros até à paragem do elétrico → ___ m.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "100"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT la parada del tranvía es «paragem do elétrico»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O ecrã do novo computador custa duzentos e trinta euros → ___ €.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "230"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT la pantalla es «ecrã». «duzentos» = 200."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "A renda do quarto é de quinhentos euros por mês → ___ €.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "500"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«quinhentos» = 500 (femenino: quinhentas)."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Este livro de história tem setecentas e vinte páginas → ___ páginas.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "720"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«setecentas» = 700 (con «t», distinto de seiscentas = 600)."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "O concerto no coliseu tem mil e duzentos lugares → ___ lugares.",
+              "hints": [
+                "algarismos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "1200"
+              ],
+              "alternatives": [
+                [
+                  "1.200",
+                  "1 200"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués se usa «e» entre «mil» y las centenas exactas: «mil e duzentos»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Práctica para leer y escribir números compuestos (decenas + unidades + género) en contextos cotidianos (precios, edades, cantidades).",
+        "points": [
+          "Recuerda siempre poner «e» entre decenas y unidades (quarenta e dois).",
+          "Si el número termina en 1 o 2 delante de un sustantivo femenino, cambia a «uma» o «duas» (trinta e duas páginas)."
+        ],
+        "table": {
+          "headers": [
+            "Número",
+            "Por extenso"
+          ],
+          "rows": [
+            [
+              "22 (casas)",
+              "vinte e duas casas"
+            ],
+            [
+              "47",
+              "quarenta e sete"
+            ],
+            [
+              "65",
+              "sessenta e cinco"
+            ],
+            [
+              "89",
+              "oitenta e nove"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O livro tem oitenta e duas páginas.",
+            "es": "El libro tiene ochenta y dos páginas."
+          }
+        ]
+      }
+    },
+    {
+      "title": "As horas (são duas e meia)",
+      "slug": "horas",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Que horas são? (em ponto, e um quarto, e meia, menos um quarto)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O autocarro para Sintra parte exatamente à ___ da tarde.",
+              "hints": [
+                "01:00"
+              ],
+              "blanks": 1,
+              "answers": [
+                "uma"
+              ],
+              "alternatives": [
+                [
+                  "uma hora"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Con «uma» el verbo y el artículo van en singular: «é uma», «à uma»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Vamos tomar café: já são ___ da tarde.",
+              "hints": [
+                "14:30"
+              ],
+              "blanks": 1,
+              "answers": [
+                "duas e meia"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Las horas son femeninas en portugués: «duas e meia» (nunca *dois e meio)."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A aula de português começa às ___ da manhã.",
+              "hints": [
+                "09:15"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nove e um quarto"
+              ],
+              "alternatives": [
+                [
+                  "nove e quinze"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués se dice «e um quarto» (con el artículo «um», no *y cuarto)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Almoçamos sempre ao ___ no restaurante da esquina.",
+              "hints": [
+                "12:00"
+              ],
+              "blanks": 1,
+              "answers": [
+                "meio-dia"
+              ],
+              "alternatives": [
+                [
+                  "meio dia"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«meio-dia» lleva guion y es masculino («ao meio-dia», «é meio-dia»)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Hoje vou deitar-me tarde, à ___.",
+              "hints": [
+                "00:00"
+              ],
+              "blanks": 1,
+              "answers": [
+                "meia-noite"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«meia-noite» es femenino («à meia-noite», «é meia-noite»)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O jantar está pronto: são ___.",
+              "hints": [
+                "19:45"
+              ],
+              "blanks": 1,
+              "answers": [
+                "oito menos um quarto"
+              ],
+              "alternatives": [
+                [
+                  "um quarto para as oito",
+                  "sete e quarenta e cinco"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT es muy común «oito menos um quarto» o «um quarto para as oito»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Todos os dias acordo às ___ em ponto.",
+              "hints": [
+                "08:00"
+              ],
+              "blanks": 1,
+              "answers": [
+                "oito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués se dice «em ponto» (sin artículo, no *en punto)."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "O comboio para o Porto sai às ___ da manhã.",
+              "hints": [
+                "10:20"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dez e vinte"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Tenho uma consulta médica às ___.",
+              "hints": [
+                "15:30"
+              ],
+              "blanks": 1,
+              "answers": [
+                "três e meia"
+              ],
+              "alternatives": [
+                [
+                  "quinze e trinta"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Faltam dez minutos para o almoço: são ___.",
+              "hints": [
+                "11:50"
+              ],
+              "blanks": 1,
+              "answers": [
+                "meio-dia menos dez"
+              ],
+              "alternatives": [
+                [
+                  "dez para o meio-dia",
+                  "onze e cinquenta"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT se usa tanto «meio-dia menos dez» como «dez para o meio-dia»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Os meus filhos saem da escola às ___.",
+              "hints": [
+                "16:15"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quatro e um quarto"
+              ],
+              "alternatives": [
+                [
+                  "quatro e quinze"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O filme no cinema começa às ___.",
+              "hints": [
+                "21:40"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dez menos vinte"
+              ],
+              "alternatives": [
+                [
+                  "vinte para as dez",
+                  "nove e quarenta"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Tomo o pequeno-almoço sempre às ___.",
+              "hints": [
+                "07:30"
+              ],
+              "blanks": 1,
+              "answers": [
+                "sete e meia"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el desayuno se llama «pequeno-almoço»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Saio do escritório exatamente às ___.",
+              "hints": [
+                "18:05"
+              ],
+              "blanks": 1,
+              "answers": [
+                "seis e cinco"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Para decir la hora en portugués se usa el verbo «ser» en plural (são duas horas), salvo con la una (é uma hora) y mediodía/medianoche.",
+        "points": [
+          "«É uma hora», «São duas e meia», «São três e um quarto», «São dez para as quatro» (o «um quarto para as quatro»).",
+          "Para la hora exacta de una cita se usa «às + hora» (a + as = às): «às oito e meia» (pero «à uma hora»)."
+        ],
+        "table": {
+          "headers": [
+            "Hora",
+            "Como se diz"
+          ],
+          "rows": [
+            [
+              "01:00",
+              "É uma hora."
+            ],
+            [
+              "02:30",
+              "São duas e meia."
+            ],
+            [
+              "04:15",
+              "São quatro e um quarto."
+            ],
+            [
+              "07:45",
+              "São oito menos um quarto / um quarto para as oito."
+            ],
+            [
+              "12:00 / 00:00",
+              "É meio-dia / É meia-noite."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O comboio parte às nove e um quarto.",
+            "es": "El tren sale a las nueve y cuarto."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Centenas com género e milhares (duzentas, mil)",
+      "slug": "centenas",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Duzentos/as, trezentos/as, quinhentos/as e mil",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "A biblioteca da escola tem ___ páginas de história.",
+              "hints": [
+                "200 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "duzentas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "De 200 a 900, las centenas concuerdan en género con el sustantivo: «duzentas páginas»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Vieram ___ convidados para o casamento.",
+              "hints": [
+                "300 (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "trezentos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Este livro custou apenas ___ euros.",
+              "hints": [
+                "100 (exato)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cem"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "100 exacto es «cem»; 101–199 es «cento e...»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "A viagem de Lisboa ao Porto tem ___ e vinte quilómetros.",
+              "hints": [
+                "300 (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "trezentos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A associação ajudou ___ famílias no inverno passado.",
+              "hints": [
+                "500 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quinhentas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "500 en portugués se escribe con qu-: «quinhentos / quinhentas»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O museu recebeu ___ visitantes esta semana.",
+              "hints": [
+                "1000"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mil"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Mil» es invariable (nunca *um mil)."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A minha avó comprou ___ gramas de queijo.",
+              "hints": [
+                "400 (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quatrocentos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En portugués «grama» (unidad de peso) es masculino: «quatrocentos gramas»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Faltam ___ pessoas para encher o auditório.",
+              "hints": [
+                "200 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "duzentas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "O prédio tem ___ e cinquenta apartamentos.",
+              "hints": [
+                "100 + ..."
+              ],
+              "blanks": 1,
+              "answers": [
+                "cento"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Entre 101 y 199 se usa siempre «cento e...»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Foram vendidas ___ entradas para o concerto.",
+              "hints": [
+                "600 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "seiscentas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "A cidade celebrou os seus ___ anos de história.",
+              "hints": [
+                "800 (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "oitocentos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Percorremos ___ metros a pé até à praia.",
+              "hints": [
+                "700 (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "setecentos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Naquela quinta há ___ oliveiras antigas.",
+              "hints": [
+                "900 (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "novecentas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A população da vila é de ___ habitantes.",
+              "hints": [
+                "2000"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dois mil"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "100 exacto es «cem»; de 101 a 199 se usa «cento e...». De 200 a 900, las centenas concuerdan en género (duzentos/duzentas).",
+        "points": [
+          "«Mil» es siempre invariable (nunca *um mil ni *mils).",
+          "Entre centenas, decenas y unidades se pone «e»: «duzentos e trinta e quatro»."
+        ],
+        "table": {
+          "headers": [
+            "Número",
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "100 / 101+",
+              "cem / cento e...",
+              "cem / cento e..."
+            ],
+            [
+              "200 / 300",
+              "duzentos / trezentos",
+              "duzentas / trezentas"
+            ],
+            [
+              "400 / 500",
+              "quatrocentos / quinhentos",
+              "quatrocentas / quinhentas"
+            ],
+            [
+              "600–900",
+              "seiscentos... novecentos",
+              "seiscentas... novecentas"
+            ],
+            [
+              "1000",
+              "mil",
+              "mil"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A biblioteca tem duzentas páginas e mil livros.",
+            "es": "La biblioteca tiene doscientas páginas y mil libros."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Números ordinais",
+      "slug": "ordinais",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Do primeiro ao vigésimo",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Esta é a ___ vez que visito o Algarve.",
+              "hints": [
+                "1.ª (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "primeira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Los ordinales concuerdan en género y número: «a primeira vez»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Moro no ___ andar do prédio.",
+              "hints": [
+                "2.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "segundo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Ele ficou em ___ lugar na corrida de domingo.",
+              "hints": [
+                "3.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "terceiro"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Hoje é o ___ dia do mês de maio.",
+              "hints": [
+                "4.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quarto"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A ___ lição do livro explica os pronomes.",
+              "hints": [
+                "5.ª (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quinta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O escritório fica no ___ andar, à direita.",
+              "hints": [
+                "6.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "sexto"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Este é o ___ capítulo da novela.",
+              "hints": [
+                "7.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "sétimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Sétimo» (sin p, tras el Acordo Ortográfico)."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "A minha irmã está no ___ ano da escola.",
+              "hints": [
+                "8.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "oitavo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Ele chegou em ___ lugar na maratona.",
+              "hints": [
+                "9.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nono"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "O ___ mês do ano é outubro.",
+              "hints": [
+                "10.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "décimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O século passado foi o século ___.",
+              "hints": [
+                "20.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vigésimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Esta é a ___ página do relatório.",
+              "hints": [
+                "11.ª (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "décima primeira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "11.º/11.ª = «décimo primeiro / décima primeira»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O ___ classificado recebe uma medalha de prata.",
+              "hints": [
+                "2.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "segundo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Celebrámos o ___ aniversário da empresa ontem.",
+              "hints": [
+                "10.º (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "décimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los números ordinales concuerdan en género y número con el sustantivo (o primeiro dia, a primeira vez).",
+        "points": [
+          "1.º primeiro, 2.º segundo, 3.º terceiro, 4.º quarto, 5.º quinto, 6.º sexto, 7.º sétimo, 8.º oitavo, 9.º nono, 10.º décimo.",
+          "A partir del 11.º se combinan ambas palabras concordadas: 11.ª = décima primeira; 20.º = vigésimo."
+        ],
+        "table": {
+          "headers": [
+            "Ordinal",
+            "Masculino",
+            "Feminino"
+          ],
+          "rows": [
+            [
+              "1.º / 2.º / 3.º",
+              "primeiro / segundo / terceiro",
+              "primeira / segunda / terceira"
+            ],
+            [
+              "4.º / 5.º / 6.º",
+              "quarto / quinto / sexto",
+              "quarta / quinta / sexta"
+            ],
+            [
+              "7.º / 8.º / 9.º",
+              "sétimo / oitavo / nono",
+              "sétima / oitava / nona"
+            ],
+            [
+              "10.º / 20.º",
+              "décimo / vigésimo",
+              "décima / vigésima"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Moro no terceiro andar.",
+            "es": "Vivo en el tercer piso."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Datas, dias e meses",
+      "slug": "datas",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Dias da semana, meses e datas",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O primeiro dia útil da semana em Portugal é ___.",
+              "hints": [
+                "lunes"
+              ],
+              "blanks": 1,
+              "answers": [
+                "segunda-feira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los días laborales llevan «-feira» (con guion) y se escriben con minúscula."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "O último dia útil antes do fim de semana é ___.",
+              "hints": [
+                "viernes"
+              ],
+              "blanks": 1,
+              "answers": [
+                "sexta-feira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "O Natal celebra-se no dia vinte e cinco de ___.",
+              "hints": [
+                "diciembre"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dezembro"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los meses del año en portugués se escriben con minúscula: «dezembro»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O primeiro mês do ano é ___.",
+              "hints": [
+                "enero"
+              ],
+              "blanks": 1,
+              "answers": [
+                "janeiro"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Hoje é dia ___ de março.",
+              "hints": [
+                "1 (data)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "um"
+              ],
+              "alternatives": [
+                [
+                  "primeiro"
+                ]
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el día 1 del mes se dice «dia um» (en PT-BR suele decirse «primeiro»)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O meu aniversário é na ___ à tarde.",
+              "hints": [
+                "miércoles"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quarta-feira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Em ___ faz muito calor em todo o país.",
+              "hints": [
+                "agosto"
+              ],
+              "blanks": 1,
+              "answers": [
+                "agosto"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "A primavera começa em ___.",
+              "hints": [
+                "marzo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "março"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Aos ___ não trabalho; fico em casa a descansar.",
+              "hints": [
+                "domingos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "domingos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A reunião está marcada para ___ de manhã.",
+              "hints": [
+                "martes"
+              ],
+              "blanks": 1,
+              "answers": [
+                "terça-feira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O outono começa no mês de ___.",
+              "hints": [
+                "septiembre"
+              ],
+              "blanks": 1,
+              "answers": [
+                "setembro"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Vamos de férias no mês de ___.",
+              "hints": [
+                "julio"
+              ],
+              "blanks": 1,
+              "answers": [
+                "julho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O jantar é na ___ às oito horas.",
+              "hints": [
+                "jueves"
+              ],
+              "blanks": 1,
+              "answers": [
+                "quinta-feira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "O Dia da Liberdade em Portugal é a vinte e cinco de ___.",
+              "hints": [
+                "abril"
+              ],
+              "blanks": 1,
+              "answers": [
+                "abril"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En portugués, los días laborales llevan «-feira» (segunda-feira a sexta-feira) y tanto los días como los meses se escriben con minúscula.",
+        "points": [
+          "Para indicar un día concreto se usa «na segunda-feira»; para hábito repetido, «às segundas-feiras» o «aos domingos».",
+          "Las fechas se expresan con «dia + número cardinal + de + mês»: «Hoje é dia um de maio» (PT-PT)."
+        ],
+        "table": {
+          "headers": [
+            "Dias da semana",
+            "Meses (minúscula)"
+          ],
+          "rows": [
+            [
+              "segunda-feira, terça-feira",
+              "janeiro, fevereiro, março, abril"
+            ],
+            [
+              "quarta-feira, quinta-feira, sexta-feira",
+              "maio, junho, julho, agosto"
+            ],
+            [
+              "sábado, domingo",
+              "setembro, outubro, novembro, dezembro"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A reunião é na quarta-feira, dia dez de outubro.",
+            "es": "La reunión es el miércoles, día diez de octubre."
+          }
+        ]
+      }
+    }
+  ]
+}

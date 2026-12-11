@@ -1,0 +1,4 @@
+# Cookies and session files
+cookies.txt
+cookies*.txt
+*.session

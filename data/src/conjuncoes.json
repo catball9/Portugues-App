@@ -1,0 +1,2484 @@
+{
+  "category": "Conjunctions",
+  "slug": "conjuncoes",
+  "topics": [
+    {
+      "title": "Conjunções coordenativas (e, mas, ou, porém, pois)",
+      "slug": "coordenativas",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Adição, contraste, alternativa e explicação",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Queria ir ao cinema hoje, ___ estou com muito trabalho para acabar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mas",
+                    "mais",
+                    "e",
+                    "ou"
+                  ]
+                }
+              ],
+              "answers": [
+                "mas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Mas» (sin i) equivale al español «pero». «Mais» es adverbio de cantidad (más)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Preferes beber chá de limão ___ café com leite ao pequeno-almoço?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "e",
+                    "mas",
+                    "ou",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "ou"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Ou» equivale al español «o» para expresar alternativa."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Comprei pão, queijo ___ fiambre na mercearia da esquina.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "y",
+                    "e",
+                    "ou",
+                    "mas"
+                  ]
+                }
+              ],
+              "answers": [
+                "e"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués la conjunción copulativa es siempre «e» (nunca *y)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Leva o guarda-chuva, ___ o céu está muito escuro e vai chover.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mas",
+                    "ou",
+                    "pois",
+                    "nem"
+                  ]
+                }
+              ],
+              "answers": [
+                "pois"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Pois» introduce una explicación o justificación (equivale a «pues / ya que»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O hotel era antigo; ___, os quartos eram muito limpos e confortáveis.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pois",
+                    "porém",
+                    "ou",
+                    "e"
+                  ]
+                }
+              ],
+              "answers": [
+                "porém"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Porém» es un conector adversativo equivalente a «sin embargo / pero»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Não gosto de peixe ___ de marisco; prefiro sempre carne.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "e",
+                    "mas",
+                    "nem",
+                    "ou"
+                  ]
+                }
+              ],
+              "answers": [
+                "nem"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En oraciones negativas se usa «nem» (equivale a «ni»)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Estudei bastante para a prova, ___ não consegui responder à última pergunta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mais",
+                    "mas",
+                    "pois",
+                    "ou"
+                  ]
+                }
+              ],
+              "answers": [
+                "mas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Contraste entre estudiar mucho y no poder responder: «mas»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Podes pagar em dinheiro ___ com cartão multibanco.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "e",
+                    "ou",
+                    "mas",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "ou"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Alternativa entre dos medios de pago: «ou»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O Pedro é muito simpático ___ ajuda sempre os colegas novos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mas",
+                    "ou",
+                    "e",
+                    "porém"
+                  ]
+                }
+              ],
+              "answers": [
+                "e"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Suma de dos cualidades positivas: «e»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Não te atrases, ___ o espetáculo começa exatamente às nove horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mas",
+                    "pois",
+                    "ou",
+                    "porém"
+                  ]
+                }
+              ],
+              "answers": [
+                "pois"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Pois» explica la razón de la advertencia anterior."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O filme era longo, ___ muito interessante do princípio ao fim.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pois",
+                    "ou",
+                    "mas",
+                    "mais"
+                  ]
+                }
+              ],
+              "answers": [
+                "mas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Contraste: largo pero interesante («mas»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "A viagem foi cansativa; ___, valeu a pena visitar o Minho.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porém",
+                    "pois",
+                    "nem",
+                    "e"
+                  ]
+                }
+              ],
+              "answers": [
+                "porém"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Porém» (entre pausas) introduce una oposición."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Hoje não tenho tempo ___ paciência para discutir esse tema.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ou",
+                    "mas",
+                    "nem",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "nem"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Não tenho X nem Y» = no tengo X ni Y."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Vamos ficar em casa a ver um filme ___ preferes sair para jantar?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "e",
+                    "mas",
+                    "ou",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "ou"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Pregunta con dos opciones: «ou»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Las conjunciones coordinativas unen palabras u oraciones independientes: e (y), mas/porém (pero/sin embargo), ou (o), nem (ni), pois (pues).",
+        "points": [
+          "¡Ojo! «y» se escribe «e» (sin tilde) y «pero» se escribe «mas» (sin i; «mais» significa más).",
+          "«Nem» enlaza elementos negativos («não como carne nem peixe»)."
+        ],
+        "table": {
+          "headers": [
+            "Relação",
+            "Conjunções",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Adição",
+              "e, nem",
+              "Comprei pão e queijo. Não bebo café nem chá."
+            ],
+            [
+              "Oposição",
+              "mas, porém",
+              "Queria sair, mas está a chover."
+            ],
+            [
+              "Alternativa",
+              "ou",
+              "Preferes chá ou café?"
+            ],
+            [
+              "Explicação",
+              "pois",
+              "Leva casaco, pois está frio."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O hotel era antigo, mas muito limpo.",
+            "es": "El hotel era antiguo, pero muy limpio."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Que ou porque?",
+      "slug": "que-porque",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Completiva, relativa e causal",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Não fui à festa ontem ___ estava com muita dor de cabeça.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "porque",
+                    "se",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Porque» introduce la causa o motivo de no haber ido."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Acho ___ este restaurante serve o melhor bacalhau da cidade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "que",
+                    "pois",
+                    "porquê"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Que» introduce una oración completiva tras verbos de opinión («achar que», «pensar que»)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "O livro ___ me emprestaste na semana passada é fascinante.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "que",
+                    "pois",
+                    "se"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Pronombre relativo que se refiere a «o livro»: «o livro que me emprestaste»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Levei o casaco ___ estava muito vento na rua.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "porque",
+                    "onde",
+                    "qual"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Causa por la que llevó el abrigo: «porque»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Tenho a certeza de ___ o João vai chegar a horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "que",
+                    "porquê",
+                    "se"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Ter a certeza de que...» = estar seguro de que..."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Chegámos atrasados ao aeroporto ___ houve um acidente na autoestrada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "porque",
+                    "porquê",
+                    "qual"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Causa del retraso: «porque»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Ela disse-me ___ ia viajar para os Açores em agosto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "que",
+                    "porquê",
+                    "quando"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Estilo indirecto con verbo de habla: «disse-me que...»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Não posso comprar esse telemóvel ___ é demasiado caro para mim.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "porque",
+                    "onde",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Explica la razón por la que no puede comprarlo: «porque»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "É importante ___ pratiques português todos os dias, nem que seja dez minutos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "que",
+                    "pois",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Estructura impersonal «é importante que + conjuntivo»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Ficámos em casa ontem à noite ___ estava a chover torrencialmente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "porque",
+                    "porquê",
+                    "se"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Motivo de quedarse en casa: «porque»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "A pessoa ___ telefonou há pouco era o diretor da escola.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "que",
+                    "porquê",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Pronombre relativo sujeto («a pessoa que telefonou»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O bebé está a chorar ___ tem fome e quer o biberão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "porque",
+                    "se",
+                    "onde"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Causa del llanto: «porque»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Espero ___ tenhas uma ótima viagem de regresso a casa!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "que",
+                    "pois",
+                    "porquê"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Verbo de deseo + «que + conjuntivo»: «espero que tenhas»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Não liguei o ar condicionado ___ a janela já estava aberta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "porque",
+                    "se",
+                    "qual"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Razón: «porque»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "«Que» introduce oraciones completivas (tras verbos de opinión o habla) o relativas; «porque» introduce la causa o motivo.",
+        "points": [
+          "«Acho que...», «Disse que...», «O livro que li...» → usa «que».",
+          "Para responder o explicar el motivo («¿por qué? — porque...») → usa «porque»."
+        ],
+        "table": {
+          "headers": [
+            "Conjunção",
+            "Função",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "que",
+              "Completiva / Relativa",
+              "Acho que vai chover. O filme que vimos."
+            ],
+            [
+              "porque",
+              "Causa / Motivo",
+              "Fiquei em casa porque estava doente."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Disse-me que não veio porque estava doente.",
+            "es": "Me dijo que no vino porque estaba enfermo."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Quando, se ou enquanto?",
+      "slug": "quando-se",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Tempo, condição e simultaneidade",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "___ tiveres tempo livre amanhã, liga-me para irmos tomar um café.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Se",
+                    "Enquanto",
+                    "Porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "Se"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Se» expresa condición (puede que tengas tiempo o puede que no)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ eu era criança, passava todos os verões na aldeia dos meus avós.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Se",
+                    "Enquanto",
+                    "Embora"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quando"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Quando» sitúa una época o momento pasado."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Eu preparo o jantar ___ tu pões a mesa e cortas o pão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quando",
+                    "se",
+                    "enquanto",
+                    "mas"
+                  ]
+                }
+              ],
+              "answers": [
+                "enquanto"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Enquanto» (= mientras) expresa dos acciones simultáneas en el tiempo."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "___ não chover este domingo, vamos fazer um piquenique no parque.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Se",
+                    "Enquanto",
+                    "Porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "Se"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Condición futura con conjuntivo futuro: «se não chover»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Avisa-me ___ chegares ao hotel para eu ficar descansado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quando",
+                    "se",
+                    "enquanto",
+                    "porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "quando"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Se da por hecho que llegará al hotel: momento futuro con «quando»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Não gosto de ouvir música alta ___ estou a estudar para um exame.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "enquanto",
+                    "embora",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "enquanto"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Enquanto» indica duración simultánea («mientras estoy estudiando»)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ precisares de ajuda com as malas, diz-me logo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Se",
+                    "Enquanto",
+                    "Pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "Se"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Hipótesis o condición eventual: «se precisares»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ o telefone tocou, eu estava no duche e não pude atender.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Se",
+                    "Enquanto",
+                    "Embora"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quando"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Momento puntual en el pasado que interrumpe otra acción: «quando o telefone tocou»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Podes ler uma revista ___ esperas pela tua vez na sala de espera.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quando",
+                    "se",
+                    "enquanto",
+                    "mas"
+                  ]
+                }
+              ],
+              "answers": [
+                "enquanto"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Acción paralela durante el tiempo de espera: «enquanto esperas»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ fores a Coimbra no próximo mês, não deixes de visitar a biblioteca.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Enquanto",
+                    "Porque",
+                    "Pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quando"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Viaje ya previsto en el futuro: «quando fores»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___ não estudares todos os dias, vai ser difícil passar no exame.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Se",
+                    "Enquanto",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Se"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Condición negativa: «se não estudares»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O meu irmão lavava os pratos ___ eu secava tudo com o pano.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "enquanto",
+                    "quando",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "enquanto"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Dos acciones paralelas en el pasado: «enquanto»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "___ acabar este projeto, vou tirar uma semana de férias.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Enquanto",
+                    "Porque",
+                    "Embora"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quando"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Momento posterior al fin del proyecto: «quando acabar»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "___ quiseres vir connosco ao teatro, ainda há bilhetes disponíveis.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Se",
+                    "Enquanto",
+                    "Pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "Se"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Condición que depende de la voluntad del oyente: «se quiseres»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "«Quando» sitúa un momento en el tiempo (seguro), «se» plantea una condición (eventual) y «enquanto» expresa simultaneidad (= mientras).",
+        "points": [
+          "Con valor de futuro, «quando» y «se» exigen en portugués el conjuntivo futuro («quando chegares», «se tiveres tempo»).",
+          "«Enquanto» indica dos acciones que ocurren al mismo tiempo («Eu cozinho enquanto tu pões a mesa»)."
+        ],
+        "table": {
+          "headers": [
+            "Conjunção",
+            "Valor",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "quando",
+              "Tempo (momento)",
+              "Quando chegares, avisa-me."
+            ],
+            [
+              "se",
+              "Condição (hipótese)",
+              "Se chover, ficamos em casa."
+            ],
+            [
+              "enquanto",
+              "Simultaneidade (mientras)",
+              "Ouço música enquanto estudo."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Se tiveres tempo, liga-me quando saíres.",
+            "es": "Si tienes tiempo, llámame cuando salgas."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Conjunções com conjuntivo (para que, embora, caso, antes que)",
+      "slug": "conj-conjuntivo",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Conjunções que exigem conjuntivo",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "___ esteja a chover muito, vamos sair para dar um passeio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Porque",
+                    "Embora",
+                    "Quando",
+                    "Pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "Embora"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Embora» (= aunque) exige siempre conjuntivo («embora esteja»)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Vou explicar tudo devagar ___ todos compreendam a regra.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "para que",
+                    "embora",
+                    "caso"
+                  ]
+                }
+              ],
+              "answers": [
+                "para que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Para que» introduce finalidad con otro sujeto y rige conjuntivo."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Leva um casaco quente, ___ faça frio lá em cima na serra.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "caso",
+                    "antes que",
+                    "porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "caso"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Caso» (= por si / en caso de que) rige presente de conjuntivo («caso faça»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Temos de sair de casa agora mesmo, ___ o trânsito piore.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "antes que",
+                    "embora",
+                    "caso",
+                    "para que"
+                  ]
+                }
+              ],
+              "answers": [
+                "antes que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Antes que» expresa anterioridad y exige conjuntivo («antes que piore»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "___ não tenhas tempo hoje, podemos deixar a reunião para amanhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Embora",
+                    "Caso",
+                    "Para que",
+                    "Antes que"
+                  ]
+                }
+              ],
+              "answers": [
+                "Caso"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Caso não tenhas» = en caso de que no tengas."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O João foi trabalhar hoje, ___ ainda se sinta um pouco constipado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "embora",
+                    "para que",
+                    "caso"
+                  ]
+                }
+              ],
+              "answers": [
+                "embora"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Concesiva: «embora» (en PT-PT «constipado» = resfriado)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Não podemos assinar o contrato ___ o advogado reveja todas as cláusulas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sem que",
+                    "porque",
+                    "embora",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "sem que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Sem que» (= sin que) rige siempre conjuntivo."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Deixei a chave debaixo do tapete ___ possas entrar se eu não estiver.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "para que",
+                    "antes que",
+                    "porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "para que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Finalidad: «para que possas entrar»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Podes usar o meu computador, ___ tenhas cuidado com os ficheiros.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "desde que",
+                    "antes que",
+                    "porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde que"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«Desde que» + conjuntivo equivale a «siempre que / con tal de que»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Guarda os documentos na pasta ___ se percam com o vento.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "antes que",
+                    "porque",
+                    "desde que"
+                  ]
+                }
+              ],
+              "answers": [
+                "antes que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Antes que se percam» expresa prevención antes de que ocurra algo."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___ o hotel seja simples, o pequeno-almoço é excelente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Caso",
+                    "Embora",
+                    "Para que",
+                    "Antes que"
+                  ]
+                }
+              ],
+              "answers": [
+                "Embora"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Concesión con conjuntivo: «Embora o hotel seja simples...»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Telefona para este número ___ surja algum imprevisto durante a viagem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "caso",
+                    "para que",
+                    "sem que"
+                  ]
+                }
+              ],
+              "answers": [
+                "caso"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Caso surja» = en caso de que surja."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Escrevi a morada num papel ___ não te enganes no caminho.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "para que",
+                    "caso",
+                    "desde que"
+                  ]
+                }
+              ],
+              "answers": [
+                "para que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Finalidad: «para que não te enganes»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Vamos chegar a casa ___ escureça completamente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "antes que",
+                    "embora",
+                    "caso",
+                    "para que"
+                  ]
+                }
+              ],
+              "answers": [
+                "antes que"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Anterioridad: «antes que escureça»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Muchas conjunciones subordinadas exigen obligatoriamente el modo conjuntivo (subjuntivo) en portugués.",
+        "points": [
+          "Concesivas: embora (aunque), ainda que.",
+          "Finales y condicionales/temporales: para que, caso (en caso de que), desde que (siempre que), antes que, sem que."
+        ],
+        "table": {
+          "headers": [
+            "Conjunção",
+            "Sentido",
+            "Exemplo (+ conjuntivo)"
+          ],
+          "rows": [
+            [
+              "embora",
+              "Concessão (aunque)",
+              "Embora esteja frio, vou sair."
+            ],
+            [
+              "para que",
+              "Finalidade (para que)",
+              "Explico para que compreendas."
+            ],
+            [
+              "caso",
+              "Condição (en caso de que)",
+              "Caso precises, telefona-me."
+            ],
+            [
+              "antes que / sem que",
+              "Tempo / Modo",
+              "Sai antes que chova."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Embora seja tarde, ainda vamos a tempo.",
+            "es": "Aunque sea tarde, todavía vamos a tiempo."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Porque, porquê, por que, por quê",
+      "slug": "porque",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Os quatro porquês em português",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "___ é que não vieste à aula de português ontem?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Porque",
+                    "Porquê",
+                    "Por que",
+                    "Por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "Porque"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, en preguntas directas al inicio de frase con «é que», se escribe junto y sin tilde: «Porque é que...?» (en PT-BR suele usarse «Por que»). También se usa «Por que razão...»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Não fui ao cinema ___ estava muito cansado depois do trabalho.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En respuestas y explicaciones causales: «porque» (junto y sin tilde)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Vais sair tão cedo? Diz-me ___!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "porquê"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, al final de frase (o aislado) se escribe junto y con acento circunflejo: «porquê» (en PT-BR: «por quê»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Não compreendo o ___ de tanta confusão com os horários.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "porquê"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Como sustantivo (con artículo «o porquê», «um porquê»), lleva acento: «o porquê»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "A rua ___ passámos ontem estava cheia de flores.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "por que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Cuando equivale a «pela qual / pelo qual» (preposición «por» + relativo «que»), se escribe separado: «por que»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Estava tudo fechado e ninguém sabe ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "porquê"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, al final de una oración interrogativa indirecta se usa «porquê» (junto y con tilde)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Qual é o motivo ___ decidiste mudar de emprego?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "por que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«O motivo por que» (= pelo qual) se escribe separado."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Não comprei as botas ___ não havia o meu número na loja.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Explicación causal: «porque»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "___ razão não me avisaste antes de saíres de casa?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Porque",
+                    "Porquê",
+                    "Por que",
+                    "Por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "Por que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Antes de un sustantivo («razão», «motivo», «caminho»), «por» es preposición y «que» determinante: «Por que razão...?»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Ele explicou-me tudo, mas ainda não entendi o ___ da sua decisão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "porquê"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Sustantivo precedido de «o»: «o porquê»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Os caminhos ___ andei na serra eram muito estreitos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "por que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Equivale a «pelos quais»: «por que» (separado)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Ficaste zangado comigo? Mas ___?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "porquê"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, en pregunta aislada o al final: «Mas porquê?»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "___ não vamos jantar fora hoje para celebrar o teu aniversário?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Porque",
+                    "Porquê",
+                    "Por que",
+                    "Por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "Porque"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, al principio de una pregunta directa (sin sustantivo detrás) se escribe «Porque»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Há sempre um ___ para tudo o que acontece na vida.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "porquê",
+                    "por que",
+                    "por quê"
+                  ]
+                }
+              ],
+              "answers": [
+                "porquê"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Sustantivo tras «um»: «um porquê»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En portugués existen cuatro grafías: «porque», «porquê», «por que» y «por quê», con diferencias claras entre PT-PT y PT-BR en preguntas.",
+        "points": [
+          "«porque» (junto, sin tilde): respuestas/explicaciones y, en PT-PT, también al principio de preguntas directas («Porque é que não vieste?»).",
+          "«porquê» (junto, con tilde): al final de frase en PT-PT («Não sei porquê») y siempre cuando es sustantivo («o porquê»).",
+          "«por que» (separado, sin tilde): cuando equivale a «pelo qual / pela qual» o delante de sustantivo («por que razão?»)."
+        ],
+        "table": {
+          "headers": [
+            "Forma",
+            "Uso (PT-PT)",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "porque",
+              "Causa e perguntas diretas iniciais",
+              "Porque é que choras? — Porque caí."
+            ],
+            [
+              "porquê",
+              "Fim de frase / substantivo",
+              "Ele foi embora e não disse porquê. / O porquê."
+            ],
+            [
+              "por que",
+              "Pelo qual / + substantivo",
+              "A rua por que passei. / Por que razão?"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Porque não vens? Não percebo o porquê.",
+            "es": "¿Por qué no vienes? No entiendo el porqué."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Conjunções subordinativas",
+      "slug": "subordinativas",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Que, porque, se, quando, embora, como",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Ficámos em casa ___ estava a chover muito.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "porque",
+                    "se",
+                    "que"
+                  ]
+                }
+              ],
+              "answers": [
+                "porque"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ esteja cansado, vou ajudar-te a arrumar a sala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Porque",
+                    "Embora",
+                    "Quando",
+                    "Se"
+                  ]
+                }
+              ],
+              "answers": [
+                "Embora"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Embora» (= aunque) lleva conjuntivo."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "___ chegar a casa, telefono-te logo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Embora",
+                    "Quando",
+                    "Porque",
+                    "Se"
+                  ]
+                }
+              ],
+              "answers": [
+                "Quando"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "___ não tiveres pressa, podemos ir a pé até ao centro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Quando",
+                    "Se",
+                    "Embora",
+                    "Porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "Se"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "___ estava muito trânsito, chegámos vinte minutos atrasados.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Embora",
+                    "Como",
+                    "Se",
+                    "Para que"
+                  ]
+                }
+              ],
+              "answers": [
+                "Como"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Como» al inicio de frase introduce causa (= como / puesto que)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Acho ___ este exercício está muito bem explicado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "que",
+                    "embora",
+                    "se"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Estudou muito ___ pudesse entrar na universidade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "para que",
+                    "embora",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "para que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ acabes o trabalho mais cedo, passa pelo café.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Embora",
+                    "Caso",
+                    "Porque",
+                    "Como"
+                  ]
+                }
+              ],
+              "answers": [
+                "Caso"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Não sei ___ ela vem jantar connosco hoje.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "se",
+                    "embora",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ o tempo esteja bom, não vamos à praia hoje.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Porque",
+                    "Embora",
+                    "Como",
+                    "Se"
+                  ]
+                }
+              ],
+              "answers": [
+                "Embora"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Saímos de casa ___ deixou de chover.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "embora",
+                    "assim que",
+                    "caso",
+                    "para que"
+                  ]
+                }
+              ],
+              "answers": [
+                "assim que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Assim que» = en cuanto / tan pronto como."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ me disseste a verdade, não estou zangado contigo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Embora",
+                    "Como",
+                    "Para que",
+                    "Antes que"
+                  ]
+                }
+              ],
+              "answers": [
+                "Como"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Não posso sair ___ termine este relatório urgente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "porque",
+                    "até que",
+                    "como",
+                    "se"
+                  ]
+                }
+              ],
+              "answers": [
+                "até que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "___ fosse tarde, ainda conseguimos apanhar o último metro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Porque",
+                    "Embora",
+                    "Como",
+                    "Se"
+                  ]
+                }
+              ],
+              "answers": [
+                "Embora"
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Repaso de las conjunciones subordinativas más frecuentes (causales, concesivas, temporales, condicionales y finales).",
+        "points": [
+          "«Como» al principio de la frase introduce una causa conocida («Como estava a chover, fiquei em casa»).",
+          "«Assim que» = en cuanto / tan pronto como; «até que» = hasta que."
+        ],
+        "table": {
+          "headers": [
+            "Tipo",
+            "Conjunções"
+          ],
+          "rows": [
+            [
+              "Causa",
+              "porque, como, visto que"
+            ],
+            [
+              "Concessão",
+              "embora, ainda que"
+            ],
+            [
+              "Tempo",
+              "quando, enquanto, assim que, antes que, até que"
+            ],
+            [
+              "Condição / Fim",
+              "se, caso, desde que / para que"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Assim que deixou de chover, saímos.",
+            "es": "En cuanto dejó de llover, salimos."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Se ou que?",
+      "slug": "se-que",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Interrogativa indireta (se) vs declarativa (que)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Não sei ___ o comboio já partiu da estação.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "se",
+                    "porque",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con duda o pregunta indirecta («não sei», «perguntei») se usa «se»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Tenho a certeza de ___ ele vai chegar a horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "que",
+                    "como",
+                    "quando"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Con certeza o afirmación se usa «que»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Ela perguntou-me ___ eu gostava de música portuguesa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "se",
+                    "porque",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "O diretor disse ___ a reunião começa às dez horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "que",
+                    "quando",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Ainda não decidi ___ vou de carro ou de comboio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "se",
+                    "como",
+                    "porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Espero ___ tenhas uma boa viagem de regresso.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "que",
+                    "quando",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Podes confirmar ___ a loja está aberta ao sábado?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "se",
+                    "porque",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Acho ___ este restaurante é o melhor do bairro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "que",
+                    "quando",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Não me lembro ___ fechei a porta da garagem à chave.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "se",
+                    "porque",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A Maria contou-me ___ comprou uma casa nova em Cascais.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "que",
+                    "quando",
+                    "porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Gostava de saber ___ há algum problema com a encomenda.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "se",
+                    "porque",
+                    "pois"
+                  ]
+                }
+              ],
+              "answers": [
+                "se"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "É verdade ___ vais mudar-te para o Porto no próximo mês?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "que",
+                    "como",
+                    "quando"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Não tenho a certeza ___ o museu abre às segundas-feiras.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "que",
+                    "de se",
+                    "como",
+                    "porque"
+                  ]
+                }
+              ],
+              "answers": [
+                "de se"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Ter a certeza de» + interrogativa indirecta «se»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Parece-me ___ vai chover dentro de pouco tempo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se",
+                    "que",
+                    "quando",
+                    "como"
+                  ]
+                }
+              ],
+              "answers": [
+                "que"
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Usa «se» para introducir preguntas indirectas o dudas («não sei se...», «perguntou se...») y «que» para declaraciones o certezas («disse que...», «acho que...»).",
+        "points": [
+          "Tras «ter a certeza de» con duda, se mantiene «de»: «Não tenho a certeza de se abre hoje».",
+          "Con verbos de opinión en afirmativa (acho, penso, sei) va «que»."
+        ],
+        "table": {
+          "headers": [
+            "Conjunção",
+            "Contexto",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "se",
+              "Dúvida / Pergunta indireta",
+              "Não sei se ele vem. Perguntou-me se gostei."
+            ],
+            [
+              "que",
+              "Afirmação / Opinião / Certeza",
+              "Disse que vinha. Tenho a certeza de que abre."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Não sei se vou de carro ou se apanho o metro.",
+            "es": "No sé si voy en coche o si cojo el metro."
+          }
+        ]
+      }
+    }
+  ]
+}

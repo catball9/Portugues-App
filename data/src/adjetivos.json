@@ -1,0 +1,3287 @@
+{
+  "category": "Adjectives",
+  "slug": "adjetivos",
+  "topics": [
+    {
+      "title": "Concordância de género e número",
+      "slug": "concordancia",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Masculino, feminino e plural",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "A minha irmã comprou uma camisola ___ para o inverno.",
+              "hints": [
+                "novo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nova"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El adjetivo concuerda en femenino singular con «camisola» (jersey)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "O Tiago e o Rui são muito ___ e ajudam sempre os amigos.",
+              "hints": [
+                "simpático"
+              ],
+              "blanks": 1,
+              "answers": [
+                "simpáticos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con dos sujetos masculinos, el adjetivo va en masculino plural."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A língua ___ tem muitos sons nasais difíceis para quem começa.",
+              "hints": [
+                "português"
+              ],
+              "blanks": 1,
+              "answers": [
+                "portuguesa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los adjetivos en «-ês» pierden el acento circunflejo en femenino: português -> portuguesa."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Os pastéis de nata desta pastelaria são muito ___.",
+              "hints": [
+                "bom"
+              ],
+              "blanks": 1,
+              "answers": [
+                "bons"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El plural de «bom» es «bons» (cambia -m por -ns, nunca *boms)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A sopa da avó está muito ___ hoje; queres provar?",
+              "hints": [
+                "bom"
+              ],
+              "blanks": 1,
+              "answers": [
+                "boa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "El femenino de «bom» es «boa» (sin «u», a diferencia de «buena» en español)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Estes exercícios de gramática são bastante ___ de resolver.",
+              "hints": [
+                "fácil"
+              ],
+              "blanks": 1,
+              "answers": [
+                "fáceis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los adjetivos acabados en «-il» átono hacen el plural en «-eis»: fácil -> fáceis."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "As calças ___ que comprei ontem estão na gaveta.",
+              "hints": [
+                "azul"
+              ],
+              "blanks": 1,
+              "answers": [
+                "azuis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los adjetivos acabados en «-ul» forman el plural en «-uis»: azul -> azuis."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "A colega ___ chegou a Lisboa na semana passada para estudar.",
+              "hints": [
+                "alemão"
+              ],
+              "blanks": 1,
+              "answers": [
+                "alemã"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El femenino de «alemão» es «alemã» (nunca *alemana)."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Os autocarros ___ circulam todos os dias até à meia-noite.",
+              "hints": [
+                "noturno"
+              ],
+              "blanks": 1,
+              "answers": [
+                "noturnos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Según el AO90, «noturno» se escribe sin «c» muda."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A minha vizinha é uma pessoa muito ___ e sai de casa cedo.",
+              "hints": [
+                "trabalhador"
+              ],
+              "blanks": 1,
+              "answers": [
+                "trabalhadora"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los adjetivos en «-or» añaden «-a» en femenino: trabalhador -> trabalhadora."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "As duas equipas ficaram muito ___ com o resultado do jogo.",
+              "hints": [
+                "feliz"
+              ],
+              "blanks": 1,
+              "answers": [
+                "felizes"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los adjetivos en «-z» añaden «-es» en plural (manteniendo la «z»): feliz -> felizes."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Aqueles estudantes ___ moram na residência universitária perto do metro.",
+              "hints": [
+                "jovem"
+              ],
+              "blanks": 1,
+              "answers": [
+                "jovens"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los adjetivos acabados en «-m» hacen el plural en «-ns»: jovem -> jovens."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "As notas do exame não foram ___ porque todos estudaram muito.",
+              "hints": [
+                "mau"
+              ],
+              "blanks": 1,
+              "answers": [
+                "más"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Mau» tiene femenino irregular «má» y femenino plural «más»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Os meus pais gostam de ver filmes ___ ao fim de semana.",
+              "hints": [
+                "francês"
+              ],
+              "blanks": 1,
+              "answers": [
+                "franceses"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El plural masculino de «francês» pierde el acento circunflejo: franceses."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En portugués, los adjetivos concuerdan siempre en género (masculino/femenino) y número (singular/plural) con el sustantivo al que acompañan.",
+        "points": [
+          "Los terminados en -o cambian a -a (novo/nova); los terminados en -e o consonante suelen ser invariables en género (grande, azul, feliz), aunque varían en plural (grandes, azuis, felizes).",
+          "Los terminados en -ão hacen el femenino en -ã (irmão/irmã, são/sã) o -ona (brincalhão/brincalhona)."
+        ],
+        "table": {
+          "headers": [
+            "Masculino sg.",
+            "Feminino sg.",
+            "Masculino pl.",
+            "Feminino pl."
+          ],
+          "rows": [
+            [
+              "novo",
+              "nova",
+              "novos",
+              "novas"
+            ],
+            [
+              "português",
+              "portuguesa",
+              "portugueses",
+              "portuguesas"
+            ],
+            [
+              "grande (inv. gén.)",
+              "grande",
+              "grandes",
+              "grandes"
+            ],
+            [
+              "bom",
+              "boa",
+              "bons",
+              "boas"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "As casas novas são muito bonitas.",
+            "es": "Las casas nuevas son muy bonitas."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Escolher a forma correta do adjetivo",
+      "slug": "concordancia-mc",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Concordância no dia a dia",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O telemóvel da Inês é muito ___ e tem uma câmara excelente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "moderno",
+                    "moderna",
+                    "modernos",
+                    "modernas"
+                  ]
+                }
+              ],
+              "answers": [
+                "moderno"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«O telemóvel» (el móvil) es masculino singular."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "As chávenas de café estão ___ em cima da mesa da cozinha.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "limpas",
+                    "limpos",
+                    "limpa",
+                    "limpo"
+                  ]
+                }
+              ],
+              "answers": [
+                "limpas"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«As chávenas» (las tazas) es femenino plural."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Tenho duas amigas ___ que trabalham num hotel no Porto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "espanholas",
+                    "espanhóis",
+                    "espanhola",
+                    "espanhol"
+                  ]
+                }
+              ],
+              "answers": [
+                "espanholas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Femenino plural: espanhol -> espanhola -> espanholas."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Os bilhetes de comboio para o Algarve são ___ no verão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "caros",
+                    "caras",
+                    "caro",
+                    "cara"
+                  ]
+                }
+              ],
+              "answers": [
+                "caros"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Os bilhetes de comboio» (los billetes de tren) es masculino plural."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "A viagem de autocarro até Braga foi muito ___ e confortável.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "rápida",
+                    "rápido",
+                    "rápidas",
+                    "rápidos"
+                  ]
+                }
+              ],
+              "answers": [
+                "rápida"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "¡Ojo! En portugués «a viagem» es femenino (a diferencia de «el viaje» en español)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "As perguntas do teste de hoje eram bastante ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "difíceis",
+                    "difícil",
+                    "difíciles",
+                    "difícis"
+                  ]
+                }
+              ],
+              "answers": [
+                "difíceis"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Difícil» hace el plural en «difíceis» (como «fácil» -> «fáceis»)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "O meu pai e a minha mãe são ___ para todos os vizinhos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "amáveis",
+                    "amável",
+                    "amávels",
+                    "amáveisas"
+                  ]
+                }
+              ],
+              "answers": [
+                "amáveis"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Los adjetivos en «-ável» hacen el plural en «-áveis»: amável -> amáveis."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Comprei umas sapatilhas ___ na loja do centro comercial.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "brancas",
+                    "brancos",
+                    "branca",
+                    "branco"
+                  ]
+                }
+              ],
+              "answers": [
+                "brancas"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT las zapatillas deportivas son «as sapatilhas» (femenino plural)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "As músicas ___ que passam na rádio são muito animadas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "portuguesas",
+                    "portugueses",
+                    "portuguesa",
+                    "português"
+                  ]
+                }
+              ],
+              "answers": [
+                "portuguesas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Femenino plural de «português»: «portuguesas» (sin acento)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "O pequeno-almoço deste café tem um sumo de laranja muito ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "bom",
+                    "boa",
+                    "bons",
+                    "boas"
+                  ]
+                }
+              ],
+              "answers": [
+                "bom"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«O sumo» (el zumo) es masculino singular -> «bom»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "As crianças ficaram ___ com os presentes de Natal.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "contentes",
+                    "contente",
+                    "contentas",
+                    "contentos"
+                  ]
+                }
+              ],
+              "answers": [
+                "contentes"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Contente» es invariable en género; solo añade «-s» en plural: «contentes»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Os meus colegas ___ convidaram-me para jantar na sexta-feira.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "alemães",
+                    "alemãos",
+                    "alemãs",
+                    "alemão"
+                  ]
+                }
+              ],
+              "answers": [
+                "alemães"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El masculino plural de «alemão» es «alemães» (el femenino plural es «alemãs»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "A casa de banho do apartamento é pequena, mas muito ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "prática",
+                    "prático",
+                    "práticas",
+                    "práticos"
+                  ]
+                }
+              ],
+              "answers": [
+                "prática"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«A casa de banho» (el cuarto de baño) es femenino singular."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "O leite está estragado no frigorífico e tem um cheiro ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mau",
+                    "má",
+                    "maus",
+                    "más"
+                  ]
+                }
+              ],
+              "answers": [
+                "mau"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«O cheiro» (el olor) es masculino singular -> «mau»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Elección de la forma correcta del adjetivo prestando atención a sustantivos cuyo género difiere del español (a cor, o leite, a viagem, o problema).",
+        "points": [
+          "Comprueba siempre el género real en portugués antes de elegir la terminación del adjetivo.",
+          "Recuerda que «bom» hace el femenino «boa» (no *buena) y el plural «bons / boas»."
+        ],
+        "table": {
+          "headers": [
+            "Substantivo",
+            "Género em PT",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "a viagem",
+              "Feminino",
+              "Uma viagem longa"
+            ],
+            [
+              "o problema",
+              "Masculino",
+              "Um problema sério"
+            ],
+            [
+              "a cor",
+              "Feminino",
+              "Uma cor escura"
+            ],
+            [
+              "o leite",
+              "Masculino",
+              "Leite fresco"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Tivemos uma viagem tranquila.",
+            "es": "Tuvimos un viaje tranquilo."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Comparativo",
+      "slug": "comparativo",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Mais... do que, menos... do que, tão... como",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O meu irmão é ___ do que eu, apesar de ser mais novo.",
+              "hints": [
+                "mais + alto"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mais alto"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Comparativo de superioridad: «mais + adjetivo + do que»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Viajar de autocarro é mais barato ___ viajar de comboio.",
+              "hints": [
+                "do que"
+              ],
+              "blanks": 1,
+              "answers": [
+                "do que"
+              ],
+              "alternatives": [
+                [
+                  "que"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En portugués se usa «do que» (o «que») en las comparaciones, nunca *de lo que."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Este restaurante é ___ do que o outro que fica perto da estação.",
+              "hints": [
+                "menos + caro"
+              ],
+              "blanks": 1,
+              "answers": [
+                "menos caro"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Comparativo de inferioridad: «menos + adjetivo + do que»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "A Marta é ___ como a irmã gémea; ambas ajudam toda a gente.",
+              "hints": [
+                "tão + simpática"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tão simpática"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En español es «tan», en portugués siempre «tão»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O inverno em Lisboa é tão chuvoso ___ no Porto.",
+              "hints": [
+                "como"
+              ],
+              "blanks": 1,
+              "answers": [
+                "como"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Comparativo de igualdad: «tão + adjetivo + como»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "As ruas do centro antigo são ___ do que as avenidas novas.",
+              "hints": [
+                "mais + estreitas"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mais estreitas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El adjetivo en el comparativo concuerda con «as ruas» (femenino plural)."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "O meu telemóvel antigo era ___ pesado ___ o novo.",
+              "hints": [
+                "mais",
+                "do que"
+              ],
+              "blanks": 2,
+              "answers": [
+                "mais",
+                "do que"
+              ],
+              "alternatives": [
+                [],
+                [
+                  "que"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Estructura completa: «mais + adjetivo + do que»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "A praia da Costa da Caparica é ___ movimentada ___ a da Comporta.",
+              "hints": [
+                "mais",
+                "do que"
+              ],
+              "blanks": 2,
+              "answers": [
+                "mais",
+                "do que"
+              ],
+              "alternatives": [
+                [],
+                [
+                  "que"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Este sofá é ___ confortável ___ aquele que vimos ontem na loja.",
+              "hints": [
+                "menos",
+                "do que"
+              ],
+              "blanks": 2,
+              "answers": [
+                "menos",
+                "do que"
+              ],
+              "alternatives": [
+                [],
+                [
+                  "que"
+                ]
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "O filme de ontem foi ___ divertido ___ o livro em que se baseia.",
+              "hints": [
+                "tão",
+                "como"
+              ],
+              "blanks": 2,
+              "answers": [
+                "tão",
+                "como"
+              ],
+              "alternatives": [
+                [],
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Igualdad con adjetivo: «tão ... como»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Os dias de verão são ___ do que os dias de dezembro.",
+              "hints": [
+                "mais + longos"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mais longos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "A carne do talho do bairro é ___ cara ___ a do supermercado.",
+              "hints": [
+                "menos",
+                "do que"
+              ],
+              "blanks": 2,
+              "answers": [
+                "menos",
+                "do que"
+              ],
+              "alternatives": [
+                [],
+                [
+                  "que"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT la carnicería es «o talho»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O café desta máquina não é ___ forte ___ o da cafeteira.",
+              "hints": [
+                "tão",
+                "como"
+              ],
+              "blanks": 2,
+              "answers": [
+                "tão",
+                "como"
+              ],
+              "alternatives": [
+                [],
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "As lições deste módulo são ___ difíceis ___ as do módulo anterior.",
+              "hints": [
+                "menos",
+                "do que"
+              ],
+              "blanks": 2,
+              "answers": [
+                "menos",
+                "do que"
+              ],
+              "alternatives": [
+                [],
+                [
+                  "que"
+                ]
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Para comparar cualidades se usa «mais ... (do) que» (superioridad), «menos ... (do) que» (inferioridad) y «tão ... como» (igualdad).",
+        "points": [
+          "En superioridad e inferioridad es muy habitual incluir «do» antes de «que»: «mais alto do que eu».",
+          "En igualdad se usa «tão + adjetivo + como» (nunca *tan ... que)."
+        ],
+        "table": {
+          "headers": [
+            "Tipo",
+            "Estrutura",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Superioridade",
+              "mais + adj. + (do) que",
+              "Lisboa é mais quente do que o Porto."
+            ],
+            [
+              "Inferioridade",
+              "menos + adj. + (do) que",
+              "Este livro é menos caro do que aquele."
+            ],
+            [
+              "Igualdade",
+              "tão + adj. + como",
+              "Ele é tão simpático como a irmã."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Este café é tão bom como o outro.",
+            "es": "Este café es tan bueno como el otro."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Superlativo relativo e absoluto (-íssimo)",
+      "slug": "superlativo",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: O mais... e formas em -íssimo (facílimo, antiquíssimo, ótimo)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O jantar que preparaste ontem estava ___!",
+              "hints": [
+                "muito bom (sup.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ótimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Con el AO90 se escribe «ótimo» (sin «p» muda), femenino «ótima»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "A ideia da Sofia para a festa de aniversário é ___.",
+              "hints": [
+                "muito boa (sup.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ótima"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "O serviço naquele restaurante foi ___; esperamos uma hora pela conta.",
+              "hints": [
+                "muito mau (sup.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "péssimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El superlativo sintético de «mau» es «péssimo» (con «ss»)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Este exercício de vocabulário é ___; resolvi tudo em dois minutos.",
+              "hints": [
+                "muito fácil (-íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "facílimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Fácil» tiene un superlativo irregular: «facílimo» (igual que «difícil» -> «dificílimo»)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O castelo de Guimarães é um monumento ___ de Portugal.",
+              "hints": [
+                "muito antigo (-íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "antiquíssimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Antigo» hace «antiquíssimo» (como en español «antiquísimo», pero con doble «s»)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "A vista do miradouro de Santa Luzia é ___, tens de lá ir!",
+              "hints": [
+                "muito bonita (-íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "bonitíssima"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Todos los superlativos en portugués llevan doble «s»: «-íssimo/-íssima»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "O problema de matemática era ___, quase ninguém conseguiu terminar.",
+              "hints": [
+                "muito difícil (-íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dificílimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Superlativo irregular de «difícil»: «dificílimo»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os meus vizinhos são ___; convidam-nos sempre para tomar café.",
+              "hints": [
+                "muito simpáticos (-íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "simpaticíssimos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Simpático» cambia «c» por «c» + «-íssimo» (sonido /s/): «simpaticíssimos»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Este é ___ restaurante da cidade, nunca nos desilude.",
+              "hints": [
+                "o mais + bom (sup. relativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "o melhor"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Superlativo relativo de «bom»: «o melhor» (nunca *o mais bom)."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A Serra da Estrela tem ___ montanha de Portugal continental.",
+              "hints": [
+                "a mais + alta"
+              ],
+              "blanks": 1,
+              "answers": [
+                "a mais alta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Superlativo relativo femenino: «a mais alta»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Este casaco é ___ para o meu orçamento, não o posso comprar.",
+              "hints": [
+                "muito caro (-íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "caríssimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O pão que acabou de sair do forno está ___!",
+              "hints": [
+                "muito fresco (-íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "fresquíssimo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Los adjetivos en «-co» cambian a «-quíssimo» para conservar el sonido /k/."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Eles são ___ desde os tempos da escola primária.",
+              "hints": [
+                "muito amigos (-íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "amicíssimos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Amigo» tiene el superlativo culto «amicíssimo(s)» (como en español «amicísimo»)."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A Mariana é ___ da turma em história e geografia.",
+              "hints": [
+                "a mais + estudiosa"
+              ],
+              "blanks": 1,
+              "answers": [
+                "a mais estudiosa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El superlativo relativo expresa el grado máximo dentro de un grupo («o mais ... de»); el superlativo absoluto intensifica una cualidad («muito ...» o «-íssimo»).",
+        "points": [
+          "Los adjetivos acabados en -vel hacen el superlativo en «-bilíssimo» (agradável → agradabilíssimo).",
+          "Algunos irregulares conservan la raíz latina: bom → ótimo; mau → péssimo; grande → máximo/enorme; pequeno → mínimo; fácil → facílimo; difícil → dificílimo."
+        ],
+        "table": {
+          "headers": [
+            "Adjetivo",
+            "Superlativo absoluto (-íssimo / irreg.)"
+          ],
+          "rows": [
+            [
+              "bom / mau",
+              "ótimo / péssimo"
+            ],
+            [
+              "muito / bonito",
+              "muitíssimo / bonitíssimo"
+            ],
+            [
+              "fácil / difícil",
+              "facílimo / dificílimo"
+            ],
+            [
+              "antigo / amigo",
+              "antiquíssimo / amicíssimo"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A Serra da Estrela é a montanha mais alta de Portugal.",
+            "es": "La Serra da Estrela es la montaña más alta de Portugal."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Comparativos irregulares (melhor, pior, maior, menor)",
+      "slug": "comp-irregulares",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Melhor, pior, maior e menor (não *mais bom)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Este café expresso é muito ___ do que o da máquina do escritório.",
+              "hints": [
+                "bom (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "melhor"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El comparativo de «bom» es «melhor» (nunca *mais bom)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "O trânsito hoje está ___ do que ontem por causa da chuva.",
+              "hints": [
+                "mau (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pior"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El comparativo de «mau» es «pior» (nunca *mais mau)."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "O novo apartamento dos meus pais é ___ do que a casa antiga.",
+              "hints": [
+                "grande (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "maior"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El comparativo de «grande» es «maior» (nunca *mais grande)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O impacto da medida foi ___ do que o esperado pelos especialistas.",
+              "hints": [
+                "pequeno (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "menor"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Para cantidad, importancia o edad se usa «menor». (Para tamaño físico en PT-PT también se oye «mais pequeno»)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "As notas da Catarina este semestre são ___ do que as do ano passado.",
+              "hints": [
+                "bom (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "melhores"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Melhor» es invariable en género, pero concuerda en plural: «melhores»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "As condições da estrada nesta zona são ___ do que na autoestrada.",
+              "hints": [
+                "mau (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "piores"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Plural de «pior»: «piores»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "As cidades do litoral têm populações ___ do que as do interior.",
+              "hints": [
+                "grande (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "maiores"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Plural de «maior»: «maiores»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os custos de manutenção deste carro são ___ do que os do anterior.",
+              "hints": [
+                "pequeno (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "menores"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Plural de «menor»: «menores»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "A qualidade de vida nesta vila é ___ do que na grande cidade.",
+              "hints": [
+                "bom (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "melhor"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Dormir apenas cinco horas é ___ para a saúde do que dormir sete.",
+              "hints": [
+                "mau (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pior"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O ecrã deste portátil é ___ do que o do tablet.",
+              "hints": [
+                "grande (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "maior"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT la pantalla es «o ecrã»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O risco de atraso de comboio é ___ fora da hora de ponta.",
+              "hints": [
+                "pequeno (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "menor"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Estes sapatos são ___ para caminhar do que as sandálias.",
+              "hints": [
+                "bom (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "melhores"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "As despesas deste mês foram ___ do que as de fevereiro.",
+              "hints": [
+                "grande (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "maiores"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Cuatro adjetivos tienen formas comparativas y superlativas irregulares: bom, mau, grande y pequeno.",
+        "points": [
+          "«Mais pequeno» se usa muchísimo en PT-PT para tamaño físico («um quarto mais pequeno»), mientras «menor» se usa para edad o importancia.",
+          "Nunca uses *mais bom o *mais grande."
+        ],
+        "table": {
+          "headers": [
+            "Adjetivo",
+            "Comparativo",
+            "Superlativo relativo"
+          ],
+          "rows": [
+            [
+              "bom",
+              "melhor",
+              "o melhor"
+            ],
+            [
+              "mau",
+              "pior",
+              "o pior"
+            ],
+            [
+              "grande",
+              "maior",
+              "o maior"
+            ],
+            [
+              "pequeno",
+              "mais pequeno / menor",
+              "o mais pequeno / o menor"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O meu quarto é mais pequeno do que o teu.",
+            "es": "Mi habitación es más pequeña que la tuya."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Adjetivos com ser ou estar e mudança de sentido",
+      "slug": "ser-estar-adj",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Ser vs estar + adjetivo (ser/estar bom, rico, vivo, chato, verde)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O meu avô esteve constipado, mas hoje já ___ bom e foi passear.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "está",
+                    "é",
+                    "tem",
+                    "fica"
+                  ]
+                }
+              ],
+              "answers": [
+                "está"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Estar bom» significa estar sano o haberse recuperado. «Ser bom» es ser buena persona o de buena calidad."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "O João ajuda sempre os amigos e nunca diz mal de ninguém; ele ___ muito bom.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "é",
+                    "está",
+                    "tem",
+                    "anda"
+                  ]
+                }
+              ],
+              "answers": [
+                "é"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Ser bom» describe una cualidad permanente o el carácter de alguien."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Prova este bacalhau à Brás que fiz agora! ___ ótimo!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Está",
+                    "É",
+                    "Tem",
+                    "Vai"
+                  ]
+                }
+              ],
+              "answers": [
+                "Está"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Para comida recién hecha se usa «estar bom/ótimo». ¡Ojo! En PT-PT no se dice *está rico para la comida."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "O dono daquela empresa ___ muito rico: tem três casas e um barco.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "é",
+                    "está",
+                    "tem",
+                    "fica"
+                  ]
+                }
+              ],
+              "answers": [
+                "é"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En PT-PT «ser rico» significa tener mucho dinero (nunca se usa *estar rico para decir que algo sabe bien)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O meu bisavô tem noventa e oito anos e felizmente ainda ___ vivo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "está",
+                    "é",
+                    "tem",
+                    "fica"
+                  ]
+                }
+              ],
+              "answers": [
+                "está"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Estar vivo» = tener vida. «Ser vivo» = ser despierto, listo o ingenioso (igual que en español)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Aquela criança ___ muito viva: aprende tudo à primeira!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "é",
+                    "está",
+                    "anda",
+                    "tem"
+                  ]
+                }
+              ],
+              "answers": [
+                "é"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Ser vivo» significa ser muy listo o espabilado; «estar vivo» significa no haber muerto."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "O filme durou três horas e não aconteceu nada; ___ mesmo chato!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "foi",
+                    "esteve",
+                    "teve",
+                    "andou"
+                  ]
+                }
+              ],
+              "answers": [
+                "foi"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ser chato» = ser aburrido o pesado (en PT-PT «chato» también significa molesto)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Não comas essa banana ainda porque ainda ___ verde!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "está",
+                    "é",
+                    "tem",
+                    "vai"
+                  ]
+                }
+              ],
+              "answers": [
+                "está"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Estar verde» = fruta inmadura. «Ser verde» = ser de color verde."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "A camisola que o Pedro escolheu na loja ___ verde-escura.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "é",
+                    "está",
+                    "tem",
+                    "anda"
+                  ]
+                }
+              ],
+              "answers": [
+                "é"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Para el color permanente de un objeto se usa «ser»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A Inês não vai trabalhar hoje porque ___ doente com febre.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "está",
+                    "é",
+                    "tem",
+                    "vai"
+                  ]
+                }
+              ],
+              "answers": [
+                "está"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Estar doente» = estar enfermo hoy. «Ser doente» = ser enfermizo o padecer una enfermedad crónica."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Andei dez quilómetros a pé e agora ___ muito cansado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "estou",
+                    "sou",
+                    "tenho",
+                    "vou"
+                  ]
+                }
+              ],
+              "answers": [
+                "estou"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Estar cansado» = sentirse cansado. (¡Ojo! «Ser cansativo» significa resultar agotador)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "A minha irmã emagreceu muito este mês; ela ___ muito mais magra.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "está",
+                    "é",
+                    "tem",
+                    "faz"
+                  ]
+                }
+              ],
+              "answers": [
+                "está"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Estar magra» destaca un cambio visible respecto a antes; «ser magra» es ser delgada por constitución."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O supermercado do bairro ___ aberto até às nove da noite.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "está",
+                    "é",
+                    "tem",
+                    "vai"
+                  ]
+                }
+              ],
+              "answers": [
+                "está"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Estar aberto» = encontrarse abierto en este horario. «Ser aberto» = ser franco o abierto de carácter."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Hoje ___ muito chato ter de esperar pelo autocarro à chuva!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "está",
+                    "é",
+                    "tem",
+                    "anda"
+                  ]
+                }
+              ],
+              "answers": [
+                "está"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Estar chato» se refiere a una situación molesta o desagradable en ese momento."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Muchos adjetivos cambian por completo de significado según vayan con el verbo «ser» (rasgo estable) o con «estar» (estado momentáneo).",
+        "points": [
+          "ser bom (buena persona / saludable) vs estar bom (rico de sabor / recuperado de salud).",
+          "ser chato (persona pesada) vs estar chato (aburrido / molesto); ser verde (color) vs estar verde (inmaduro)."
+        ],
+        "table": {
+          "headers": [
+            "Adjetivo",
+            "Com «ser»",
+            "Com «estar»"
+          ],
+          "rows": [
+            [
+              "bom",
+              "de boa qualidade / bondoso",
+              "saboroso / curado"
+            ],
+            [
+              "doente",
+              "enfermo crónico",
+              "estar enfermo agora"
+            ],
+            [
+              "rico",
+              "ter muito dinheiro",
+              "estar delicioso (comida)"
+            ],
+            [
+              "atento",
+              "educado, prestável",
+              "concentrado agora"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O João é muito calmo, mas hoje está nervoso.",
+            "es": "Juan es muy tranquilo, pero hoy está nervioso."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Antónimos frequentes",
+      "slug": "antonimos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Opostos básicos do dia a dia",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Esta mala não é pesada; pelo contrário, é muito ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "leve",
+                    "larga",
+                    "cheia",
+                    "velha"
+                  ]
+                }
+              ],
+              "answers": [
+                "leve"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Antónimo de «pesado»: «leve» (ligero)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "O café já não está quente; ficou completamente ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "doce",
+                    "frio",
+                    "seco",
+                    "alto"
+                  ]
+                }
+              ],
+              "answers": [
+                "frio"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "A rua onde moro não é barulhenta; à noite é muito ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "rápida",
+                    "calma",
+                    "estreita",
+                    "curta"
+                  ]
+                }
+              ],
+              "answers": [
+                "calma"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Antónimo de «barulhento»: «calmo / silencioso»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Este exercício não é difícil; é bastante ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "caro",
+                    "fácil",
+                    "forte",
+                    "duro"
+                  ]
+                }
+              ],
+              "answers": [
+                "fácil"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O comboio expresso é rápido, mas o regional é mais ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "curto",
+                    "lento",
+                    "baixo",
+                    "pequeno"
+                  ]
+                }
+              ],
+              "answers": [
+                "lento"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Não gosto de casas escuras; prefiro apartamentos ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sujos",
+                    "luminosos",
+                    "velhos",
+                    "frios"
+                  ]
+                }
+              ],
+              "answers": [
+                "luminosos"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "A camisa branca está limpa, mas as calças estão ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "novas",
+                    "sujas",
+                    "caras",
+                    "largas"
+                  ]
+                }
+              ],
+              "answers": [
+                "sujas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Antónimo de «limpo»: «sujo»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O supermercado estava cheio de manhã, mas agora está ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vazio",
+                    "aberto",
+                    "alto",
+                    "longe"
+                  ]
+                }
+              ],
+              "answers": [
+                "vazio"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Antónimo de «cheio»: «vazio»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Aquele restaurante não é barato; é bastante ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pobre",
+                    "caro",
+                    "curto",
+                    "mau"
+                  ]
+                }
+              ],
+              "answers": [
+                "caro"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A ponte não é estreita; é muito ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "comprida",
+                    "larga",
+                    "alta",
+                    "pesada"
+                  ]
+                }
+              ],
+              "answers": [
+                "larga"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Antónimo de «estreito»: «largo» (ancho)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O meu avô já é velho, mas o meu sobrinho ainda é muito ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "antigo",
+                    "novo",
+                    "comprido",
+                    "grande"
+                  ]
+                }
+              ],
+              "answers": [
+                "novo"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Para edad de personas, lo opuesto a «velho» es «novo / jovem»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Hoje o mar está agitado, mas ontem estava muito ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "quente",
+                    "calmo",
+                    "fundo",
+                    "salgado"
+                  ]
+                }
+              ],
+              "answers": [
+                "calmo"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "A porta da loja já está fechada; só abre amanhã, quando estiver ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vazia",
+                    "aberta",
+                    "limpa",
+                    "alta"
+                  ]
+                }
+              ],
+              "answers": [
+                "aberta"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Este livro é muito comprido; prefiro ler contos mais ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "estreitos",
+                    "curtos",
+                    "baixos",
+                    "leves"
+                  ]
+                }
+              ],
+              "answers": [
+                "curtos"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Antónimo de «comprido»: «curto»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Pares de adjetivos opuestos de uso diario, con especial atención a los que cambian respecto al español (comprido/curto, largo/estreito, leve/pesado).",
+        "points": [
+          "«Comprido» = largo (longitud o duración); «largo» = ancho (opuesto a estreito).",
+          "«Leve» = ligero (opuesto a pesado); «novo» = joven (para personas, opuesto a velho)."
+        ],
+        "table": {
+          "headers": [
+            "Adjetivo",
+            "Antónimo"
+          ],
+          "rows": [
+            [
+              "comprido (largo)",
+              "curto (corto)"
+            ],
+            [
+              "largo (ancho)",
+              "estreito (estrecho)"
+            ],
+            [
+              "pesado",
+              "leve (ligero)"
+            ],
+            [
+              "cheio (lleno)",
+              "vazio (vacío)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A ponte é larga e comprida.",
+            "es": "El puente es ancho y largo."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Comparativo e superlativo",
+      "slug": "comp-sup",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Mais... do que, tão... como, o mais... de",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Lisboa é ___ grande do que Coimbra.",
+              "hints": [
+                "comparativo de superioridade"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Comparativo de superioridad: «mais + adjetivo + (do) que»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Este hotel é ___ confortável como o outro onde ficámos.",
+              "hints": [
+                "comparativo de igualdade"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tão"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Comparativo de igualdad: «tão + adjetivo + como»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A Serra da Estrela é a montanha ___ alta de Portugal continental.",
+              "hints": [
+                "superlativo relativo"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Este restaurante é ___ barato do que o da avenida.",
+              "hints": [
+                "comparativo de inferioridade"
+              ],
+              "blanks": 1,
+              "answers": [
+                "menos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O filme de ontem foi ___ do que o da semana passada.",
+              "hints": [
+                "bom (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "melhor"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Comparativo irregular de «bom»: «melhor» (nunca *mais bom)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O trânsito hoje está ___ do que ontem por causa da chuva.",
+              "hints": [
+                "mau (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pior"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Comparativo irregular de «mau»: «pior»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A comida da minha avó é ___.",
+              "hints": [
+                "bom (superlativo absoluto: -íssimo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ótima"
+              ],
+              "alternatives": [
+                [
+                  "boníssima"
+                ]
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Superlativo absoluto sintético de «bom»: «ótimo/a» (o «boníssimo»)."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "O meu quarto é ___ do que o da minha irmã.",
+              "hints": [
+                "grande (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "maior"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Comparativo irregular de «grande»: «maior»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Esta mala é ___ cara de toda a loja.",
+              "hints": [
+                "superlativo relativo (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "a mais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "O inverno no norte é ___ frio do que no Algarve.",
+              "hints": [
+                "superioridade"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mais"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Aquele prédio é ___ alto como a torre da igreja.",
+              "hints": [
+                "igualdade"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tão"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Estes sapatos são ___ que já comprei até hoje.",
+              "hints": [
+                "bom (superlativo relativo pl.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "os melhores"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O meu irmão mais novo é ___ do que eu.",
+              "hints": [
+                "pequeno (comparativo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mais pequeno"
+              ],
+              "alternatives": [
+                [
+                  "menor"
+                ]
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT se usa tanto «mais pequeno» como «menor»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A aula de hoje foi ___ interessante!",
+              "hints": [
+                "muito (superlativo absoluto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "muito"
+              ],
+              "alternatives": [
+                [
+                  "interessantíssima"
+                ]
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Práctica combinada de comparativos regulares/irregulares y superlativos relativos y absolutos.",
+        "points": [
+          "Usa «melhor» (no *mais bom), «pior» (no *mais mau) y «maior» (no *mais grande).",
+          "En superlativo relativo, el artículo concuerda con el sustantivo: «o mais caro», «a mais alta», «os melhores»."
+        ],
+        "table": {
+          "headers": [
+            "Grau",
+            "bom",
+            "mau",
+            "grande"
+          ],
+          "rows": [
+            [
+              "Comparativo",
+              "melhor (do) que",
+              "pior (do) que",
+              "maior (do) que"
+            ],
+            [
+              "Superlativo relativo",
+              "o/a melhor de",
+              "o/a pior de",
+              "o/a maior de"
+            ],
+            [
+              "Superlativo absoluto",
+              "ótimo",
+              "péssimo",
+              "máximo / enorme"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Estes sapatos são os melhores que já tive.",
+            "es": "Estos zapatos son los mejores que he tenido."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Nacionalidades e gentílicos",
+      "slug": "nacionalidades",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Países, línguas e nacionalidades",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O João nasceu em Lisboa; ele é ___.",
+              "hints": [
+                "Portugal (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "português"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués los gentilicios y lenguas se escriben con minúscula."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "A Inês nasceu no Porto; ela é ___.",
+              "hints": [
+                "Portugal (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "portuguesa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Português» pierde el acento circunflejo al añadir -a: «portuguesa»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A Carmen é de Madrid; ela é ___.",
+              "hints": [
+                "Espanha (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "espanhola"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Femenino de «espanhol»: «espanhola»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O Pierre vem de Paris; ele é ___.",
+              "hints": [
+                "França (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "francês"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A Claire também é de França; ela é ___.",
+              "hints": [
+                "França (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "francesa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O Hans é de Berlim; ele é ___.",
+              "hints": [
+                "Alemanha (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "alemão"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Alemão» (masc.) / «alemã» (fem.)."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A Greta também é da Alemanha; ela é ___.",
+              "hints": [
+                "Alemanha (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "alemã"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "O Marco nasceu em Roma; ele é ___.",
+              "hints": [
+                "Itália (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "italiano"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "A Sofia nasceu em São Paulo; ela é ___.",
+              "hints": [
+                "Brasil (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "brasileira"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "O John é de Londres; ele é ___.",
+              "hints": [
+                "Inglaterra (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "inglês"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "A Mary também é de Londres; ela é ___.",
+              "hints": [
+                "Inglaterra (fem.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "inglesa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O Kenji nasceu em Tóquio; ele é ___.",
+              "hints": [
+                "Japão (masc.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "japonês"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Os meus amigos de Madrid são ___.",
+              "hints": [
+                "Espanha (masc. pl.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "espanhóis"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Plural de «espanhol»: «espanhóis»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "As turistas que chegaram hoje de Lisboa são ___.",
+              "hints": [
+                "Portugal (fem. pl.)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "portuguesas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Las nacionalidades y gentilicios en portugués se escriben siempre con minúscula inicial (igual que en español) y concuerdan en género y número.",
+        "points": [
+          "Los terminados en -ês pierden el acento circunflejo en femenino y plural: português → portuguesa, portugueses, portuguesas.",
+          "Terminados en -ão hacen femenino en -ã (alemão → alemã) y plural en -ães (alemães)."
+        ],
+        "table": {
+          "headers": [
+            "País",
+            "Masculino",
+            "Feminino",
+            "Plural masc."
+          ],
+          "rows": [
+            [
+              "Portugal",
+              "português",
+              "portuguesa",
+              "portugueses"
+            ],
+            [
+              "Espanha",
+              "espanhol",
+              "espanhola",
+              "espanhóis"
+            ],
+            [
+              "França",
+              "francês",
+              "francesa",
+              "franceses"
+            ],
+            [
+              "Alemanha",
+              "alemão",
+              "alemã",
+              "alemães"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Os meus amigos são espanhóis, mas falam português.",
+            "es": "Mis amigos son españoles, pero hablan portugués."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Posição do adjetivo e mudança de sentido",
+      "slug": "posicao",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Antes ou depois do substantivo?",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O Dr. Silva é um ___; toda a comunidade o respeita pela sua generosidade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "homem grande",
+                    "grande homem",
+                    "homem alto",
+                    "homem largo"
+                  ]
+                }
+              ],
+              "answers": [
+                "grande homem"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Grande homem» (antes) = hombre admirable/importante; «homem grande» (después) = hombre alto/corpulento."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "O jogador de basquetebol é um ___ com mais de dois metros.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "grande homem",
+                    "homem grande",
+                    "bom homem",
+                    "pobre homem"
+                  ]
+                }
+              ],
+              "answers": [
+                "homem grande"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Sentido literal de tamaño físico: después del sustantivo («homem grande»)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Tenho pena dele: é um ___ que perdeu tudo no incêndio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "homem pobre",
+                    "pobre homem",
+                    "rico homem",
+                    "velho homem"
+                  ]
+                }
+              ],
+              "answers": [
+                "pobre homem"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Pobre homem» (antes) = digno de lástima/compasión; «homem pobre» (después) = sin dinero."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Aquela família vive com muitas dificuldades; é uma ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pobre família",
+                    "família pobre",
+                    "nova família",
+                    "simples família"
+                  ]
+                }
+              ],
+              "answers": [
+                "família pobre"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Falta de recursos económicos: después del sustantivo («família pobre»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O Manuel é um ___ que conheço desde a escola primária.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "amigo velho",
+                    "velho amigo",
+                    "novo amigo",
+                    "simples amigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "velho amigo"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Velho amigo» (antes) = amigo de hace muchos años; «amigo velho» (después) = amigo de edad avanzada."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Comprámos um ___ para substituir o antigo que avariou.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "carro novo",
+                    "novo carro",
+                    "velho carro",
+                    "simples carro"
+                  ]
+                }
+              ],
+              "answers": [
+                "carro novo"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Carro novo» (después) = recién fabricado / a estrenar; «novo carro» (antes) = otro coche diferente al anterior."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Era uma ___ com apenas três palavras, mas muito clara.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "frase simples",
+                    "simples frase",
+                    "certa frase",
+                    "grande frase"
+                  ]
+                }
+              ],
+              "answers": [
+                "simples frase"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Simples frase» (antes) = mera/sola frase; «frase simples» (después) = frase sencilla."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ dia encontrei uma moeda antiga na praia.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Dia certo",
+                    "Certo dia",
+                    "Simples dia",
+                    "Pobre dia"
+                  ]
+                }
+              ],
+              "answers": [
+                "Certo dia"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Certo dia» (antes) = un día cualquiera/indeterminado; «dia certo» = día exacto/correcto."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Escolheste o ___ para pedir férias; há menos trabalho agora.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "certo momento",
+                    "momento certo",
+                    "simples momento",
+                    "pobre momento"
+                  ]
+                }
+              ],
+              "answers": [
+                "momento certo"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Momento certo» (después) = el momento adecuado/oportuno."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A nossa empresa mudou de direção e tem agora uma ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "administração nova",
+                    "nova administração",
+                    "velha administração",
+                    "pobre administração"
+                  ]
+                }
+              ],
+              "answers": [
+                "nova administração"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Nova administração» (antes) = otra administración distinta que sustituye a la anterior."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "É uma ___: qualquer criança consegue resolver este problema.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "questão simples",
+                    "simples questão",
+                    "certa questão",
+                    "grande questão"
+                  ]
+                }
+              ],
+              "answers": [
+                "questão simples"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Sencilla/fácil de entender: después del sustantivo («questão simples»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O meu ___ faz noventa anos no próximo domingo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "velho tio",
+                    "tio velho",
+                    "grande tio",
+                    "pobre tio"
+                  ]
+                }
+              ],
+              "answers": [
+                "tio velho"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Edad avanzada: después del sustantivo («tio velho»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "___ pessoas não gostam de viajar de avião.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Pessoas certas",
+                    "Certas pessoas",
+                    "Simples pessoas",
+                    "Pobres pessoas"
+                  ]
+                }
+              ],
+              "answers": [
+                "Certas pessoas"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Certas pessoas» (antes) = algunas personas determinadas."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Aquela é uma ___ no centro histórico da cidade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "grande casa",
+                    "casa grande",
+                    "pobre casa",
+                    "simples casa"
+                  ]
+                }
+              ],
+              "answers": [
+                "casa grande"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Tamaño físico grande: «casa grande»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Por regla general el adjetivo va detrás del sustantivo; cuando se coloca delante suele adquirir un sentido figurado o subjetivo.",
+        "points": [
+          "homem grande (alto/corpulento) vs grande homem (admirable).",
+          "homem pobre (sin dinero) vs pobre homem (digno de lástima); amigo velho (de edad avanzada) vs velho amigo (de muchos años)."
+        ],
+        "table": {
+          "headers": [
+            "Expressão",
+            "Depois (literal)",
+            "Antes (figurado)"
+          ],
+          "rows": [
+            [
+              "grande / homem",
+              "homem grande (alto)",
+              "grande homem (admirable)"
+            ],
+            [
+              "pobre / homem",
+              "homem pobre (sem dinheiro)",
+              "pobre homem (coitado)"
+            ],
+            [
+              "velho / amigo",
+              "amigo velho (idoso)",
+              "velho amigo (de longa data)"
+            ],
+            [
+              "novo / carro",
+              "carro novo (a estrear)",
+              "novo carro (outro carro)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O Dr. Silva é um grande homem.",
+            "es": "El Dr. Silva es un gran hombre."
+          }
+        ]
+      }
+    }
+  ]
+}

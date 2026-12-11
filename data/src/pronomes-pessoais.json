@@ -1,0 +1,4311 @@
+{
+  "category": "Personal Pronouns and Clitics",
+  "slug": "pronomes-pessoais",
+  "topics": [
+    {
+      "title": "Sujeito e tratamento (tu, você, o senhor)",
+      "slug": "sujeito",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Tratamento informal e formal",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Olá, Marta! Onde ___ moras atualmente?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tu",
+                    "você",
+                    "ele",
+                    "nós"
+                  ]
+                }
+              ],
+              "answers": [
+                "tu"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT, con amigos y familia se usa «tu» y el verbo en 2.ª persona singular (-s)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Desculpe, ___ sabe a que horas passa o próximo autocarro?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o senhor",
+                    "tu",
+                    "vocês",
+                    "eles"
+                  ]
+                }
+              ],
+              "answers": [
+                "o senhor"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Para dirigirte con respeto a un desconocido en PT-PT se prefiere «o senhor / a senhora» antes que «você»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Hoje ___ vamos jantar fora porque é sexta-feira.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nós",
+                    "a gente",
+                    "vocês",
+                    "tu"
+                  ]
+                }
+              ],
+              "answers": [
+                "nós"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El verbo «vamos» (1.ª persona plural) exige «nós» («a gente» lleva verbo en 3.ª singular: «vai»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "No fim de semana, ___ vai sempre à praia da Costa da Caparica.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a gente",
+                    "nós",
+                    "vocês",
+                    "tu"
+                  ]
+                }
+              ],
+              "answers": [
+                "a gente"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«A gente» significa «nosotros» en registro coloquial, pero concuerda siempre en 3.ª persona singular («vai»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Meninos, ___ já acabaram os trabalhos de casa?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vocês",
+                    "tu",
+                    "nós",
+                    "eles"
+                  ]
+                }
+              ],
+              "answers": [
+                "vocês"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT cotidiano se usa «vocês» (con verbo en 3.ª plural) para vosotros/ustedes; «vós» casi no se usa."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Ontem ___ foste ao cinema com o teu irmão?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tu",
+                    "você",
+                    "ela",
+                    "a senhora"
+                  ]
+                }
+              ],
+              "answers": [
+                "tu"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "La forma «foste» es exclusiva de «tu» en pretérito perfeito simples."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Bom dia, Dona Isabel! Como ___ está hoje?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a senhora",
+                    "tu",
+                    "nós",
+                    "vocês"
+                  ]
+                }
+              ],
+              "answers": [
+                "a senhora"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Con una mujer mayor o en trato formal en Portugal se usa «a senhora» (o el nombre de pila con 3.ª persona)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O Pedro e o Tiago são colegas e ___ trabalham no centro do Porto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "eles",
+                    "elas",
+                    "vocês",
+                    "nós"
+                  ]
+                }
+              ],
+              "answers": [
+                "eles"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "A Inês e a Sofia não vêm hoje porque ___ estão doentes.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "elas",
+                    "eles",
+                    "ela",
+                    "vocês"
+                  ]
+                }
+              ],
+              "answers": [
+                "elas"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Se ___ quiseres, podemos tomar um café depois das aulas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tu",
+                    "você",
+                    "ele",
+                    "o senhor"
+                  ]
+                }
+              ],
+              "answers": [
+                "tu"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Quiseres» es futuro do conjuntivo de «tu» (2.ª persona singular)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___ prefiro beber sumo de laranja natural ao pequeno-almoço.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Eu",
+                    "Tu",
+                    "Ele",
+                    "Nós"
+                  ]
+                }
+              ],
+              "answers": [
+                "Eu"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O meu pai não está em casa; ___ foi ao talho comprar carne.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ele",
+                    "ela",
+                    "tu",
+                    "eles"
+                  ]
+                }
+              ],
+              "answers": [
+                "ele"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "A minha irmã é médica e ___ trabalha num hospital em Coimbra.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ela",
+                    "ele",
+                    "tu",
+                    "elas"
+                  ]
+                }
+              ],
+              "answers": [
+                "ela"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Se ___ precisarem de ajuda com as malas, digam-me logo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vocês",
+                    "tu",
+                    "nós",
+                    "a gente"
+                  ]
+                }
+              ],
+              "answers": [
+                "vocês"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Precisarem» e «digam» están en 3.ª persona plural, correspondiente a «vocês»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En PT-PT el tratamiento informal es «tu» (2.ª persona), mientras que «você» o «o senhor / a senhora» se usan en trato formal y conjugan el verbo en 3.ª persona.",
+        "points": [
+          "En el plural, PT-PT usa «vocês» (tanto informal como formal) con el verbo en 3.ª persona plural.",
+          "El sujeto suele omitirse cuando la terminación verbal ya lo deja claro."
+        ],
+        "table": {
+          "headers": [
+            "Pessoa",
+            "Pronome",
+            "Tratamento (PT-PT)",
+            "Verbo (falar)"
+          ],
+          "rows": [
+            [
+              "1.ª sg.",
+              "eu",
+              "—",
+              "falo"
+            ],
+            [
+              "2.ª sg.",
+              "tu",
+              "Informal",
+              "falas"
+            ],
+            [
+              "3.ª sg.",
+              "ele / ela / você / o senhor",
+              "Formal (você / o senhor)",
+              "fala"
+            ],
+            [
+              "1.ª pl.",
+              "nós",
+              "—",
+              "falamos"
+            ],
+            [
+              "3.ª pl.",
+              "eles / elas / vocês",
+              "Informal e formal",
+              "falam"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Tu falas muito bem português!",
+            "es": "¡Tú hablas muy bien portugués!"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Objeto direto (o, a, os, as, -lo, -la, -no)",
+      "slug": "objeto-direto",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Formas o, a, os, as",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Comprei este livro ontem e ___ hoje de manhã.",
+              "hints": [
+                "ler + o (o livro)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "li-o"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En frase afirmativa sin palabra atractora, el pronombre va detrás del verbo con guion (énclisis): «li-o»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Perdi a minha carteira e ainda não ___ encontrei.",
+              "hints": [
+                "a carteira (obj. direto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "La negación «não» atrae el pronombre antes del verbo (próclisis): «não a encontrei»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Os teus óculos estão em cima da mesa; eu ___ agora mesmo.",
+              "hints": [
+                "ver + os (os óculos)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vi-os"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "As chaves do carro estavam na cozinha, mas eu já ___ guardei na mala.",
+              "hints": [
+                "as chaves (obj. direto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "as"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El adverbio «já» provoca próclisis: «já as guardei»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A carta chegou ontem e a Maria ___ logo a seguir.",
+              "hints": [
+                "abrir + a (a carta)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "abriu-a"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Este filme é excelente; eu ___ ontem à noite na televisão.",
+              "hints": [
+                "ver + o (o filme)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vi-o"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Onde estão os bilhetes do comboio? Nunca ___ deixes em cima do sofá.",
+              "hints": [
+                "os bilhetes (obj. direto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "os"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Nunca» exige próclisis: «nunca os deixes»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Gosto muito destas sapatilhas e ___ na loja da esquina.",
+              "hints": [
+                "comprar + as (as sapatilhas)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "comprei-as"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "O João está no jardim; eu ___ pela janela há pouco.",
+              "hints": [
+                "chamar + o (o João)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "chamei-o"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, el objeto directo masculino de persona es «o» («chamei-o»), nunca «lhe» ni «ele»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A sopa estava fria, por isso ninguém ___ comeu.",
+              "hints": [
+                "a sopa (obj. direto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ninguém» es palabra negativa y atrae el clítico antes del verbo."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Preciso dos documentos hoje; tu também ___ trouxeste?",
+              "hints": [
+                "os documentos (obj. direto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "os"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Também» provoca próclisis: «também os trouxeste»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "A Rita é minha vizinha e eu ___ todos os dias no elevador.",
+              "hints": [
+                "ver + a (a Rita)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vejo-a"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "As flores eram lindas, mas a Catarina ___ no frigorífico por engano.",
+              "hints": [
+                "pôr + as (as flores, pret. perfeito)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pô-las"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El pretérito perfeito «pôs» pierde la -s final y el pronombre toma -l-: «pô-las»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "O bolo de chocolate ficou ótimo; nós ___ todo ao lanche.",
+              "hints": [
+                "comer + o (o bolo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "comemo-lo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Comemos» pierde la -s final ante «o» y se convierte en «comemo-lo»."
+            }
+          ]
+        },
+        {
+          "title": "Sheet 2: Formas -lo, -la, -no após -r/-s/-z e som nasal",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Este casaco é muito caro; não vou ___ hoje.",
+              "hints": [
+                "comprar + o (o casaco)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "comprá-lo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Tras infinitivo acabado en -ar, cae la -r, se añade tilde en «á» y «o» pasa a «-lo»: «comprá-lo»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "A tua amiga chegou agora; queres ir ___ lá fora?",
+              "hints": [
+                "ver + a (a amiga)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vê-la"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ver + a» pierde la -r, lleva acento circunflejo en «ê» y pasa a «vê-la»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Os meninos encontraram um cão perdido e ___ para casa.",
+              "hints": [
+                "trouxeram + o (o cão)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "trouxeram-no"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Tras verbo acabado en sonido nasal (-am, -em, -ão, -õe), «o/a/os/as» pasa a «-no/-na/-nos/-nas»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O exercício é difícil, mas tenho de ___ antes do jantar.",
+              "hints": [
+                "fazer + o (o exercício)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "fazê-lo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Fazer + o» -> «fazê-lo» (cae la -r y lleva acento circunflejo en «ê»)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A porta está fechada à chave; podes ___ com esta?",
+              "hints": [
+                "abrir + a (a porta)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "abri-la"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Los infinitivos en -ir no llevan tilde al perder la -r: «abri-la»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Eles compraram as maçãs no mercado e ___ logo na fruteira.",
+              "hints": [
+                "puseram + as (as maçãs)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "puseram-nas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Puseram» acaba en diptongo nasal (-am), por eso el clítico toma la forma «-nas»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Onde está o leite? Vou ___ no frigorífico agora.",
+              "hints": [
+                "pôr + o (o leite)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pô-lo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Pôr + o» -> «pô-lo» (conserva el acento circunflejo en «ô»)."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Nós fizemos os bolos ontem e ___ na festa da escola.",
+              "hints": [
+                "comemos + os (os bolos)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "comemo-los"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "La 1.ª persona plural (-mos) pierde la -s ante el clítico: «comemo-los»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Os meus pais têm dois carros antigos e ___ na garagem.",
+              "hints": [
+                "guardam + os (os carros)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "guardam-nos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A verdade dói, mas o Pedro ___ sempre sem medo.",
+              "hints": [
+                "diz + a (a verdade)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "di-la"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Diz + a» pierde la -z final y pasa a «di-la» (sin tilde en la i)."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Estas revistas são interessantes; os alunos ___ na biblioteca.",
+              "hints": [
+                "leem + as (as revistas)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "leem-nas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Leem» (sin tilde desde el Acordo Ortográfico de 1990) acaba en sonido nasal: «leem-nas»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O telemóvel avariou-se e tenho de ___ ao técnico amanhã.",
+              "hints": [
+                "levar + o (o telemóvel)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "levá-lo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Eles dão as notícias todas as noites e ___ com muita clareza.",
+              "hints": [
+                "explicam + as (as notícias)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "explicam-nas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A avó faz sempre o jantar cedo e ___ com muito carinho.",
+              "hints": [
+                "faz + o (o jantar)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "fá-lo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Faz + o» pierde la -z, lleva tilde aguda en «á» y pasa a «fá-lo»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los pronombres de objeto directo sustituyen a cosas o personas sin preposición: me, te, o, a, nos, os, as.",
+        "points": [
+          "En PT-PT, cuando «o, a, os, as» van detrás de un verbo acabado en -r, -s o -z, esa consonante cae y el pronombre pasa a «-lo, -la, -los, -las» (fazer + o → fazê-lo).",
+          "Si el verbo termina en sonido nasal (-m, -ão, -õe), pasa a «-no, -na, -nos, -nas» (compraram + o → compraram-no)."
+        ],
+        "table": {
+          "headers": [
+            "Forma base",
+            "Após -r, -s, -z",
+            "Após nasal (-m, -ão)"
+          ],
+          "rows": [
+            [
+              "o / a",
+              "-lo / -la",
+              "-no / -na"
+            ],
+            [
+              "os / as",
+              "-los / -las",
+              "-nos / -nas"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Comprei o livro e li-o ontem.",
+            "es": "Compré el libro y lo leí ayer."
+          },
+          {
+            "pt": "Vou levá-lo amanhã.",
+            "es": "Voy a llevarlo mañana."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Objeto indireto (me, te, lhe, nos, lhes)",
+      "slug": "objeto-indireto",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: A quem? (me, te, lhe, nos, lhes)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O meu tio veio de férias e ___ um presente bonito.",
+              "hints": [
+                "dar + me (a mim)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "deu-me"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, el clítico átono va detrás del verbo en frases afirmativas sin atractor: «deu-me» (no *me deu)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Ainda não ___ enviei o e-mail porque estive sem internet.",
+              "hints": [
+                "a ti (obj. indireto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "te"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ainda não» exige próclisis: «não te enviei»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Encontrei a professora no corredor e ___ bom dia.",
+              "hints": [
+                "dizer + lhe (à professora)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "disse-lhe"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Lhe» equivale al «le» español para 3.ª persona singular (a él, a ella, al señor/a la señora)."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Os nossos vizinhos fizeram barulho, mas já ___ pedimos silêncio.",
+              "hints": [
+                "a eles (obj. indireto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lhes"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Já» atrae el pronombre antes del verbo; «lhes» corresponde a «les» (plural)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A Maria ___ a receita do bolo de laranja ontem à tarde.",
+              "hints": [
+                "escrever + nos (a nós)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "escreveu-nos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O médico ___ para descansar durante três dias.",
+              "hints": [
+                "dizer + lhe (ao doente)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "disse-lhe"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Se ___ ligares mais tarde, combinamos a hora do jantar.",
+              "hints": [
+                "a mim (obj. indireto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "me"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "La conjunción «se» provoca próclisis: «se me ligares»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os avós ___ muitas histórias antigas quando eram crianças.",
+              "hints": [
+                "contar + lhes (aos netos)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "contavam-lhes"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con «-am» en objeto indirecto no cambia a -n-: se mantiene «contavam-lhes»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Tu nunca ___ contas o que acontece nas reuniões.",
+              "hints": [
+                "a nós (obj. indireto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Nunca» exige próclisis: «nunca nos contas»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Comprei estas flores para a minha mãe e ___ hoje ao almoço.",
+              "hints": [
+                "oferecer + lhe (à mãe)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ofereci-lhe"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O chefe ___ os novos horários esta manhã por mensagem.",
+              "hints": [
+                "enviar + nos (a nós)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "enviou-nos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Não te preocupes; amanhã ___ tudo com calma.",
+              "hints": [
+                "explicar + te (a ti)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "explico-te"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Amanhã» (adverbio de tiempo) no obliga a próclisis en PT-PT: lo normal es «explico-te»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Quem ___ emprestou esse casaco tão quente?",
+              "hints": [
+                "a ti (obj. indireto)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "te"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Los interrogativos como «quem» atraen el pronombre antes del verbo."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Os meus amigos chegaram tarde e eu ___ o jantar no micro-ondas.",
+              "hints": [
+                "aquecer + lhes (aos amigos)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "aqueci-lhes"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A2",
+              "variant": "pt"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Los pronombres de objeto indirecto indican el destinatario (a quién): me, te, lhe, nos, lhes.",
+        "points": [
+          "«Lhe» (singular) y «lhes» (plural) sirven tanto para masculino como para femenino («Dei-lhe o livro» = le di el libro a él/ella).",
+          "No cambian a -lo/-no tras -r o -m («vou dizer-lhe», «disseram-lhe»)."
+        ],
+        "table": {
+          "headers": [
+            "Pessoa",
+            "Objeto indireto",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "1.ª sg.",
+              "me",
+              "Ele deu-me a chave."
+            ],
+            [
+              "2.ª sg.",
+              "te",
+              "Eu digo-te a verdade."
+            ],
+            [
+              "3.ª sg.",
+              "lhe",
+              "Escrevi-lhe uma carta."
+            ],
+            [
+              "1.ª pl.",
+              "nos",
+              "Eles mostraram-nos a casa."
+            ],
+            [
+              "3.ª pl.",
+              "lhes",
+              "Ofereci-lhes um café."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Telefonei-lhe ontem à noite.",
+            "es": "Le llamé por teléfono anoche."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Objeto direto ou indireto?",
+      "slug": "direto-indireto",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: O/a/os/as vs lhe/lhes",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Ontem encontrei o João na baixa e ___ para tomar um café.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "convidei-o",
+                    "convidei-lhe",
+                    "convidei-lo",
+                    "convidei-a"
+                  ]
+                }
+              ],
+              "answers": [
+                "convidei-o"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Convidar alguém» es objeto directo: en PT-PT se dice «convidei-o», evitando el leísmo del español."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "A minha irmã estava ocupada, por isso ___ mais tarde pelo telemóvel.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "telefonei-lhe",
+                    "telefonei-a",
+                    "telefonei-o",
+                    "telefonei-la"
+                  ]
+                }
+              ],
+              "answers": [
+                "telefonei-lhe"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Telefonar a alguém» rige objeto indirecto: «telefonei-lhe»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "A Paula tinha muitas malas e eu ___ até ao comboio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ajudei-a",
+                    "ajudei-lhe",
+                    "ajudei-la",
+                    "ajudei-o"
+                  ]
+                }
+              ],
+              "answers": [
+                "ajudei-a"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ajudar alguém» lleva objeto directo en PT-PT estándar: «ajudei-a»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Os meus pais estão de viagem, mas ainda não ___ a mensagem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lhes enviei",
+                    "os enviei",
+                    "enviei-lhes",
+                    "enviei-os"
+                  ]
+                }
+              ],
+              "answers": [
+                "lhes enviei"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Enviar algo a alguém» -> objeto indirecto «lhes»; además «não» obliga a próclisis («não lhes enviei»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Conheces os novos vizinhos? Sim, ___ ontem no supermercado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vi-os",
+                    "vi-lhes",
+                    "vi-los",
+                    "vi-nos"
+                  ]
+                }
+              ],
+              "answers": [
+                "vi-os"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ver alguém» es objeto directo: «vi-os» (nunca *vi-lhes)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O professor fez uma pergunta difícil, mas ninguém ___ respondeu.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lhe",
+                    "o",
+                    "a",
+                    "lo"
+                  ]
+                }
+              ],
+              "answers": [
+                "lhe"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Responder a alguém / a algo» lleva objeto indirecto («lhe»)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "As minhas primas chegam hoje e vou ___ ao aeroporto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "buscá-las",
+                    "buscar-lhes",
+                    "buscá-as",
+                    "buscar-las"
+                  ]
+                }
+              ],
+              "answers": [
+                "buscá-las"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Buscar alguém» es objeto directo; tras -r del infinitivo «buscar», «as» pasa a «-las» -> «buscá-las»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O cliente estava com pressa e o empregado ___ logo o café.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "trouxe-lhe",
+                    "trouxe-o",
+                    "trouxe-a",
+                    "trouxe-lo"
+                  ]
+                }
+              ],
+              "answers": [
+                "trouxe-lhe"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Trazer algo (o café) a alguém (ao cliente)»: el cliente es objeto indirecto («lhe»)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "A Beatriz é muito simpática; todos ___ muito bem aqui.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a conhecem",
+                    "lhe conhecem",
+                    "conhecem-na",
+                    "conhecem-lhe"
+                  ]
+                }
+              ],
+              "answers": [
+                "a conhecem"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Conhecer alguém» es objeto directo («a»); además «todos» suele atraer el clítico en próclisis («todos a conhecem»)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Os cães devem sempre ___ aos donos quando passeiam no parque.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "obedecer-lhes",
+                    "obedecê-los",
+                    "obedecer-os",
+                    "obedecê-las"
+                  ]
+                }
+              ],
+              "answers": [
+                "obedecer-lhes"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Obedecer a alguém» rige objeto indirecto («lhe / lhes»)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Se encontrares o Diogo, ___ que o jantar é às oito.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "diz-lhe",
+                    "diz-o",
+                    "di-lo",
+                    "diz-lo"
+                  ]
+                }
+              ],
+              "answers": [
+                "diz-lhe"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Dizer algo a alguém» lleva objeto indirecto («lhe»): «diz-lhe»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O bebé estava a chorar, então a mãe ___ ao colo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pegou-lhe",
+                    "pegou-o",
+                    "pegou-lo",
+                    "pegou-a"
+                  ]
+                }
+              ],
+              "answers": [
+                "pegou-lhe"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, «pegar ao colo» / «pegar em alguém» usa «lhe» («pegou-lhe ao colo»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Não ___ ouvi entrar porque estava com os auscultadores.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "os",
+                    "lhes",
+                    "los",
+                    "nos"
+                  ]
+                }
+              ],
+              "answers": [
+                "os"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ouvir alguém» es objeto directo («os»); en PT-PT los auriculares son «auscultadores»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Os teus avós estão na sala; já ___ levaste o chá?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lhes",
+                    "os",
+                    "as",
+                    "los"
+                  ]
+                }
+              ],
+              "answers": [
+                "lhes"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Levar algo (o chá) a alguém (aos avós)» rige objeto indirecto: «lhes»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Distinguir cuándo usar objeto directo (o, a, os, as) y cuándo objeto indirecto (lhe, lhes) en la 3.ª persona.",
+        "points": [
+          "Usa «o / a / os / as» para lo que se ve, compra, lee, come o visita («Vi a Maria» → «Vi-a»).",
+          "Usa «lhe / lhes» para el destinatario de dar, decir, preguntar, telefonar, responder, explicar («Perguntei ao João» → «Perguntei-lhe»)."
+        ],
+        "table": {
+          "headers": [
+            "Função",
+            "Pronomes 3.ª p.",
+            "Verbos típicos"
+          ],
+          "rows": [
+            [
+              "Objeto direto",
+              "o, a, os, as (-lo, -no)",
+              "ver, ouvir, comprar, ler, chamar, ajudar"
+            ],
+            [
+              "Objeto indireto",
+              "lhe, lhes",
+              "dar, dizer, perguntar, telefonar, responder, oferecer"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Vi o Pedro e dei-lhe o recado.",
+            "es": "Vi a Pedro y le di el recado."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Após preposição (mim, ti, comigo, contigo)",
+      "slug": "preposicionais",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Para mim, de ti, comigo, contigo, consigo",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Este pastel de nata é para ___, não é para o teu irmão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mim",
+                    "eu",
+                    "me",
+                    "comigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "mim"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Después de preposición («para», «de», «a», «sem»), se usa «mim» (nunca «eu», salvo delante de infinitivo)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Queres vir ao cinema ___ hoje à noite?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "comigo",
+                    "com mim",
+                    "com eu",
+                    "contigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "comigo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Com + mim» se fusiona siempre en «comigo»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Tenho muitas saudades de ___; quando voltas a Lisboa?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ti",
+                    "tu",
+                    "te",
+                    "contigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ti"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Tras preposición («de», «para», «por», «sem»), la forma de 2.ª persona es «ti» (como en español, nunca *de tu)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Posso contar ___ para organizar a festa de aniversário?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "contigo",
+                    "com ti",
+                    "com tu",
+                    "comigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "contigo"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Com + ti» se contrae en «contigo»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Os nossos amigos vão jantar ___ no sábado à noite.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "connosco",
+                    "com nós",
+                    "conosco",
+                    "consigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "connosco"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT se escribe con doble n: «connosco» (en Brasil, «conosco»)."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Senhor doutor, posso falar ___ um minuto?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "consigo",
+                    "contigo",
+                    "com o senhor",
+                    "com você"
+                  ]
+                }
+              ],
+              "answers": [
+                "consigo"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, «consigo» se usa mucho como trato formal («con usted / con el señor») además de reflexivo. ¡Cuidado: en español «consigo» no se usa para «con usted»!"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Este segredo fica só entre ___ e ti, está bem?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mim",
+                    "eu",
+                    "me",
+                    "comigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "mim"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "A diferencia del español («entre tú y yo»), en portugués «entre» rige formas oblicuas: «entre mim e ti»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Trouxe este livro para ___ ler durante a viagem de comboio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "eu",
+                    "mim",
+                    "me",
+                    "comigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "eu"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Cuando el pronombre es sujeto de un infinitivo («para eu ler»), se usa «eu», nunca «mim»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Sem ___, nós não conseguíamos terminar o projeto a tempo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ti",
+                    "tu",
+                    "te",
+                    "contigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ti"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A decisão não depende só de ___; depende de toda a equipa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mim",
+                    "eu",
+                    "me",
+                    "comigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "mim"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Eles levaram o guarda-chuva ___ porque estava a ameaçar chuva.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "consigo",
+                    "com eles",
+                    "connosco",
+                    "contigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "consigo"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Aquí «consigo» tiene valor reflexivo («consigo mismos»)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Não te preocupes; por ___ podemos ir já para casa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "mim",
+                    "eu",
+                    "me",
+                    "comigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "mim"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "A minha mãe perguntou por ___ ontem ao telefone.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ti",
+                    "tu",
+                    "te",
+                    "contigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ti"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Antes de ___ saíres de casa, fecha bem as janelas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tu",
+                    "ti",
+                    "te",
+                    "contigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "tu"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con infinitivo personal («saíres»), el sujeto es «tu», no «ti»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Después de una preposición (para, de, em, sobre, entre, sem), el portugués usa formas tónicas: mim, ti, ele/ela, nós, vocês/eles.",
+        "points": [
+          "Con la preposición «com» se producen contracciones obligatorias: comigo, contigo, consigo, connosco (PT-PT).",
+          "Con «entre» se usa «mim» y «ti» («entre mim e ti»)."
+        ],
+        "table": {
+          "headers": [
+            "Pessoa",
+            "Após preposição",
+            "Com «com»"
+          ],
+          "rows": [
+            [
+              "1.ª sg.",
+              "mim (para mim)",
+              "comigo"
+            ],
+            [
+              "2.ª sg.",
+              "ti (para ti)",
+              "contigo"
+            ],
+            [
+              "3.ª sg.",
+              "ele / ela / si",
+              "com ele / consigo"
+            ],
+            [
+              "1.ª pl.",
+              "nós (para nós)",
+              "connosco (PT-PT)"
+            ],
+            [
+              "3.ª pl.",
+              "eles / elas / vocês",
+              "com eles / convosco"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Queres vir comigo ao cinema?",
+            "es": "¿Quieres venir conmigo al cine?"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Posse com de (o livro do João, dele, dela)",
+      "slug": "posse-de",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Dele, dela, deles, delas e do/da",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O Pedro esqueceu-se da carteira; esta é a carteira ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dele",
+                    "dela",
+                    "deles",
+                    "seu"
+                  ]
+                }
+              ],
+              "answers": [
+                "dele"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Dele» concuerda con el poseedor (o Pedro, masculino), no con la cosa poseída (a carteira, femenino)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "A Ana comprou um carro novo; o carro ___ é azul escuro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dela",
+                    "dele",
+                    "delas",
+                    "sua"
+                  ]
+                }
+              ],
+              "answers": [
+                "dela"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Dela» refiere a «a Ana» (poseedora femenina), aunque «o carro» sea masculino."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Este é o quarto ___ João; está sempre muito arrumado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "do",
+                    "da",
+                    "de",
+                    "dele"
+                  ]
+                }
+              ],
+              "answers": [
+                "do"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués los nombres propios suelen llevar artículo, por eso «de + o João» = «do João»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Os meus irmãos moram em Braga e a casa ___ tem um jardim grande.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "deles",
+                    "delas",
+                    "dele",
+                    "seu"
+                  ]
+                }
+              ],
+              "answers": [
+                "deles"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "As minhas colegas foram almoçar e deixaram as malas ___ na sala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "delas",
+                    "deles",
+                    "dela",
+                    "suas"
+                  ]
+                }
+              ],
+              "answers": [
+                "delas"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "A bicicleta ___ Sofia ficou estacionada à porta da escola.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "da",
+                    "do",
+                    "de",
+                    "dela"
+                  ]
+                }
+              ],
+              "answers": [
+                "da"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«De + a Sofia» se contrae obligatoriamente en «da Sofia»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "O Rui e a Teresa têm dois filhos; a escola ___ fica perto daqui.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "deles",
+                    "delas",
+                    "dela",
+                    "dele"
+                  ]
+                }
+              ],
+              "answers": [
+                "deles"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Grupo mixto (masculino + femenino) usa el masculino plural: «deles»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Não toques no telemóvel ___ meu pai sem pedir licença.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "do",
+                    "da",
+                    "de",
+                    "dos"
+                  ]
+                }
+              ],
+              "answers": [
+                "do"
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "A Rita adora ler; os livros ___ estão todos naquela estante.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dela",
+                    "dele",
+                    "delas",
+                    "deles"
+                  ]
+                }
+              ],
+              "answers": [
+                "dela"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Dela» (de ella) va después del sustantivo («os livros dela»)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "O cão ___ vizinhos ladra sempre que alguém entra no prédio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dos",
+                    "das",
+                    "do",
+                    "deles"
+                  ]
+                }
+              ],
+              "answers": [
+                "dos"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O Tiago perdeu os óculos de sol; estes são os óculos ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dele",
+                    "dela",
+                    "deles",
+                    "seu"
+                  ]
+                }
+              ],
+              "answers": [
+                "dele"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Aunque «os óculos» sea plural, el poseedor es uno solo (o Tiago): «dele»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "A sala ___ professoras fica no segundo andar do edifício.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "das",
+                    "dos",
+                    "da",
+                    "delas"
+                  ]
+                }
+              ],
+              "answers": [
+                "das"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O gato da Beatriz é muito meigo, mas as unhas ___ são afiadas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dele",
+                    "dela",
+                    "deles",
+                    "delas"
+                  ]
+                }
+              ],
+              "answers": [
+                "dele"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Las uñas pertenecen al gato (masculino singular): «as unhas dele»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "A Marta e a Inês partilham apartamento; a cozinha ___ é muito luminosa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "delas",
+                    "dela",
+                    "deles",
+                    "dele"
+                  ]
+                }
+              ],
+              "answers": [
+                "delas"
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Para evitar la ambigüedad de «seu / sua» (que puede significar tuyo, suyo de usted, de él o de ellos), en portugués se prefiere usar «dele, dela, deles, delas» detrás del sustantivo.",
+        "points": [
+          "«De + o/a/os/as + possuidor» se contrae: «o livro do João», «a casa da Maria».",
+          "«De + ele/ela» se contrae en «dele / dela / deles / delas» y concuerda con el poseedor, NO con la cosa poseída."
+        ],
+        "table": {
+          "headers": [
+            "Possuidor",
+            "Contração",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "ele",
+              "dele",
+              "o carro dele (su coche de él)"
+            ],
+            [
+              "ela",
+              "dela",
+              "o carro dela (su coche de ella)"
+            ],
+            [
+              "eles",
+              "deles",
+              "a casa deles (su casa de ellos)"
+            ],
+            [
+              "o João",
+              "do João",
+              "a irmã do João"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O telemóvel dela está em cima da mesa.",
+            "es": "Su móvil (de ella) está encima de la mesa."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Colocação do clítico (énclise ou próclise)",
+      "slug": "colocacao",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Ênclise por defeito vs negação e advérbios",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Olá! Eu ___ Miguel e sou de Coimbra.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "chamo-me",
+                    "me chamo",
+                    "chamo me",
+                    "chamome"
+                  ]
+                }
+              ],
+              "answers": [
+                "chamo-me"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT, la posición por defecto en afirmativa es después del verbo con guion (énclise): «chamo-me»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Desculpa, mas ___ do nome daquele restaurante.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "não me lembro",
+                    "não lembro-me",
+                    "me não lembro",
+                    "não lembro me"
+                  ]
+                }
+              ],
+              "answers": [
+                "não me lembro"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "La negación «não» atrae el clítico antes del verbo (próclise): «não me lembro»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Ontem ___ muito cedo porque estava cansado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "deitei-me",
+                    "me deitei",
+                    "deitei me",
+                    "deiteme"
+                  ]
+                }
+              ],
+              "answers": [
+                "deitei-me"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Ontem» no es palabra atractora en PT-PT, por lo que se mantiene la énclisis: «deitei-me»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Essa história é falsa; eu ___ ontem à noite.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "já ta contei",
+                    "já te a contei",
+                    "já contei-te",
+                    "contei-te já"
+                  ]
+                }
+              ],
+              "answers": [
+                "já ta contei"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El adverbio «já» atrae el clítico antes del verbo; además, en PT-PT «te + a» se contrae en «ta» («já ta contei»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Onde está o livro? Eu ___ na semana passada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "li-o",
+                    "o li",
+                    "li-lo",
+                    "lhe li"
+                  ]
+                }
+              ],
+              "answers": [
+                "li-o"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O Tiago está desaparecido; ___ esta semana.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nunca o vi",
+                    "nunca vi-o",
+                    "nunca vi-lo",
+                    "o nunca vi"
+                  ]
+                }
+              ],
+              "answers": [
+                "nunca o vi"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Nunca» es palabra negativa y obliga a colocar el clítico antes del verbo."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "A minha irmã ___ bastante com o meu pai.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "parece-se",
+                    "se parece",
+                    "parece se",
+                    "parece-lhe"
+                  ]
+                }
+              ],
+              "answers": [
+                "parece-se"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Tu ___ desse filme? Foi um grande sucesso.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ainda te lembras",
+                    "ainda lembras-te",
+                    "lembras-te ainda",
+                    "te ainda lembras"
+                  ]
+                }
+              ],
+              "answers": [
+                "ainda te lembras"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El adverbio «ainda» provoca próclise: «ainda te lembras»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Por favor, ___ aqui ao meu lado para falarmos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "senta-te",
+                    "te senta",
+                    "senta te",
+                    "sentate"
+                  ]
+                }
+              ],
+              "answers": [
+                "senta-te"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El imperativo afirmativo siempre lleva énclise: «senta-te»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Eu gosto muito de música e a Ana ___ de cinema.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "também se interessa",
+                    "também interessa-se",
+                    "se também interessa",
+                    "interessa-se também"
+                  ]
+                }
+              ],
+              "answers": [
+                "também se interessa"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Também» atrae el clítico antes del verbo: «também se interessa»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___ com o barulho das obras na rua!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Ninguém se concentra",
+                    "Ninguém concentra-se",
+                    "Se ninguém concentra",
+                    "Concentra-se ninguém"
+                  ]
+                }
+              ],
+              "answers": [
+                "Ninguém se concentra"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Los pronombres negativos («ninguém», «nada», «nenhum») exigen próclise."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Aos domingos, nós ___ às nove e meia da manhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "levantamo-nos",
+                    "nos levantamos",
+                    "levantamos-nos",
+                    "levantamo nos"
+                  ]
+                }
+              ],
+              "answers": [
+                "levantamo-nos"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Con «nós», desaparece la -s final del verbo ante «nos»: «levantamo-nos» (nunca *levantamos-nos)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O comboio atrasou-se e ___ a pé para o trabalho.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "só nos restou ir",
+                    "só restou-nos ir",
+                    "nos só restou ir",
+                    "restou-nos só ir"
+                  ]
+                }
+              ],
+              "answers": [
+                "só nos restou ir"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Só» (solamente) funciona como atractor de próclise: «só nos restou»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "___ a verdade agora mesmo, por favor!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Diz-me",
+                    "Me diz",
+                    "Diz me",
+                    "Diz-lhe"
+                  ]
+                }
+              ],
+              "answers": [
+                "Diz-me"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En portugués europeo nunca se empieza una frase con un clítico átono (*Me diz)."
+            }
+          ]
+        },
+        {
+          "title": "Sheet 2: Subordinadas, relativos e interrogativas",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Acho que o Pedro ___ na data da reunião.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se enganou",
+                    "enganou-se",
+                    "enganou se",
+                    "se engana-se"
+                  ]
+                }
+              ],
+              "answers": [
+                "se enganou"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "La conjunción subordinante «que» exige próclise: «que o Pedro se enganou»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Quando ___ daqui a pouco, atendo o telemóvel logo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "me ligares",
+                    "ligares-me",
+                    "me ligas-te",
+                    "ligar-me"
+                  ]
+                }
+              ],
+              "answers": [
+                "me ligares"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Quando» introduce una subordinada temporal y atrae el clítico antes del verbo."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "O filme que ___ ontem ganhou vários prémios.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "te recomendei",
+                    "recomendei-te",
+                    "te recomendo-te",
+                    "recomendei te"
+                  ]
+                }
+              ],
+              "answers": [
+                "te recomendei"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El pronombre relativo «que» provoca próclise obligatoria."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Se ___ ir ao teatro, compro já os bilhetes.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "te apetecer",
+                    "apetecer-te",
+                    "te apetece-te",
+                    "apetece-te"
+                  ]
+                }
+              ],
+              "answers": [
+                "te apetecer"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "La conjunción condicional «se» atrae el pronombre antes del verbo."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Quem ___ essa notícia tão estranha?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "te contou",
+                    "contou-te",
+                    "te conta-te",
+                    "contou te"
+                  ]
+                }
+              ],
+              "answers": [
+                "te contou"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Las palabras interrogativas («quem», «onde», «como», «o que») atraen el clítico."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Onde ___? Esse casaco fica-te mesmo bem!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o compraste",
+                    "compraste-o",
+                    "compraste-lo",
+                    "lhe compraste"
+                  ]
+                }
+              ],
+              "answers": [
+                "o compraste"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Saí cedo de casa porque ___ de apanhar o comboio das sete.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "me esqueci",
+                    "esqueci-me",
+                    "esqueci me",
+                    "me esquecer"
+                  ]
+                }
+              ],
+              "answers": [
+                "me esqueci"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Porque» introduce una subordinada causal y exige próclise."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Embora ___ muito tarde, fomos todos ao jantar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nos tenhamos deitado",
+                    "tenhamos-nos deitado",
+                    "deitámo-nos",
+                    "nos deitámo-nos"
+                  ]
+                }
+              ],
+              "answers": [
+                "nos tenhamos deitado"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Embora» es conjunción subordinante concesiva y atrae el pronombre."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "A cidade onde ___ fica perto da fronteira.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nos conhecemos",
+                    "conhecemo-nos",
+                    "conhecemos-nos",
+                    "nos conhecemo-nos"
+                  ]
+                }
+              ],
+              "answers": [
+                "nos conhecemos"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El relativo «onde» provoca próclise: «onde nos conhecemos»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Espero que ___ em breve para tomar um café.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nos vejamos",
+                    "vejamo-nos",
+                    "vejamos-nos",
+                    "nos vemos"
+                  ]
+                }
+              ],
+              "answers": [
+                "nos vejamos"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Como ___ a chegar à estação tão depressa?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "te orientaste",
+                    "orientaste-te",
+                    "te orientas-te",
+                    "orientaste te"
+                  ]
+                }
+              ],
+              "answers": [
+                "te orientaste"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En interrogativa directa, «como» atrae el clítico antes del verbo."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Não sei o que ___ para ele ficar tão zangado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lhe disseste",
+                    "disseste-lhe",
+                    "o disseste",
+                    "disseste-o"
+                  ]
+                }
+              ],
+              "answers": [
+                "lhe disseste"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Fala mais baixo para que os vizinhos não ___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nos ouçam",
+                    "ouçam-nos",
+                    "nos ouvem",
+                    "lhes ouçam"
+                  ]
+                }
+              ],
+              "answers": [
+                "nos ouçam"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "A pessoa que ___ ontem no café é a minha prima Joana.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "te apresentei",
+                    "apresentei-te",
+                    "te apresento-te",
+                    "apresentei te"
+                  ]
+                }
+              ],
+              "answers": [
+                "te apresentei"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En PT-PT, la posición por defecto del pronombre átono es detrás del verbo con guion (énclisis: «Vejo-te amanhã»). Solo pasa delante (próclisis) cuando hay una palabra atractora.",
+        "points": [
+          "Atractores de próclisis: negación (não, nunca, ninguém, nada, nem), adverbios (já, ainda, sempre, também, só), interrogativos (quem, onde, como, porque), relativos (que) y conjunciones subordinadas (quando, se, embora, porque).",
+          "Sin atractor al inicio de frase o tras pausa: siempre énclisis («Diz-me», «Levanto-me»)."
+        ],
+        "table": {
+          "headers": [
+            "Contexto",
+            "Posição",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Afirmativa simples",
+              "Énclise (depois)",
+              "Eu vejo-te logo. / Chama-se Ana."
+            ],
+            [
+              "Negação (não, nunca)",
+              "Próclise (antes)",
+              "Não te vejo. / Nunca se esquece."
+            ],
+            [
+              "Advérbio (já, também)",
+              "Próclise (antes)",
+              "Já o li. / Também me parece."
+            ],
+            [
+              "Subordinada / Pergunta",
+              "Próclise (antes)",
+              "Quando o vires... / Quem te disse?"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Disse-me a verdade, mas não me convenceu.",
+            "es": "Me dijo la verdad, pero no me convenció."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Pronomes combinados (mo, ta, lho)",
+      "slug": "combinados",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Contração de objeto indireto + direto",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Se precisares do meu livro, eu empresto-___ amanhã.",
+              "hints": [
+                "te + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "to"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«te + o» se contrae en «to» («empresto-to» = te lo presto)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Ela pediu-me a chave e eu dei-___ logo.",
+              "hints": [
+                "lhe + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«lhe + a» se contrae en «lha» («dei-lha» = se la di)."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Compraste os bilhetes? Mostra-___, por favor!",
+              "hints": [
+                "me + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«me + os» = «mos»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "O João quer saber as novidades; conto-___ hoje à noite.",
+              "hints": [
+                "lhe + as"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lhas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«lhe + as» = «lhas»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Gostas desta caneta? Dou-___ de presente.",
+              "hints": [
+                "te + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ta"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«te + a» = «ta»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Eles pediram-nos os documentos e nós enviámos-___ por e-mail.",
+              "hints": [
+                "lhes + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lhos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Tanto «lhe + os» como «lhes + os» dan «lhos»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Se tiveres o relatório pronto, manda-___ ainda hoje.",
+              "hints": [
+                "me + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«me + o» = «mo»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "A Ana perdeu a carteira, mas um senhor devolveu-___.",
+              "hints": [
+                "lhe + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Precisamos dos teus apontamentos; emprestas-___?",
+              "hints": [
+                "nos + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "no-los"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«nos + os» = «no-los» (la -s final de nos cae y o pasa a lo)."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Essa história é segredo; não ___ contes a ninguém.",
+              "hints": [
+                "me + a (próclise)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ma"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Con negación «não», el pronombre combinado va delante del verbo: «não ma contes»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Se quiserem ver as fotografias, eu mostro-___ agora.",
+              "hints": [
+                "vos + as"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vo-las"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«vos + as» = «vo-las»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Já li o jornal; se o quiseres, eu dou-___.",
+              "hints": [
+                "te + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "to"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Ela trouxe as flores e entregou-___ com um sorriso.",
+              "hints": [
+                "me + as"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«me + as» = «mas»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "O diretor pediu o relatório e eu já ___ enviei.",
+              "hints": [
+                "lhe + o (próclise)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«Já» atrae el pronombre delante del verbo: «já lho enviei»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Cuando coinciden un objeto indirecto (me, te, lhe, nos, vos) y un objeto directo (o, a, os, as), en portugués se fusionan en una sola palabra.",
+        "points": [
+          "me + o/a/os/as → mo, ma, mos, mas.",
+          "te + o/a/os/as → to, ta, tos, tas.",
+          "lhe/lhes + o/a/os/as → lho, lha, lhos, lhas."
+        ],
+        "table": {
+          "headers": [
+            "OI \\ OD",
+            "o",
+            "a",
+            "os",
+            "as"
+          ],
+          "rows": [
+            [
+              "me",
+              "mo",
+              "ma",
+              "mos",
+              "mas"
+            ],
+            [
+              "te",
+              "to",
+              "ta",
+              "tos",
+              "tas"
+            ],
+            [
+              "lhe / lhes",
+              "lho",
+              "lha",
+              "lhos",
+              "lhas"
+            ],
+            [
+              "nos",
+              "no-lo",
+              "no-la",
+              "no-los",
+              "no-las"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Pediste o livro e eu empresto-to.",
+            "es": "Pediste el libro y yo te lo presto."
+          }
+        ]
+      }
+    },
+    {
+      "title": "O pronome se (reflexivo, passivo, impessoal)",
+      "slug": "se",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Valores e colocação do pronome se",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O João ___ todas as manhãs às sete horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se levanta",
+                    "levanta-se",
+                    "levantam-se",
+                    "se levantam"
+                  ]
+                }
+              ],
+              "answers": [
+                "levanta-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Verbo reflexivo en afirmativa simple en PT-PT: énclisis «levanta-se»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Nesta rua ___ apartamentos modernos com garagem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vende-se",
+                    "vendem-se",
+                    "se vende",
+                    "se vendem"
+                  ]
+                }
+              ],
+              "answers": [
+                "vendem-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Pasiva sintética con sujeto plural («apartamentos»): «vendem-se»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Aqui ___ muito bem neste restaurante típico.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "come-se",
+                    "comem-se",
+                    "se come",
+                    "se comem"
+                  ]
+                }
+              ],
+              "answers": [
+                "come-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Oración impersonal con verbo intransitivo/sin sujeto: siempre 3.ª persona singular («come-se»)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Infelizmente, neste escritório não ___ trabalha em silêncio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "trabalha-se",
+                    "se trabalha",
+                    "se trabalham",
+                    "trabalham-se"
+                  ]
+                }
+              ],
+              "answers": [
+                "se trabalha"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "La negación «não» exige próclisis: «não se trabalha»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Eles ___ quando estavam a estudar na universidade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se conheceram",
+                    "conheceram-se",
+                    "conheceu-se",
+                    "se conheceu"
+                  ]
+                }
+              ],
+              "answers": [
+                "conheceram-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Recíproco en afirmativa PT-PT: «conheceram-se»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Quando ___ chega a Lisboa pela primeira vez, fica-se encantado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "chega-se",
+                    "se chega",
+                    "se chegam",
+                    "chegam-se"
+                  ]
+                }
+              ],
+              "answers": [
+                "se chega"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "La conjunción «quando» atrae «se» antes del verbo: «quando se chega»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "___ precisa de empregados para a época de verão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Precisam-se",
+                    "Precisa-se",
+                    "Se precisa",
+                    "Se precisam"
+                  ]
+                }
+              ],
+              "answers": [
+                "Precisa-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Con preposición «de» («precisa-se de...»), el verbo es impersonal y va siempre en singular."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "A Maria ___ muito bem com todos os colegas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se dá",
+                    "dá-se",
+                    "dão-se",
+                    "se dão"
+                  ]
+                }
+              ],
+              "answers": [
+                "dá-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "«Dar-se bem com alguém» = llevarse bien con alguien."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Ninguém ___ do que aconteceu na semana passada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lembra-se",
+                    "se lembra",
+                    "lembram-se",
+                    "se lembram"
+                  ]
+                }
+              ],
+              "answers": [
+                "se lembra"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Ninguém» exige próclisis: «ninguém se lembra»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Já ___ sabe a data exata do exame final?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sabe-se",
+                    "se sabe",
+                    "sabem-se",
+                    "se sabem"
+                  ]
+                }
+              ],
+              "answers": [
+                "se sabe"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Já» atrae el clítico: «já se sabe»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "As crianças ___ rapidamente a viver numa cidade nova.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "se adaptam",
+                    "adaptam-se",
+                    "adapta-se",
+                    "se adapta"
+                  ]
+                }
+              ],
+              "answers": [
+                "adaptam-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Sujeto plural reflexivo en afirmativa: «adaptam-se»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Como ___ diz «boa viagem» em francês?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "diz-se",
+                    "se diz",
+                    "dizem-se",
+                    "se dizem"
+                  ]
+                }
+              ],
+              "answers": [
+                "se diz"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Interrogativo «como» exige próclisis: «como se diz»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Naquela escola ___ três línguas estrangeiras.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ensina-se",
+                    "ensinam-se",
+                    "se ensina",
+                    "se ensinam"
+                  ]
+                }
+              ],
+              "answers": [
+                "ensinam-se"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Pasiva sintética con sujeto plural («três línguas»): «ensinam-se»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Quem ___ senta aqui perto da janela?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "senta-se",
+                    "se senta",
+                    "sentam-se",
+                    "se sentam"
+                  ]
+                }
+              ],
+              "answers": [
+                "se senta"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Interrogativo «quem» exige próclisis: «quem se senta»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El pronombre «se» cumple tres funciones principales: reflexivo/recíproco, voz pasiva sintética e impersonal (sujeto indeterminado).",
+        "points": [
+          "Pasiva con se: hay sujeto paciente y el verbo concuerda en singular o plural («Vendem-se casas», «Aluga-se quarto»).",
+          "Impessoal con se: sin sujeto paciente o con preposición, el verbo va siempre en 3.ª singular («Come-se bem aqui», «Precisa-se de empregados»)."
+        ],
+        "table": {
+          "headers": [
+            "Valor de «se»",
+            "Concordância",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Reflexivo / Recíproco",
+              "Com o sujeito",
+              "Eles levantam-se cedo."
+            ],
+            [
+              "Passiva sintética",
+              "Com o sujeito paciente",
+              "Vendem-se casas."
+            ],
+            [
+              "Impessoal",
+              "Sempre 3.ª p. singular",
+              "Aqui trabalha-se muito."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Quando se chega tarde, perde-se o comboio.",
+            "es": "Cuando uno llega tarde, pierde el tren."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Todos os pronomes pessoais",
+      "slug": "todos-pessoais",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Revisão geral (sujeito, OD, OI e preposicionais)",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "___ vamos ao cinema esta noite; queres vir connosco?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Vocês",
+                    "Nós",
+                    "Eles",
+                    "Eu"
+                  ]
+                }
+              ],
+              "answers": [
+                "Nós"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Concordancia con «vamos» y «connosco»: «Nós»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "O livro é ótimo; já ___ li duas vezes.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lhe",
+                    "o",
+                    "a",
+                    "me"
+                  ]
+                }
+              ],
+              "answers": [
+                "o"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Objeto directo masculino singular («o livro»): «já o li»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "O Pedro faz anos hoje; vou comprar-___ uma prenda.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "lhe",
+                    "a",
+                    "lo"
+                  ]
+                }
+              ],
+              "answers": [
+                "lhe"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Objeto indirecto («comprar algo a alguém»): «comprar-lhe»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Queres ir passear ___ pelo parque?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "com nós",
+                    "connosco",
+                    "com nos",
+                    "conosco"
+                  ]
+                }
+              ],
+              "answers": [
+                "connosco"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "En PT-PT «com + nós» se contrae en «connosco» (con doble n)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "A Maria chegou e eu vi-___ logo à entrada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "lhe",
+                    "a",
+                    "na",
+                    "la"
+                  ]
+                }
+              ],
+              "answers": [
+                "a"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Objeto directo femenino singular tras vocal: «vi-a»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Não há nada entre ___ e ela; somos apenas amigos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "eu",
+                    "mim",
+                    "me",
+                    "comigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "mim"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Tras la preposición «entre» se usa la forma tónica «mim» («entre mim e ela»)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Os meus pais ligaram e eu disse-___ que estava tudo bem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "os",
+                    "lhes",
+                    "as",
+                    "nos"
+                  ]
+                }
+              ],
+              "answers": [
+                "lhes"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Objeto indirecto plural («dizer a eles»): «disse-lhes»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Vou fazer o trabalho ___ mesmo; não preciso de ajuda.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "eu",
+                    "mim",
+                    "me",
+                    "comigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "eu"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Sujeto del verbo: «eu»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "As crianças tinham fome e a mãe deu-___ fruta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "as",
+                    "lhes",
+                    "os",
+                    "nos"
+                  ]
+                }
+              ],
+              "answers": [
+                "lhes"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Dar algo a alguém» → objeto indirecto plural «lhes»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Estes sapatos são muito confortáveis; vou levá-___.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "o",
+                    "los",
+                    "lhes",
+                    "nos"
+                  ]
+                }
+              ],
+              "answers": [
+                "los"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Levar + os» (tras -r cae la -r y os → los): «levá-los»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Podes contar ___ sempre que precisares.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "com eu",
+                    "comigo",
+                    "com mim",
+                    "para mim"
+                  ]
+                }
+              ],
+              "answers": [
+                "comigo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Com + mim» = «comigo»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Eles encontraram-___ na praça e falámos durante uma hora.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "me",
+                    "nos",
+                    "te",
+                    "lhes"
+                  ]
+                }
+              ],
+              "answers": [
+                "nos"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Contexto «falámos»: «encontraram-nos»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "___ gostas de música clássica ou preferes jazz?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Você",
+                    "Tu",
+                    "Ele",
+                    "Nós"
+                  ]
+                }
+              ],
+              "answers": [
+                "Tu"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Terminación verbal «-as» («gostas», «preferes») corresponde a «Tu»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Esta carta é para ___? Sim, tem o teu nome.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "tu",
+                    "ti",
+                    "te",
+                    "contigo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ti"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Tras preposición («para») en PT-PT se usa «ti»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Repaso integrado de sujeto, objeto directo, objeto indirecto y formas tras preposición en PT-PT.",
+        "points": [
+          "Comprueba primero si el verbo lleva preposición («para ti», «comigo») o si es complemento directo («vi-a») o indirecto («disse-lhe»).",
+          "Recuerda las contracciones «connosco» (PT-PT) y «-lo / -no»."
+        ],
+        "table": {
+          "headers": [
+            "Pessoa",
+            "Sujeito",
+            "OD",
+            "OI",
+            "Com prep."
+          ],
+          "rows": [
+            [
+              "1.ª sg.",
+              "eu",
+              "me",
+              "me",
+              "mim / comigo"
+            ],
+            [
+              "2.ª sg.",
+              "tu",
+              "te",
+              "te",
+              "ti / contigo"
+            ],
+            [
+              "3.ª sg.",
+              "ele / ela",
+              "o / a",
+              "lhe",
+              "ele / ela / si"
+            ],
+            [
+              "1.ª pl.",
+              "nós",
+              "nos",
+              "nos",
+              "nós / connosco"
+            ],
+            [
+              "3.ª pl.",
+              "eles / elas",
+              "os / as",
+              "lhes",
+              "eles / elas"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Encontrei-os ontem e contei-lhes tudo.",
+            "es": "Los encontré ayer y les conté todo."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Mesóclise (dir-lhe-ei)",
+      "slug": "mesoclise",
+      "level": "B2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Pronome no meio do futuro e do condicional",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Amanhã ___ toda a verdade sobre o assunto.",
+              "hints": [
+                "dizer + lhe (futuro)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dir-lhe-ei"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt",
+              "note": "Mesóclisis: en futuro y condicional afirmativos sin palabra atractora, el clítico va en medio: «dir-lhe-ei»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Se tivesse tempo, ___ com todo o gosto.",
+              "hints": [
+                "fazer + o (condicional)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "fá-lo-ia"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt",
+              "note": "«Fazer» (far-) + «o» → cae la -r y o pasa a lo: «fá-lo-ia»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "No próximo mês, ___ os documentos pelo correio.",
+              "hints": [
+                "enviar + te (futuro)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "enviar-te-ei"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt",
+              "note": "«Enviar + te + ei» → «enviar-te-ei»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Eles ___ o prémio na cerimónia de amanhã.",
+              "hints": [
+                "entregar + lhe (futuro)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "entregar-lhe-ão"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Se pudéssemos, ___ imediatamente sem hesitar.",
+              "hints": [
+                "ajudar + nos (condicional: nós -> ajudar-vos-íamos: ajudar + vos)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ajudar-vos-íamos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Logo que possível, ___ a resposta definitiva.",
+              "hints": [
+                "dar + lhe (futuro)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dar-lhe-ei"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Sem a tua ajuda, ___ muito difícil terminar a obra.",
+              "hints": [
+                "ser + me (condicional)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ser-me-ia"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt",
+              "note": "«Ser + me + ia» → «ser-me-ia»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "A diretora ___ na entrada do edifício às dez horas.",
+              "hints": [
+                "receber + nos (futuro)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "receber-nos-á"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Com mais recursos, ___ em menos de uma semana.",
+              "hints": [
+                "concluir + o (condicional: nós)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "concluí-lo-íamos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt",
+              "note": "Cae la -r de concluir y o → lo: «concluí-lo-íamos»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Na próxima semana, ___ todas as fotografias da viagem.",
+              "hints": [
+                "mostrar + te (futuro)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mostrar-te-ei"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Em outras circunstâncias, ___ uma carta de recomendação.",
+              "hints": [
+                "escrever + lhe (condicional: eu)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "escrever-lhe-ia"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "___ muito feliz se aceitasses o convite.",
+              "hints": [
+                "tornar + me (condicional: isso)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "tornar-me-ia"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Na sexta-feira, ___ ao aeroporto de táxi.",
+              "hints": [
+                "levar + te (futuro: nós)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "levar-te-emos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Se não houvesse alternativa, ___ assim mesmo.",
+              "hints": [
+                "aceitar + o (condicional: eu)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "aceitá-lo-ia"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "B2",
+              "variant": "pt"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En PT-PT culto/formal, cuando un verbo en futuro simples o condicional lleva un clítico y NO hay palabra atractora, el pronombre se coloca en medio del verbo (mesóclisis).",
+        "points": [
+          "Se separa la raíz del infinitivo de la terminación (-ei, -ás, -á, -emos, -ão / -ia, -ias, -íamos, -iam): «dir-lhe-ei», «fá-lo-ia».",
+          "Si hay negación o atractor, se usa próclisis normal: «Não lhe direi»."
+        ],
+        "table": {
+          "headers": [
+            "Verbo + pronome",
+            "Futuro",
+            "Condicional"
+          ],
+          "rows": [
+            [
+              "dizer + lhe",
+              "dir-lhe-ei",
+              "dir-lhe-ia"
+            ],
+            [
+              "fazer + o",
+              "fá-lo-ei",
+              "fá-lo-ia"
+            ],
+            [
+              "enviar + te",
+              "enviar-te-ei",
+              "enviar-te-ia"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Amanhã dar-lhe-ei a resposta.",
+            "es": "Mañana le daré la respuesta."
+          }
+        ]
+      }
+    }
+  ]
+}

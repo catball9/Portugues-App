@@ -1,0 +1,3991 @@
+{
+  "category": "Prepositions and Contractions",
+  "slug": "preposicoes",
+  "topics": [
+    {
+      "title": "A ou para?",
+      "slug": "a-para",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Deslocação curta vs destino ou permanência",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Vou ___ padaria comprar pão fresco e já volto dentro de cinco minutos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "à",
+                    "para a",
+                    "na",
+                    "pela"
+                  ]
+                }
+              ],
+              "answers": [
+                "à"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con desplazamiento breve y regreso pronto se usa «a» (+ a = à): «ir à padaria»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "A minha irmã vai mudar-se ___ Lisboa no próximo mês para trabalhar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "em",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con permanencia larga o definitiva en un destino se usa «para»: «mudar-se para Lisboa»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Este fim de semana vamos ___ praia se o tempo estiver bom.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "à",
+                    "na",
+                    "da"
+                  ]
+                }
+              ],
+              "answers": [
+                "à"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Ir a pasar el día o un rato a un sitio habitual: «ir à praia» (a + a = à)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "O comboio das oito horas parte ___ o Porto dentro de dez minutos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "em",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Con dirección o destino de un medio de transporte se usa «para»: «parte para o Porto»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Todos os dias vou ___ escola a pé com os meus colegas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "à",
+                    "para",
+                    "na",
+                    "pela"
+                  ]
+                }
+              ],
+              "answers": [
+                "à"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Desplazamiento diario de ida y vuelta: «ir à escola»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Trouxe estas flores ___ a tua mãe pelo aniversário dela.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "por",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Para» indica el destinatario de un regalo o cosa."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Logo à noite vamos ___ cinema ver o filme novo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "ao",
+                    "pelo",
+                    "do"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Actividad puntual de ocio: «ir ao cinema» (a + o = ao), nunca *ir no cinema en PT-PT."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Comprei este casaco ___ o inverno porque faz muito frio na serra.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "em",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Para» indica finalidad o uso previsto."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Tenho de ir ___ supermercado comprar leite e ovos para o jantar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ao",
+                    "para",
+                    "no",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Recado rápido: «ir ao supermercado»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "O Pedro foi viver ___ o estrangeiro durante cinco anos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ao",
+                    "para",
+                    "no",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Estancia prolongada: «ir viver para o estrangeiro»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Dei o livro ___ professora assim que entrei na sala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "à",
+                    "para",
+                    "na",
+                    "pela"
+                  ]
+                }
+              ],
+              "answers": [
+                "à"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Objeto indirecto con «dar»: «dar algo a alguém» → «à professora»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Já está tudo pronto ___ a festa de sábado à noite.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "à",
+                    "para",
+                    "na",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Pronto para» indica preparación con vistas a un evento."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Quando estou doente, vou logo ___ médico de família.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "ao",
+                    "pelo",
+                    "para"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Visita puntual: «ir ao médico»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Vou ___ casa buscar as chaves que esqueci em cima da mesa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "em",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "a"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Regreso breve sin quedarse: «vou a casa buscar...» (sin artículo)."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En PT-PT, «ir a» indica un desplazamiento breve o rutinario con regreso pronto; «ir para» indica permanencia larga, definitiva o dirección hacia un destino.",
+        "points": [
+          "Voy al supermercado/médico/playa/cine (y vuelvo luego): «vou ao supermercado / ao médico / à praia / ao cinema».",
+          "Me mudo a Lisboa / me voy de viaje un mes: «vou para Lisboa»."
+        ],
+        "table": {
+          "headers": [
+            "Preposição",
+            "Uso típico",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "a (+ o/a = ao/à)",
+              "Ida curta, rotina, regresso rápido",
+              "Vou à padaria. Vou ao médico."
+            ],
+            [
+              "para",
+              "Estadia longa, mudança, finalidade",
+              "Vou viver para o Porto. Isto é para ti."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Vou a casa buscar as chaves, mas amanhã parto para França.",
+            "es": "Voy a casa a buscar las llaves, pero mañana salgo para Francia."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Por ou para?",
+      "slug": "por-para",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Causa, meio e trajeto vs finalidade e destino",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Obrigado ___ toda a ajuda que me deste ontem com as malas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "de",
+                    "com"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Siempre se agradece con «por» (+ artigo: pela, pelo): «obrigado por»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Estou a estudar português ___ trabalhar em Lisboa no próximo ano.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "a",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Para + infinitivo» expresa finalidad u objetivo."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Passei ___ tua rua esta manhã, mas não tive tempo de tocar à campainha.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para a",
+                    "pela",
+                    "na",
+                    "à"
+                  ]
+                }
+              ],
+              "answers": [
+                "pela"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Tránsito o paso por un lugar: «passar por + a = passar pela»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Comprei estes sapatos ___ quarenta euros nos saldos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "em",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El precio o intercambio se expresa con «por»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Este relatório tem de ficar pronto ___ sexta-feira sem falta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "em",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Plazo límite en el futuro: «para sexta-feira»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Enviei-te os documentos ___ correio eletrónico há duas horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "em",
+                    "com"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Medio de comunicación o envío: «por correio eletrónico / por telefone»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "O avião para o Funchal foi cancelado ___ causa do nevoeiro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "de",
+                    "com"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Locución causal fija: «por causa de»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "___ mim, podemos jantar às oito e meia; não tenho pressa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Por",
+                    "Para",
+                    "Em",
+                    "De"
+                  ]
+                }
+              ],
+              "answers": [
+                "Por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Por mim» significa «por mi parte / si es por mí»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "___ mim, este exercício é muito fácil, mas outros alunos têm dúvidas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Por",
+                    "Para",
+                    "De",
+                    "Em"
+                  ]
+                }
+              ],
+              "answers": [
+                "Para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Para mim» expresa opinión personal («en mi opinión»)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A ponte nova foi construída ___ engenheiros portugueses.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "de",
+                    "com"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El agente de la voz pasiva siempre lleva «por»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Guardei metade do bolo ___ os meus pais provarem amanhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "de",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Destinatario y finalidad con infinitivo personal: «para os meus pais provarem»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Costumo dar um passeio ___ parque depois do almoço.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para o",
+                    "pelo",
+                    "ao",
+                    "do"
+                  ]
+                }
+              ],
+              "answers": [
+                "pelo"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Movimiento sin dirección fija dentro de un espacio: «pelo parque» (por + o)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Falta pouco ___ o espetáculo começar; vamos sentar-nos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "a",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Faltar (tempo) para» indica lo que queda hasta un momento."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Troquei a camisola azul ___ uma verde porque era grande demais.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "com",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Trocar X por Y» (cambiar una cosa por otra) lleva «por»."
+            }
+          ]
+        },
+        {
+          "title": "Sheet 2: Expressões e contrastes subtis",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "___ favor, pode dizer-me onde fica a estação de comboios?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Para",
+                    "Por",
+                    "De",
+                    "Com"
+                  ]
+                }
+              ],
+              "answers": [
+                "Por"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Fórmula fija: «por favor»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Fizemos todo o possível ___ resolver o problema antes da reunião.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "em",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Para + infinitivo» expresa el propósito de la acción."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "O comboio foi atrasado ___ causa de uma avaria na linha.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "em",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«Por causa de» indica el motivo o causa."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Esta carta é urgente; tens de a mandar ___ avião.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "em",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Medio de transporte de envío: «por avião / por correio»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "A água é essencial ___ a vida na Terra.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "em",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Essencial para» indica utilidad o necesidad."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Ele trabalhou ___ mim na sexta-feira porque eu estava com febre.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "com",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Trabalhar por alguém» = trabajar en lugar de esa persona (sustitución)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Ela trabalha ___ uma empresa multinacional em Braga.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "de",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Trabalhar para uma empresa» indica el empleador o destinatario del trabajo."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Fui ao banco ___ levantar dinheiro, mas o multibanco estava avariado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "em",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Finalidad del desplazamiento: «para levantar dinheiro»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Ando a procurar as chaves ___ toda a casa desde as oito horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "por",
+                    "em",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Extensión indeterminada en el espacio: «por toda a casa»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ um lado quero ir de férias, mas por outro prefiro poupar dinheiro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Para",
+                    "Por",
+                    "De",
+                    "Em"
+                  ]
+                }
+              ],
+              "answers": [
+                "Por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Conector discursivo fijo: «por um lado..., por outro...»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Falta uma semana ___ as aulas começarem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "de",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Tiempo restante hasta un evento: «para as aulas começarem»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O filme foi premiado ___ melhor realização no festival.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para a",
+                    "pela",
+                    "na",
+                    "à"
+                  ]
+                }
+              ],
+              "answers": [
+                "pela"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Causa o motivo de un premio: «premiado por + a = pela»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Olhei ___ a janela e vi que já estava a chover.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "para",
+                    "pela",
+                    "na",
+                    "à"
+                  ]
+                }
+              ],
+              "answers": [
+                "pela"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Olhar pela janela» = mirar a través de la ventana (por + a = pela)."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Não te esqueças de ligar o alarme ___ as seis da manhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "para",
+                    "em",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Hora programada para un objetivo: «para as seis da manhã»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "«Por» indica causa, medio, trayecto, precio o sustitución; «para» indica finalidad, destinatario, dirección u opinión.",
+        "points": [
+          "Agradecimiento y causa: siempre «por» («Obrigado pela ajuda», «por causa da chuva»).",
+          "Finalidad con infinitivo y plazo futuro: «para» («Estudo para aprender», «para sexta-feira»)."
+        ],
+        "table": {
+          "headers": [
+            "Preposição",
+            "Valores principais",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "por (pelo/pela)",
+              "Causa, meio, preço, trajeto, agente",
+              "Passei pela rua. Paguei por cartão."
+            ],
+            [
+              "para",
+              "Finalidade, destinatário, prazo, opinião",
+              "Para mim está ótimo. É para amanhã."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Obrigado por tudo; guardei isto para ti.",
+            "es": "Gracias por todo; guardé esto para ti."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Em, a ou para (lugar vs destino)",
+      "slug": "em-a-para",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Estar em vs ir a / para",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Agora estou ___ casa a estudar para o exame de amanhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "a",
+                    "para",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "em"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Ubicación estática (sin movimiento): «estar em casa» (en PT-PT no se usa «ir em»)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Hoje à noite vamos ___ restaurante novo que abriu na avenida.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "ao",
+                    "do",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Error típico del español/PT-BR: en PT-PT con «ir» se usa «ao» («ir ao restaurante»), no «no»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Os meus avós vivem ___ Coimbra desde 1985.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "em",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "em"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Residencia fija (estar/viver): «viver em Coimbra»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Na próxima semana vamos viajar ___ França durante um mês.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "para",
+                    "na",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Destino de viaje: «viajar para França» (o «para o Brasil»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O livro que procuras está ___ cima da estante da sala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "em",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "em"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Locución de lugar estático: «em cima de»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Chegámos ___ aeroporto duas horas antes do voo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "ao",
+                    "do",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el verbo «chegar» rige siempre «a»: «chegar ao aeroporto» (no *no aeroporto)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "A Marta foi ___ a Alemanha fazer um mestrado de dois anos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "para",
+                    "na",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Estancia larga en un país: «ir para a Alemanha»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "A reunião vai realizar-se ___ auditório principal da faculdade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ao",
+                    "no",
+                    "para o",
+                    "do"
+                  ]
+                }
+              ],
+              "answers": [
+                "no"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Lugar donde ocurre un evento: «no auditório» (em + o)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "De manhã levo sempre as crianças ___ escola antes de ir trabalhar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "na",
+                    "à",
+                    "da",
+                    "pela"
+                  ]
+                }
+              ],
+              "answers": [
+                "à"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Movimiento hacia un destino cotidiano: «levar à escola» (a + a = à)."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "O meu telemóvel ficou ___ bolso do casaco.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ao",
+                    "no",
+                    "para o",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "no"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Ubicación dentro de un lugar: «ficar no bolso» (em + o = no)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Depois do almoço vou ___ biblioteca devolver estes livros.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "na",
+                    "à",
+                    "da",
+                    "pela"
+                  ]
+                }
+              ],
+              "answers": [
+                "à"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Desplazamiento breve con «ir»: «ir à biblioteca»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Eles moram ___ um apartamento muito luminoso perto do rio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "num",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "num"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Morar em + um = morar num»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Às cinco horas temos de voltar ___ casa porque vem o técnico.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "a",
+                    "na",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "a"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Voltar a casa» (movimiento de regreso)."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "O quadro está pendurado ___ parede da sala de jantar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "à",
+                    "na",
+                    "para a",
+                    "da"
+                  ]
+                }
+              ],
+              "answers": [
+                "na"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Posición fija en una superficie: «na parede» (em + a)."
+            }
+          ]
+        },
+        {
+          "title": "Sheet 2: Meios de transporte e verbos de movimento",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Normalmente vou trabalhar ___ metro, mas hoje vim de carro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "de",
+                    "ao",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "de"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Medio de transporte general sin artículo: «ir de metro / de autocarro / de comboio»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Entrámos ___ comboio mesmo antes de as portas fecharem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ao",
+                    "no",
+                    "para o",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "no"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En portugués «entrar» rige «em» (no *a): «entrar no comboio / na sala»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Quando chegares ___ Porto, envia-me uma mensagem.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "ao",
+                    "do",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Chegar a + o Porto = chegar ao Porto»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Os alunos sentaram-se ___ cadeiras da primeira fila.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "às",
+                    "nas",
+                    "para as",
+                    "das"
+                  ]
+                }
+              ],
+              "answers": [
+                "nas"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Sentar-se em + as = sentar-se nas cadeiras»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O meu pai foi ___ médico fazer análises ao sangue.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "ao",
+                    "do",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Con «ir» en PT-PT se usa «ao médico», nunca *no médico."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Fomos ___ pé até ao miradouro porque ficava muito perto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "a",
+                    "de",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "a"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Expresión fija: «ir a pé» (y «andar a cavalo»)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Coloquei os documentos todos ___ pasta azul.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "à",
+                    "na",
+                    "para a",
+                    "da"
+                  ]
+                }
+              ],
+              "answers": [
+                "na"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Colocar / pôr em» indica el lugar donde queda el objeto: «na pasta»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "A família da Ana mudou-se ___ o Algarve no verão passado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "ao",
+                    "para",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Mudar-se para» indica cambio definitivo de residencia."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Estou sentado ___ sofá da sala a ler o jornal.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ao",
+                    "no",
+                    "para o",
+                    "do"
+                  ]
+                }
+              ],
+              "answers": [
+                "no"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Ubicación estática: «no sofá»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Amanhã vou ___ dentista às dez da manhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "no",
+                    "ao",
+                    "do",
+                    "pelo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Cita puntual en PT-PT: «ir ao dentista»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O gato saltou ___ a mesa e derrubou o copo de água.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "na",
+                    "para",
+                    "da",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "para"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Movimiento hacia un destino: «saltar para a mesa»."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Eles costumam jantar ___ um restaurante italiano perto do trabalho.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "para",
+                    "num",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "num"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Lugar donde ocurre la acción: «em + um = num»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Regressei ___ Portugal depois de passar três anos em Londres.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "a",
+                    "por",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "a"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Regressar a» (volver a un país o lugar): «regressar a Portugal»."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Deixei o carro estacionado ___ garagem do prédio.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "à",
+                    "na",
+                    "para a",
+                    "da"
+                  ]
+                }
+              ],
+              "answers": [
+                "na"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Deixar em + a = na garagem»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "En PT-PT se distingue con claridad la ubicación estática (em = no/na) del movimiento hacia un lugar (a = ao/à o para).",
+        "points": [
+          "¡Error muy frecuente! En PT-PT con «ir» y «chegar» se usa «a» (ir ao cinema, chegar ao aeroporto), NO *ir no cinema.",
+          "Con «estar», «morar», «ficar» (ubicación) y «entrar / sentar-se» se usa «em» (estou em casa, entrei no comboio)."
+        ],
+        "table": {
+          "headers": [
+            "Verbo",
+            "Preposição em PT-PT",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "estar, morar, entrar, sentar-se",
+              "em (no / na / num)",
+              "Estou no trabalho. Entrámos no metro."
+            ],
+            [
+              "ir, chegar, voltar, regressar",
+              "a (ao / à)",
+              "Chegámos à estação. Vou ao banco."
+            ],
+            [
+              "mudar-se, viajar (longo)",
+              "para",
+              "Mudou-se para Coimbra."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Cheguei ao escritório e deixei a mala na cadeira.",
+            "es": "Llegué a la oficina y dejé el bolso en la silla."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Contrações obrigatórias (no, na, do, da, ao, à, pelo)",
+      "slug": "contracoes",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Preposição + artigo definido",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O meu pai está ___ trabalho neste momento.",
+              "hints": [
+                "em + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "no"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués «em + o» se contrae obligatoriamente en «no» (nunca *em o)."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "As chaves do carro estão ___ mala da Rita.",
+              "hints": [
+                "em + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "na"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "En PT-PT el bolso se llama «mala» (en Brasil, bolsa). em + a = na."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "Este é o quarto ___ meus filhos.",
+              "hints": [
+                "de + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Hoje à tarde vamos ___ cinema com a Joana.",
+              "hints": [
+                "a + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ao"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Amanhã vou ___ praia se fizer bom tempo.",
+              "hints": [
+                "a + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "à"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "La contracción «a + a» lleva acento grave: «à» (crase)."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Caminhámos ___ centro histórico de Braga durante duas horas.",
+              "hints": [
+                "por + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pelo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«por + o» se contrae en «pelo» (por + a = pela)."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "A minha mãe acabou de chegar ___ farmácia.",
+              "hints": [
+                "de + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "da"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os turistas passaram ___ ruas estreitas de Alfama.",
+              "hints": [
+                "por + as"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pelas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Eu moro ___ apartamento muito luminoso em Setúbal.",
+              "hints": [
+                "em + um"
+              ],
+              "blanks": 1,
+              "answers": [
+                "num"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«em + um» se contrae habitualmente en «num» (em + uma = numa)."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Às sextas-feiras vamos sempre ___ compras depois do trabalho.",
+              "hints": [
+                "a + as"
+              ],
+              "blanks": 1,
+              "answers": [
+                "às"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«a + as» = «às» (con acento grave)."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O gato está a dormir ___ sofás da sala.",
+              "hints": [
+                "em + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "nos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "O preço ___ maçãs subiu esta semana.",
+              "hints": [
+                "de + as"
+              ],
+              "blanks": 1,
+              "answers": [
+                "das"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        },
+        {
+          "title": "Sheet 2: Por, em e de com artigos e demonstrativos",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Obrigado ___ ajuda que me deste ontem à tarde.",
+              "hints": [
+                "por + a"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pela"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«por + a» se contrae obligatoriamente en «pela»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Caminhámos ___ centro histórico durante toda a manhã.",
+              "hints": [
+                "por + o"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pelo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«por + o» = «pelo»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "___ restaurante já não servem jantares depois das onze.",
+              "hints": [
+                "em + aquele"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Naquele"
+              ],
+              "alternatives": [
+                [
+                  "naquele"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«em + aquele» = «naquele»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Gostei muito ___ fotografia que tiraste na serra.",
+              "hints": [
+                "de + aquela"
+              ],
+              "blanks": 1,
+              "answers": [
+                "daquela"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«de + aquela» = «daquela»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Fomos dar uma volta ___ ruas antigas de Alfama.",
+              "hints": [
+                "por + as"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pelas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«por + as» = «pelas»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Os cães correram ___ campos atrás da bola.",
+              "hints": [
+                "por + os"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pelos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«por + os» = «pelos»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Moro ___ prédio branco mesmo em frente ao jardim.",
+              "hints": [
+                "em + este"
+              ],
+              "blanks": 1,
+              "answers": [
+                "neste"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«em + este» = «neste»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Preciso ___ folha de papel para apontar o número.",
+              "hints": [
+                "de + uma"
+              ],
+              "blanks": 1,
+              "answers": [
+                "duma"
+              ],
+              "alternatives": [
+                [
+                  "de uma"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«de + uma» puede contraerse en «duma» (o mantenerse «de uma»)."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Não te esqueças ___ chaves que estão em cima do móvel.",
+              "hints": [
+                "de + essas"
+              ],
+              "blanks": 1,
+              "answers": [
+                "dessas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«de + essas» = «dessas»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "___ momento prefiro não falar sobre esse assunto.",
+              "hints": [
+                "em + este"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Neste"
+              ],
+              "alternatives": [
+                [
+                  "neste"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Chegámos ___ cidade mesmo antes do pôr do sol.",
+              "hints": [
+                "a + aquela"
+              ],
+              "blanks": 1,
+              "answers": [
+                "àquela"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«a + aquela» contrae con acento grave: «àquela»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Ele trabalha ___ escritório moderno junto à estação.",
+              "hints": [
+                "em + um"
+              ],
+              "blanks": 1,
+              "answers": [
+                "num"
+              ],
+              "alternatives": [
+                [
+                  "em um"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Ficámos ___ casa pequena mas muito acolhedora.",
+              "hints": [
+                "em + uma"
+              ],
+              "blanks": 1,
+              "answers": [
+                "numa"
+              ],
+              "alternatives": [
+                [
+                  "em uma"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "A cor ___ paredes dá muita luz à sala.",
+              "hints": [
+                "de + estas"
+              ],
+              "blanks": 1,
+              "answers": [
+                "destas"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Las preposiciones «de, em, a, por» se contraen obligatoriamente con artículos definidos y demostrativos (y opcionalmente con indefinidos).",
+        "points": [
+          "de + o/a = do/da; em + o/a = no/na; a + o/a = ao/à; por + o/a = pelo/pela.",
+          "Con demostrativos: em + este = neste; de + aquele = daquele; a + aquela = àquela."
+        ],
+        "table": {
+          "headers": [
+            "Prep.",
+            "o / a",
+            "um / uma",
+            "este / aquele"
+          ],
+          "rows": [
+            [
+              "de",
+              "do / da",
+              "dum / duma (opc.)",
+              "deste / daquele"
+            ],
+            [
+              "em",
+              "no / na",
+              "num / numa",
+              "neste / naquele"
+            ],
+            [
+              "a",
+              "ao / à",
+              "—",
+              "a este / àquele"
+            ],
+            [
+              "por",
+              "pelo / pela",
+              "—",
+              "—"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Ficámos num hotel perto da praia.",
+            "es": "Nos quedamos en un hotel cerca de la playa."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Preposições de lugar (em cima de, debaixo de, ao lado de)",
+      "slug": "lugar-prep",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Localização no espaço",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O computador portátil está ___ da secretária, mesmo junto ao candeeiro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em cima",
+                    "debaixo",
+                    "atrás",
+                    "longe"
+                  ]
+                }
+              ],
+              "answers": [
+                "em cima"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Em cima de» significa «encima de» (en portugués nunca *em cima a)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "O gato escondeu-se ___ da cama porque teve medo do trovão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em cima",
+                    "debaixo",
+                    "ao lado",
+                    "à frente"
+                  ]
+                }
+              ],
+              "answers": [
+                "debaixo"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Debaixo de» significa «debajo de»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "A farmácia fica mesmo ___ do banco, na mesma calçada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ao lado",
+                    "dentro",
+                    "debaixo",
+                    "longe"
+                  ]
+                }
+              ],
+              "answers": [
+                "ao lado"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Ao lado de» = al lado de."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Estacionámos o carro ___ da entrada principal do museu.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dentro",
+                    "em frente",
+                    "debaixo",
+                    "entre"
+                  ]
+                }
+              ],
+              "answers": [
+                "em frente"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Em frente de» (o «em frente a») significa «delante de / enfrente de»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O jardim fica ___ da casa, onde ninguém o vê da rua.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "atrás",
+                    "em frente",
+                    "em cima",
+                    "dentro"
+                  ]
+                }
+              ],
+              "answers": [
+                "atrás"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Atrás de» significa «detrás de»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O meu escritório fica ___ da estação de metro; vou a pé em três minutos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "longe",
+                    "perto",
+                    "debaixo",
+                    "atrás"
+                  ]
+                }
+              ],
+              "answers": [
+                "perto"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Perto de» = cerca de (lo contrario es «longe de»)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Os talheres estão guardados ___ da gaveta da cozinha.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "fora",
+                    "dentro",
+                    "longe",
+                    "em cima"
+                  ]
+                }
+              ],
+              "answers": [
+                "dentro"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Dentro de» = dentro de."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O hotel fica ___ do centro; temos de apanhar um táxi para lá chegar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "perto",
+                    "ao lado",
+                    "longe",
+                    "em frente"
+                  ]
+                }
+              ],
+              "answers": [
+                "longe"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Longe de» = lejos de."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Sentei-me ___ o João e a Maria durante o jantar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em cima de",
+                    "entre",
+                    "debaixo de",
+                    "dentro de"
+                  ]
+                }
+              ],
+              "answers": [
+                "entre"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Entre» no lleva «de»: «entre o João e a Maria»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Não deixes os sapatos ___ da porta; põe-nos na sapateira.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "atrás",
+                    "entre",
+                    "em cima",
+                    "longe"
+                  ]
+                }
+              ],
+              "answers": [
+                "atrás"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Atrás da porta» = detrás de la puerta."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Está muito sol; vamos sentar-nos ___ daquela árvore grande.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em cima",
+                    "debaixo",
+                    "dentro",
+                    "longe"
+                  ]
+                }
+              ],
+              "answers": [
+                "debaixo"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Debaixo da árvore» = debajo del árbol."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Os cães não podem entrar; têm de ficar ___ do supermercado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dentro",
+                    "fora",
+                    "em cima",
+                    "debaixo"
+                  ]
+                }
+              ],
+              "answers": [
+                "fora"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Fora de» = fuera de."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O avião voava ___ das nuvens e não se via o mar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "debaixo",
+                    "acima",
+                    "dentro",
+                    "atrás"
+                  ]
+                }
+              ],
+              "answers": [
+                "acima"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Acima de» = por encima de (sin contacto, a diferencia de «em cima de»)."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "A paragem de autocarro fica ___ da escola, do outro lado da rua.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dentro",
+                    "em cima",
+                    "em frente",
+                    "debaixo"
+                  ]
+                }
+              ],
+              "answers": [
+                "em frente"
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "«Em frente da escola» = enfrente de la escuela."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Locuciones de lugar en portugués: casi todas llevan «de» al final (em cima de, debaixo de, ao lado de, perto de, longe de), excepto «entre».",
+        "points": [
+          "Fíjate en «em cima de» (encima de) y «debaixo de» (debajo de), nunca *em cima a.",
+          "«Entre» no lleva «de»: «entre a mesa e a cadeira»."
+        ],
+        "table": {
+          "headers": [
+            "Locução",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "em cima de / debaixo de",
+              "encima de / debajo de"
+            ],
+            [
+              "ao lado de / em frente de",
+              "al lado de / enfrente de"
+            ],
+            [
+              "dentro de / fora de / atrás de",
+              "dentro de / fuera de / detrás de"
+            ],
+            [
+              "perto de / longe de / entre",
+              "cerca de / lejos de / entre"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O gato está debaixo da cama e o livro em cima da mesa.",
+            "es": "El gato está debajo de la cama y el libro encima de la mesa."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Há, desde, faz, a + tempo",
+      "slug": "ha-desde",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Expressar duração e tempo decorrido",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Moro em Lisboa ___ cinco anos, desde que vim estudar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "a",
+                    "desde",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "há"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Duración hasta el presente con «há» (del verbo haver, siempre con tilde): «há cinco anos»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Não vejo o meu primo ___ o Natal passado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "desde",
+                    "faz",
+                    "para"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Desde» introduce un punto concreto en el pasado («o Natal passado», «2020», «ontem»)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "O comboio vai partir ___ vinte minutos; ainda temos tempo de tomar café.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "daqui a",
+                    "desde",
+                    "faz"
+                  ]
+                }
+              ],
+              "answers": [
+                "daqui a"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Tiempo futuro desde ahora: «daqui a + duração» (nunca *há)."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Eles chegaram de férias ___ dois dias e ainda estão cansados.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "há",
+                    "desde",
+                    "para"
+                  ]
+                }
+              ],
+              "answers": [
+                "há"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Tiempo transcurrido desde una acción pasada («hace dos días»): «há dois dias»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Estou à tua espera ___ as três horas da tarde!",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "faz",
+                    "desde",
+                    "daqui a"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Con una hora de inicio concreta («as três horas») se usa «desde»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "___ quanto tempo trabalhas nesta empresa?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Desde",
+                    "Há",
+                    "A",
+                    "Em"
+                  ]
+                }
+              ],
+              "answers": [
+                "Há"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Para preguntar «¿desde hace cuánto tiempo?»: «Há quanto tempo...?»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "O exame final é ___ duas semanas, por isso já comecei a estudar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "desde",
+                    "daqui a",
+                    "faz"
+                  ]
+                }
+              ],
+              "answers": [
+                "daqui a"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Evento futuro respecto al presente: «daqui a duas semanas»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Já não falo com a Sofia ___ muito tempo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "a",
+                    "desde",
+                    "daqui a"
+                  ]
+                }
+              ],
+              "answers": [
+                "há"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Cantidad de tiempo indeterminada: «há muito tempo»."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "A loja está aberta ___ segunda-feira até sábado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "faz",
+                    "desde",
+                    "daqui a"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Inicio de un intervalo: «desde segunda-feira até sábado»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Começou a chover ___ meia hora e não parece que vá parar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "há",
+                    "desde",
+                    "para"
+                  ]
+                }
+              ],
+              "answers": [
+                "há"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Há meia hora» = hace media hora (cuidado de no confundirlo con la preposición «a»)."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "A reunião começa ___ dez minutos; vamos para a sala.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "daqui a",
+                    "desde",
+                    "faz"
+                  ]
+                }
+              ],
+              "answers": [
+                "daqui a"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Daqui a dez minutos» = dentro de diez minutos."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Conheço o Pedro ___ os tempos da universidade.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "faz",
+                    "desde",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Época o momento de inicio: «desde os tempos da universidade»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O restaurante fechou ___ dois meses para obras.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "a",
+                    "há",
+                    "desde",
+                    "daqui a"
+                  ]
+                }
+              ],
+              "answers": [
+                "há"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Há dois meses» = hace dos meses."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "De hoje ___ três dias vamos de férias para o Algarve.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "a",
+                    "desde",
+                    "faz"
+                  ]
+                }
+              ],
+              "answers": [
+                "a"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En la estructura «de + momento + a + duração» se usa la preposición «a»: «de hoje a três dias»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Para expresar tiempo transcurrido se usa «há + duração» (hace), «desde + ponto inicial» (desde) y «daqui a + duração» (dentro de).",
+        "points": [
+          "«Há» (del verbo haver, con tilde) indica duración hasta hoy o tiempo pasado («Moro aqui há cinco anos», «Chegou há dois dias»).",
+          "Para el futuro nunca uses *há; usa «daqui a» («O comboio parte daqui a dez minutos»)."
+        ],
+        "table": {
+          "headers": [
+            "Expressão",
+            "Uso",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "há + duração",
+              "Duração / passado (hace)",
+              "Vivo aqui há três anos."
+            ],
+            [
+              "desde + data/momento",
+              "Ponto de partida",
+              "Não o vejo desde 2022."
+            ],
+            [
+              "daqui a + duração",
+              "Futuro (dentro de)",
+              "Volto daqui a uma hora."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Moro em Lisboa há dois anos e volto a férias daqui a um mês.",
+            "es": "Vivo en Lisboa desde hace dos años y vuelvo de vacaciones dentro de un mes."
+          }
+        ]
+      }
+    },
+    {
+      "title": "De, desde ou em?",
+      "slug": "de-desde-em",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Origem, ponto de partida e localização",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Esta camisola é ___ lã portuguesa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "de",
+                    "desde",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "de"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Material de fabricación: «de lã»."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Moro em Coimbra ___ 2018.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "de",
+                    "desde",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Punto de inicio en el tiempo: «desde 2018»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "As chaves estão ___ cima da mesa da entrada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "de",
+                    "em",
+                    "desde",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "em"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "O comboio vem ___ Faro e vai até Lisboa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "de",
+                    "desde",
+                    "para"
+                  ]
+                }
+              ],
+              "answers": [
+                "de"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Origen del trayecto: «vir de Faro»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O meu pai nasceu ___ 1965.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "de",
+                    "em",
+                    "desde",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "em"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Con años concretos se usa «em»: «em 1965»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "A loja está aberta ___ as nove da manhã.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "desde",
+                    "de",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Este sumo é ___ laranja natural do Algarve.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "de",
+                    "desde",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "de"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Deixei o meu casaco ___ casa da minha tia.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "de",
+                    "em",
+                    "desde",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "em"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Não como chocolate ___ o mês passado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "de",
+                    "em",
+                    "desde",
+                    "para"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "A mesa da cozinha é feita ___ madeira de pinho.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "de",
+                    "desde",
+                    "com"
+                  ]
+                }
+              ],
+              "answers": [
+                "de"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "___ verão costumamos ir para a praia todos os fins de semana.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "De",
+                    "No",
+                    "Desde",
+                    "Ao"
+                  ]
+                }
+              ],
+              "answers": [
+                "No"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Estaciones del año: «no verão / na primavera / no outono / no inverno» (em + o = no)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Trabalho neste escritório ___ segunda-feira até sexta.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "de",
+                    "desde",
+                    "para"
+                  ]
+                }
+              ],
+              "answers": [
+                "de"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Intervalo «de X até Y»: «de segunda-feira até sexta»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Estive ___ Lisboa durante três dias no mês de abril.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "de",
+                    "em",
+                    "desde",
+                    "a"
+                  ]
+                }
+              ],
+              "answers": [
+                "em"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Gosto muito ___ viajar de autocarro pelo interior.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "de",
+                    "desde",
+                    "por"
+                  ]
+                }
+              ],
+              "answers": [
+                "de"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "El verbo «gostar» rige siempre «de»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Contraste entre «de» (origen, material, intervalo inicial), «desde» (punto de partida temporal) y «em» (ubicación, años, estaciones).",
+        "points": [
+          "Años y estaciones: «em 1995», «no verão» (em + o).",
+          "Materiales y origen: «feito de madeira», «vir de Faro»."
+        ],
+        "table": {
+          "headers": [
+            "Preposição",
+            "Uso",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "de",
+              "Material, origem, posse",
+              "Mesa de madeira. Venho do Porto."
+            ],
+            [
+              "desde",
+              "Início no tempo",
+              "Aberto desde as nove."
+            ],
+            [
+              "em (no/na)",
+              "Lugar, ano, estação",
+              "Nasci em 1990. Estou em casa."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Trabalho aqui desde 2020 e nasci em Coimbra.",
+            "es": "Trabajo aquí desde 2020 y nací en Coímbra."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Preposições de tempo (a, em, de, desde, durante, até)",
+      "slug": "tempo-prep",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: Expressões temporais com preposições",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O filme começa ___ oito e meia da noite.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nas",
+                    "às",
+                    "das",
+                    "pelas"
+                  ]
+                }
+              ],
+              "answers": [
+                "às"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Hora exacta: «às + hora» (a + as = às)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "___ manhã bebo sempre um café com leite antes de sair.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Em",
+                    "De",
+                    "Desde",
+                    "Até"
+                  ]
+                }
+              ],
+              "answers": [
+                "De"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Momento del día habitual: «de manhã / à tarde / à noite»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Vou estudar português ___ dois anos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "durante",
+                    "desde",
+                    "até"
+                  ]
+                }
+              ],
+              "answers": [
+                "durante"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Duración delimitada: «durante dois anos»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "A biblioteca está aberta ___ as sete horas da tarde.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "desde",
+                    "até",
+                    "em",
+                    "durante"
+                  ]
+                }
+              ],
+              "answers": [
+                "até"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Límite temporal: «até às / até as sete horas»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O meu aniversário é ___ outubro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "de",
+                    "em",
+                    "a",
+                    "desde"
+                  ]
+                }
+              ],
+              "answers": [
+                "em"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Meses del año: «em outubro»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "___ sábados costumo fazer compras no mercado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Em os",
+                    "Aos",
+                    "Nos",
+                    "Des"
+                  ]
+                }
+              ],
+              "answers": [
+                "Aos"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Hábito los sábados/domingos: «aos sábados» (o «nos sábados» en otros contextos, pero en PT-PT «aos sábados / às segundas-feiras»)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Não vejo a Ana ___ o verão passado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "durante",
+                    "desde",
+                    "até",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "desde"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "A reunião vai realizar-se ___ sexta-feira.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "em",
+                    "na",
+                    "à",
+                    "da"
+                  ]
+                }
+              ],
+              "answers": [
+                "na"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Día concreto con artículo: «na sexta-feira» (em + a)."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Choveu muito ___ toda a madrugada.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "desde",
+                    "durante",
+                    "até",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "durante"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "___ noite a cidade fica muito iluminada e calma.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "De",
+                    "À",
+                    "Em",
+                    "Desde"
+                  ]
+                }
+              ],
+              "answers": [
+                "À"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«À noite» (a + a = à) = por la noche."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Fico no escritório ___ terminar este relatório.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "desde",
+                    "até",
+                    "durante",
+                    "em"
+                  ]
+                }
+              ],
+              "answers": [
+                "até"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "___ inverno os dias são mais curtos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Em",
+                    "No",
+                    "Do",
+                    "Ao"
+                  ]
+                }
+              ],
+              "answers": [
+                "No"
+              ],
+              "level": "A2",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O comboio chega ___ dez horas em ponto.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "nas",
+                    "às",
+                    "pelas",
+                    "das"
+                  ]
+                }
+              ],
+              "answers": [
+                "às"
+              ],
+              "level": "A2",
+              "variant": "pt"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Estudámos muito ___ a semana antes dos exames.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "desde",
+                    "durante",
+                    "até",
+                    "de"
+                  ]
+                }
+              ],
+              "answers": [
+                "durante"
+              ],
+              "level": "A2",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Preposiciones frecuentes con horas, partes del día, días de la semana y meses.",
+        "points": [
+          "Horas exactas: «às oito horas» (a + as). Partes del día: «de manhã», «à tarde», «à noite».",
+          "Días puntuales: «na sexta-feira» (em + a). Hábitos: «aos sábados» (a + os). Meses: «em outubro»."
+        ],
+        "table": {
+          "headers": [
+            "Referência",
+            "Preposição",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "Horas",
+              "às / à",
+              "às dez horas / à uma hora"
+            ],
+            [
+              "Partes do dia",
+              "de / à",
+              "de manhã / à tarde / à noite"
+            ],
+            [
+              "Dias",
+              "na (pontual) / aos (hábito)",
+              "na segunda-feira / aos domingos"
+            ],
+            [
+              "Duração / Limite",
+              "durante / até",
+              "durante duas horas / até sexta"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "O filme começa às nove da noite.",
+            "es": "La película empieza a las nueve de la noche."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Com, sem, contra, sobre, entre",
+      "slug": "com-sem",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Preposições essenciais",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Queres tomar café ___ açúcar ou sem açúcar?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "com",
+                    "sobre",
+                    "contra",
+                    "entre"
+                  ]
+                }
+              ],
+              "answers": [
+                "com"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Com» termina en -m (nunca *con)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Saí de casa ___ o guarda-chuva e molhei-me todo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "com",
+                    "sem",
+                    "sobre",
+                    "entre"
+                  ]
+                }
+              ],
+              "answers": [
+                "sem"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Sem» significa «sin» (con -m final)."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Sentei-me ___ a minha mãe e o meu irmão.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sobre",
+                    "entre",
+                    "contra",
+                    "sem"
+                  ]
+                }
+              ],
+              "answers": [
+                "entre"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "O Benfica joga ___ o Porto no próximo domingo.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "com",
+                    "contra",
+                    "entre",
+                    "sem"
+                  ]
+                }
+              ],
+              "answers": [
+                "contra"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Estivemos a conversar ___ a viagem que vamos fazer.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "contra",
+                    "sobre",
+                    "entre",
+                    "sem"
+                  ]
+                }
+              ],
+              "answers": [
+                "sobre"
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Sobre» = acerca de / sobre."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Não consigo abrir a porta ___ a chave certa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "com",
+                    "sem",
+                    "sobre",
+                    "contra"
+                  ]
+                }
+              ],
+              "answers": [
+                "sem"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Gosto de comer pão ___ manteiga e queijo ao lanche.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sem",
+                    "com",
+                    "contra",
+                    "entre"
+                  ]
+                }
+              ],
+              "answers": [
+                "com"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Há uma pequena diferença ___ estas duas palavras.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sobre",
+                    "entre",
+                    "contra",
+                    "sem"
+                  ]
+                }
+              ],
+              "answers": [
+                "entre"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "Escreveu um artigo muito interessante ___ a história de Lisboa.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "contra",
+                    "sobre",
+                    "entre",
+                    "sem"
+                  ]
+                }
+              ],
+              "answers": [
+                "sobre"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Bateu com o ombro ___ a parede ao entrar no corredor.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sobre",
+                    "contra",
+                    "entre",
+                    "com"
+                  ]
+                }
+              ],
+              "answers": [
+                "contra"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Posso ir ___ vocês ao cinema esta noite?",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "sem",
+                    "com",
+                    "contra",
+                    "sobre"
+                  ]
+                }
+              ],
+              "answers": [
+                "com"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Ele saiu ___ dizer adeus a ninguém.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "com",
+                    "sem",
+                    "sobre",
+                    "contra"
+                  ]
+                }
+              ],
+              "answers": [
+                "sem"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O documento está ___ a secretária, ao lado do candeeiro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "contra",
+                    "sobre",
+                    "entre",
+                    "sem"
+                  ]
+                }
+              ],
+              "answers": [
+                "sobre"
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "___ Lisboa e o Porto há cerca de trezentos quilómetros.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "Sobre",
+                    "Entre",
+                    "Contra",
+                    "Sem"
+                  ]
+                }
+              ],
+              "answers": [
+                "Entre"
+              ],
+              "level": "A1",
+              "variant": "both"
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Preposiciones esenciales: «com» (con), «sem» (sin), «contra» (contra), «sobre» (sobre/acerca de), «entre» (entre).",
+        "points": [
+          "¡Ortografía! En portugués «com» y «sem» terminan siempre en -m (nunca *con ni *sin).",
+          "Con «mim, ti, nós» se contrae «com»: comigo, contigo, connosco."
+        ],
+        "table": {
+          "headers": [
+            "Preposição",
+            "Significado",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "com / sem",
+              "con / sin",
+              "Café com leite, sem açúcar."
+            ],
+            [
+              "sobre",
+              "encima / acerca de",
+              "Um livro sobre Lisboa."
+            ],
+            [
+              "contra / entre",
+              "contra / entre",
+              "Contra a parede. Entre nós."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Saí sem o casaco porque não estava frio.",
+            "es": "Salí sin el abrigo porque no hacía frío."
+          }
+        ]
+      }
+    }
+  ]
+}

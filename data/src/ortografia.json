@@ -1,0 +1,1991 @@
+{
+  "category": "Spelling, Accents and Pronunciation",
+  "slug": "ortografia",
+  "topics": [
+    {
+      "title": "Acentos gráficos (agudo, circunflexo, grave, til)",
+      "slug": "acentos",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Colocar o acento correto",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Todas as manhãs bebo um ___ bem quente antes de sair.",
+              "hints": [
+                "cafe (agudo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "café"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Vocal abierta tónica al final de palabra oxítona: acento agudo «café»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "O meu ___ materno vive numa aldeia perto de Viseu.",
+              "hints": [
+                "avo (masculino, circunflexo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "avô"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Avô» (abuelo) lleva acento circunflejo (o cerrada); «avó» (abuela) lleva acento agudo (o abierta)."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A minha ___ faz um bolo de laranja delicioso aos domingos.",
+              "hints": [
+                "avo (feminino, agudo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "avó"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Avó» (abuela) se pronuncia con o abierta y lleva acento agudo."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Amanhã vou ___ praia com os meus amigos.",
+              "hints": [
+                "a + a (grave)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "à"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El acento grave (`) solo se usa en la contracción de la preposición «a» con el artículo «a» o demostrativos («à», «às», «àquele»)."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "A ___ portuguesa é conhecida em todo o mundo pelo fado.",
+              "hints": [
+                "musica (esdrúxula)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "música"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Todas las palabras esdrújulas (proparoxítonas) llevan acento en portugués: «música»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "O comboio chegou à ___ exatamente às nove horas.",
+              "hints": [
+                "estacao (til)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "estação"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "La tilde nasal (~, «til») marca la nasalización de la vocal: «estação»."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Ele fala ___ muito bem porque estudou em Paris.",
+              "hints": [
+                "frances (circunflexo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "francês"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Vocal cerrada tónica en oxítona terminada en -e + s: «francês» (igual que «português», «inglês»)."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Estou a ler uma ___ muito interessante sobre a história de Lisboa.",
+              "hints": [
+                "pagina (esdrúxula)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "página"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Esdrújula: «página»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "___ estás? Há quanto tempo não nos víamos!",
+              "hints": [
+                "voce (circunflexo)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Você"
+              ],
+              "alternatives": [
+                [
+                  "você"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Você» lleva acento circunflejo en la e cerrada final."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A ___ está em cima da mesa da cozinha.",
+              "hints": [
+                "maca (til e cedilha)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "maçã"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Maçã» (manzana) lleva cedilla (ç) y til (~) sobre la a final."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O ___ é o terceiro dia da semana útil? Não, é o segundo.",
+              "hints": [
+                "sabado (esdrúxula)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "sábado"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Sábado» es esdrújula y lleva acento agudo en la primera a."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Os meus pais ___ uma casa pequena junto ao mar.",
+              "hints": [
+                "ter (3.ª p. plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "têm"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Eles têm» lleva acento circunflejo para distinguirse del singular «ele tem»."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Não gosto de viajar de ___ quando há muita turbulência.",
+              "hints": [
+                "aviao (til)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "avião"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Diptongo nasal: «avião»."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "O ___ de Lisboa é muito rápido e liga toda a cidade.",
+              "hints": [
+                "metro (circunflexo em PT-BR / sem acento em PT-PT? -> táxi / autocarro)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "táxi"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Palabra grave terminada en -i: «táxi» lleva acento agudo."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El portugués usa cuatro signos diacríticos: acento agudo (´, vocal abierta), circunflejo (^, vocal cerrada), grave (`, contracción a + a) y til (~, nasalización).",
+        "points": [
+          "Todas las palabras esdrújulas (proparoxítonas) llevan tilde (música, página, sábado).",
+          "El acento distingue significados importantes: avô (abuelo) vs avó (abuela); tem (singular) vs têm (plural)."
+        ],
+        "table": {
+          "headers": [
+            "Sinal",
+            "Função",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "Agudo (´)",
+              "Vogal tónica aberta",
+              "café, avó, música, página"
+            ],
+            [
+              "Circunflexo (^)",
+              "Vogal tónica fechada",
+              "avô, você, português, têm"
+            ],
+            [
+              "Grave (`)",
+              "Contração a + artigo/dem.",
+              "à praia, às vezes, àquele"
+            ],
+            [
+              "Til (~)",
+              "Vogal nasal",
+              "maçã, estação, avião, pão"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "A minha avó e o meu avô moram à saída da estação.",
+            "es": "Mi abuela y mi abuelo viven a la salida de la estación."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Vogais nasais e til (ão, ães, ões, em)",
+      "slug": "nasais",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Escrita dos sons nasais",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "Os dois ___ do meu tio ladram sempre que toca a campainha.",
+              "hints": [
+                "cão (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "cães"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "El plural de «cão» es «cães»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Tenho muitas ___ para fazer esta semana no trabalho.",
+              "hints": [
+                "reunião (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "reuniões"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "La mayoría de palabras en «-ão» (y todas en «-ção/-são») hacen el plural en «-ões»: «reuniões»."
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "As ___ do João estão sempre muito frias no inverno.",
+              "hints": [
+                "mão (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "mãos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Mão» hace el plural añadiendo solo -s: «mãos»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Eles ___ para casa muito tarde depois do concerto.",
+              "hints": [
+                "ir (pretérito perfeito: eles)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "foram"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En pretérito perfecto y pasado, el sonido nasal átono final se escribe «-am» (no «-ão»): «foram»."
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "Amanhã eles ___ visitar os avós ao Alentejo.",
+              "hints": [
+                "ir (presente/futuro: eles)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "vão"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En presente («vão») y futuro («irão») tónicos finales, se escribe «-ão»."
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Não encontrei ___ no escritório quando cheguei às oito.",
+              "hints": [
+                "ninguem (nasal final)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "ninguém"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués la nasal final de «ninguém» / «alguém» / «também» se escribe con -m (nunca *-n)."
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "Comprei três ___ quentes na padaria para o pequeno-almoço.",
+              "hints": [
+                "pão (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pães"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt",
+              "note": "Plural irregular de «pão»: «pães»."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "Os ___ do jardim já estão muito altos.",
+              "hints": [
+                "limão (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "limões"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Plural de «limão»: «limões»."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Eu ___ gosto muito de pastéis de nata com canela.",
+              "hints": [
+                "tambem (nasal final)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "também"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Também» se escribe con -m final y acento agudo en la e."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "Os dois ___ decidiram abrir um restaurante juntos.",
+              "hints": [
+                "irmão (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "irmãos"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Plural de «irmão»: «irmãos»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "Quantas ___ tem este livro de gramática portuguesa?",
+              "hints": [
+                "lição (plural)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "lições"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Lição» → «lições»."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "___ está tudo ótimo por aqui; espero que contigo também.",
+              "hints": [
+                "sim / bem"
+              ],
+              "blanks": 1,
+              "answers": [
+                "Sim"
+              ],
+              "alternatives": [
+                [
+                  "sim"
+                ]
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "En portugués «sí» se escribe «sim» (con -m nasal final, nunca *si)."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "Os alunos ___ o exercício com muita atenção ontem.",
+              "hints": [
+                "fazer (perfeito: eles)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "fizeram"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Terminación átona de pasado: «-am» («fizeram»)."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Tenho de enviar estas duas cartas pelos ___.",
+              "hints": [
+                "correio (singular/plural -> sem til)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "correios"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Correios» no lleva til porque no es nasal."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El sonido nasal en portugués se representa con til (~) sobre a/o, o con m/n al final de sílaba.",
+        "points": [
+          "Al final de palabra se escribe siempre -m (nunca *-n): ninguém, também, sim, bom, bem.",
+          "¡Verbos en 3.ª persona plural! Pasado átono termina en -am (foram, fizeram); presente/futuro tónico termina en -ão (vão, irão)."
+        ],
+        "table": {
+          "headers": [
+            "Som / Posição",
+            "Escrita",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "Ditongos com til",
+              "ão / ães / ões / ãos",
+              "cão → cães, lição → lições, mão → mãos"
+            ],
+            [
+              "Final de palavra",
+              "-m (nunca -n)",
+              "ninguém, também, sim"
+            ],
+            [
+              "3.ª p. pl. (passado vs futuro)",
+              "-am (átono) vs -ão (tónico)",
+              "Eles foram ontem. / Eles vão amanhã."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Eles também compraram três pães.",
+            "es": "Ellos también compraron tres panes."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Homófonos (pode/pôde, por/pôr, e/é)",
+      "slug": "homofonos",
+      "level": "A2",
+      "sheets": [
+        {
+          "title": "Sheet 1: O acento que muda o significado",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "Ontem ele não ___ vir à reunião porque estava doente.",
+              "options": [
+                {
+                  "options": [
+                    "pode",
+                    "pôde",
+                    "póde",
+                    "pude"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "pôde"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Pôde» (con circunflejo) es el pretérito perfeito (pasado); «pode» (sin tilde) es el presente."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Agora já ___ entrar; a sala está livre.",
+              "options": [
+                {
+                  "options": [
+                    "pôde",
+                    "pode",
+                    "pude",
+                    "podia"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "pode"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "En presente de indicativo se escribe sin acento: «pode»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "Podes ___ os pratos em cima da mesa da cozinha, por favor?",
+              "options": [
+                {
+                  "options": [
+                    "por",
+                    "pôr",
+                    "pôs",
+                    "para"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "pôr"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El verbo «pôr» (poner) lleva acento circunflejo para distinguirse de la preposición «por»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Obrigado ___ me ajudares a carregar estas caixas.",
+              "options": [
+                {
+                  "options": [
+                    "pôr",
+                    "por",
+                    "pôs",
+                    "para"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "por"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "La preposición «por» se escribe siempre sin acento."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "Este livro ___ muito interessante; recomendo-to vivamente.",
+              "options": [
+                {
+                  "options": [
+                    "e",
+                    "é",
+                    "ê",
+                    "es"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "é"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "«É» (con acento agudo) es el verbo ser («es»); «e» (sin tilde) es la conjunción «y»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "Comprei pão, queijo ___ presunto na mercearia.",
+              "options": [
+                {
+                  "options": [
+                    "é",
+                    "e",
+                    "ê",
+                    "y"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "e"
+              ],
+              "level": "A2",
+              "variant": "pt",
+              "note": "Conjunción copulativa «y»: «e» (sin tilde)."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "O nosso país ___ uma costa atlântica lindíssima.",
+              "options": [
+                {
+                  "options": [
+                    "tem",
+                    "têm",
+                    "tenha",
+                    "tém"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "tem"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Singular («o nosso país») = «tem» sin tilde."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Todos os meus colegas ___ muita experiência nesta área.",
+              "options": [
+                {
+                  "options": [
+                    "tem",
+                    "têm",
+                    "têem",
+                    "temos"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "têm"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Plural («todos os meus colegas») = «têm» con acento circunflejo."
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "___ alguma dúvida sobre o funcionamento da máquina?",
+              "options": [
+                {
+                  "options": [
+                    "A",
+                    "Há",
+                    "À",
+                    "As"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "Há"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Há» (del verbo haver) significa «¿hay?»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "O exame vai começar daqui ___ cinco minutos.",
+              "options": [
+                {
+                  "options": [
+                    "há",
+                    "a",
+                    "à",
+                    "as"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "a"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "Preposición «a» para tiempo futuro: «daqui a cinco minutos»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Gosto muito de ___ música clássica enquanto trabalho.",
+              "options": [
+                {
+                  "options": [
+                    "ouvir",
+                    "houvir",
+                    "ovir",
+                    "uvir"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "ouvir"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "El verbo «ouvir» (oír) se escribe sin h."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O médico receitou-me um xarope para a ___ seca.",
+              "options": [
+                {
+                  "options": [
+                    "tossi",
+                    "tosse",
+                    "toce",
+                    "toussi"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "tosse"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Tosse» (tos) se escribe con doble s y -e final."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "A ___ de Lisboa é famosa pelos seus pastéis de nata.",
+              "options": [
+                {
+                  "options": [
+                    "cosinha",
+                    "cozinha",
+                    "cuzinha",
+                    "cosina"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "cozinha"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Cozinha» (cocina) se escribe con o, z y nh."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Ainda não sei se ___ ir ao jantar de sexta-feira.",
+              "options": [
+                {
+                  "options": [
+                    "pôde",
+                    "posso",
+                    "poço",
+                    "poso"
+                  ]
+                }
+              ],
+              "blanks": 1,
+              "answers": [
+                "posso"
+              ],
+              "level": "A2",
+              "variant": "both",
+              "note": "«Posso» (puedo, verbo poder) lleva ss; «poço» (pozo) lleva ç."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Palabras que se pronuncian igual o casi igual pero se distinguen por la tilde o por una consonante.",
+        "points": [
+          "pode (presente: puede) vs pôde (pasado: pudo); por (preposición) vs pôr (verbo poner).",
+          "e (conjunción «y») vs é (verbo ser «es»); tem (él tiene) vs têm (ellos tienen); há (hay/hace) vs a (preposición)."
+        ],
+        "table": {
+          "headers": [
+            "Sem acento",
+            "Com acento"
+          ],
+          "rows": [
+            [
+              "pode (presente)",
+              "pôde (pretérito perfeito)"
+            ],
+            [
+              "por (preposição)",
+              "pôr (verbo colocar)"
+            ],
+            [
+              "e (conjunção «y»)",
+              "é (verbo ser)"
+            ],
+            [
+              "tem (singular)",
+              "têm (plural)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Ontem não pôde pôr o livro lá, mas hoje já pode.",
+            "es": "Ayer no pudo poner el libro allí, pero hoy ya puede."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Letras que confundem (ç, lh, nh, ss, x, s/z)",
+      "slug": "letras",
+      "level": "A1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Grafia correta de palavras frequentes",
+          "questions": [
+            {
+              "num": 1,
+              "type": "fill-in",
+              "sentence": "O meu ___ mais velho mora no Porto.",
+              "hints": [
+                "irmão / filho (lh)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "filho"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Sonido palatal /ʎ/ en portugués se escribe «lh»."
+            },
+            {
+              "num": 2,
+              "type": "fill-in",
+              "sentence": "Vou à ___ comprar medicamentos para a constipação.",
+              "hints": [
+                "farmácia (c)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "farmácia"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "pt"
+            },
+            {
+              "num": 3,
+              "type": "fill-in",
+              "sentence": "A ___ da minha casa dá para um jardim bonito.",
+              "hints": [
+                "janela (j)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "janela"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "Se escribe con j: «janela»."
+            },
+            {
+              "num": 4,
+              "type": "fill-in",
+              "sentence": "Preciso de uma ___ de sopa para comer o caldo verde.",
+              "hints": [
+                "colher (lh)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "colher"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 5,
+              "type": "fill-in",
+              "sentence": "O ___ está muito quente hoje; vamos à praia!",
+              "hints": [
+                "tempo / sol (s)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "sol"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 6,
+              "type": "fill-in",
+              "sentence": "Ela tem muita ___ no trabalho que faz.",
+              "hints": [
+                "paciência (c)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "paciência"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "fill-in",
+              "sentence": "O ___ de Lisboa é muito famoso no mundo inteiro.",
+              "hints": [
+                "azulejo (z / j)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "azulejo"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Azulejo» se escribe con z y j."
+            },
+            {
+              "num": 8,
+              "type": "fill-in",
+              "sentence": "O ___ que comprei no mercado estava muito fresco.",
+              "hints": [
+                "peixe (x)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "peixe"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Peixe» se escribe con x."
+            },
+            {
+              "num": 9,
+              "type": "fill-in",
+              "sentence": "Escrevi o meu nome na ___ de papel.",
+              "hints": [
+                "folha (lh)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "folha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Folha» lleva «lh»."
+            },
+            {
+              "num": 10,
+              "type": "fill-in",
+              "sentence": "A ___ de trigo é usada para fazer pão.",
+              "hints": [
+                "farinha (nh)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "farinha"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Farinha» lleva «nh»."
+            },
+            {
+              "num": 11,
+              "type": "fill-in",
+              "sentence": "O ___ da rua faz muito barulho de manhã.",
+              "hints": [
+                "trânsito (s)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "trânsito"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Trânsito» se escribe con s (suena /z/) y circunflejo."
+            },
+            {
+              "num": 12,
+              "type": "fill-in",
+              "sentence": "Não tenho ___ para ir às compras hoje.",
+              "hints": [
+                "tempo / pressa (ss)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "pressa"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Pressa» (prisa) lleva doble s."
+            },
+            {
+              "num": 13,
+              "type": "fill-in",
+              "sentence": "O ___ da minha amiga é muito bonito.",
+              "hints": [
+                "coração (ç / ão)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "coração"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Coração» lleva ç y ão."
+            },
+            {
+              "num": 14,
+              "type": "fill-in",
+              "sentence": "Ele fala em ___ alta para todos ouvirem.",
+              "hints": [
+                "voz (z)"
+              ],
+              "blanks": 1,
+              "answers": [
+                "voz"
+              ],
+              "alternatives": [
+                []
+              ],
+              "level": "A1",
+              "variant": "both",
+              "note": "«Voz» termina en -z."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Consonantes y dígrafos que suelen confundirse al escribir desde el español: ç, lh, nh, ss, x, s/z.",
+        "points": [
+          "Nunca se escribe ç delante de e o i (solo delante de a, o, u: maçã, coração, açúcar).",
+          "Entre vocales, una sola -s- suena /z/ (casa, trânsito); para el sonido /s/ fuerte se escribe -ss- (pressa, tosse) o c/ç."
+        ],
+        "table": {
+          "headers": [
+            "Grafia",
+            "Som / Regra",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "lh / nh",
+              "como ll / ñ",
+              "filho, folha, colher / farinha"
+            ],
+            [
+              "ss vs s",
+              "/s/ forte vs /z/ entre vogais",
+              "pressa, tosse / trânsito"
+            ],
+            [
+              "ç (antes de a, o, u)",
+              "/s/ forte",
+              "maçã, açúcar, coração"
+            ],
+            [
+              "z / j / x",
+              "Grafia própria",
+              "azulejo, janela, peixe, voz"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "Não tenho pressa; vou comer peixe com farinha.",
+            "es": "No tengo prisa; voy a comer pescado con harina."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Hífen segundo o Acordo de 1990 (ex-, anti-, clíticos)",
+      "slug": "hifen",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Quando usar ou não usar hífen",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "O nosso ___ está a viajar por todo o país.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "ex presidente",
+                    "ex-presidente",
+                    "expresidente",
+                    "ex_presidente"
+                  ]
+                }
+              ],
+              "answers": [
+                "ex-presidente"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "El prefijo «ex-» lleva siempre guion."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Este creme tem um efeito ___ muito eficaz.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "anti-inflamatório",
+                    "antiinflamatório",
+                    "anti inflamatório",
+                    "antirinflamatório"
+                  ]
+                }
+              ],
+              "answers": [
+                "anti-inflamatório"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Según el Acordo de 1990, si el prefijo termina en la misma vocal con que empieza la palabra siguiente (i + i), lleva guion: «anti-inflamatório»."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "A empresa vende produtos ___ para o computador.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "anti-vírus",
+                    "antivírus",
+                    "anti vírus",
+                    "antivíruz"
+                  ]
+                }
+              ],
+              "answers": [
+                "antivírus"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Vocal + consonante distinta de r/s/h → todo junto sin guion: «antivírus»."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "A minha colega é muito ___ e ajuda toda a gente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "bem-humorada",
+                    "bem humorada",
+                    "bemhumorada",
+                    "benhumorada"
+                  ]
+                }
+              ],
+              "answers": [
+                "bem-humorada"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "El adverbio «bem» seguido de palabra que empieza por h o vocal lleva guion: «bem-humorada»."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O trânsito na ___ estava completamente parado hoje.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "auto-estrada",
+                    "autoestrada",
+                    "auto estrada",
+                    "autroestrada"
+                  ]
+                }
+              ],
+              "answers": [
+                "autoestrada"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Vocales distintas (o + e) se unen sin guion: «autoestrada»."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O médico prescreveu um ___ para a infeção.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "anti-biótico",
+                    "antibiótico",
+                    "anti biótico",
+                    "antibiotico"
+                  ]
+                }
+              ],
+              "answers": [
+                "antibiótico"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "Vamos passar o ___ em casa dos meus pais.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "fim de semana",
+                    "fim-de-semana",
+                    "fimdesemana",
+                    "fim de-semana"
+                  ]
+                }
+              ],
+              "answers": [
+                "fim de semana"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Según el Acordo de 1990, las locuciones con preposición en medio pierden el guion: «fim de semana» (y «dia a dia», «cór-de-rosa» pasa a «cor de rosa»)."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "O restaurante oferece um menu de ___ muito variado.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "dia-a-dia",
+                    "dia a dia",
+                    "diaadia",
+                    "dia a-dia"
+                  ]
+                }
+              ],
+              "answers": [
+                "dia a dia"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O ___ está sempre incluído no preço do hotel.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "pequeno almoço",
+                    "pequeno-almoço",
+                    "pequenoalmoço",
+                    "pequeno-almoso"
+                  ]
+                }
+              ],
+              "answers": [
+                "pequeno-almoço"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Palabra compuesta por yuxtaposición en PT-PT: «pequeno-almoço»."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Vou ___ amanhã cedo para combinar o encontro.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "telefonar te",
+                    "telefonar-te",
+                    "telefonarte",
+                    "te telefonar"
+                  ]
+                }
+              ],
+              "answers": [
+                "telefonar-te"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "Los pronombres clíticos en énclisis se unen siempre con guion: «telefonar-te»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "Ela deu uma resposta muito ___ na entrevista.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "super-interessante",
+                    "superinteressante",
+                    "super interessante",
+                    "superrinteressante"
+                  ]
+                }
+              ],
+              "answers": [
+                "superinteressante"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "«Super» + vocal se escribe junto sin guion: «superinteressante» (solo lleva guion ante h o r)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "Preciso de comprar um ___ novo para o inverno.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "guarda-chuva",
+                    "guarda chuva",
+                    "guardachuva",
+                    "guarda-chuba"
+                  ]
+                }
+              ],
+              "answers": [
+                "guarda-chuva"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Compuesto de verbo + sustantivo: mantiene el guion («guarda-chuva», masc.: «um guarda-chuva»)."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "O ___ da escola fica no segundo andar.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "vice-diretor",
+                    "vice diretor",
+                    "vicediretor",
+                    "vice-director"
+                  ]
+                }
+              ],
+              "answers": [
+                "vice-diretor"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "El prefijo «vice-» lleva siempre guion."
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Este tecido é ___ e não deixa passar a água.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "semipermeável",
+                    "semi-permeável",
+                    "semi permeável",
+                    "semmipermeável"
+                  ]
+                }
+              ],
+              "answers": [
+                "semipermeável"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Vocal + consonante distinta de r/s/h → junto sin guion: «semipermeável»."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "Reglas básicas del guion (hífen) según el Acordo Ortográfico de 1990 y la colocación de clíticos.",
+        "points": [
+          "Llevan guion siempre: los pronombres en énclisis/mesóclisis (telefonar-te, dir-lhe-ei) y los prefijos ex-, vice-, bem- (ex-presidente, vice-diretor, bem-humorada).",
+          "Con prefijos terminados en vocal (auto-, anti-, super-, semi-): llevan guion si la palabra siguiente empieza por h o por la MISMA vocal (anti-inflamatório); van juntos sin guion ante vocal distinta o consonante (autoestrada, antivírus, superinteressante)."
+        ],
+        "table": {
+          "headers": [
+            "Regra (Acordo 1990)",
+            "Com hífen",
+            "Sem hífen"
+          ],
+          "rows": [
+            [
+              "Vogais iguais / h",
+              "anti-inflamatório",
+              "autoestrada, superinteressante"
+            ],
+            [
+              "Vogal + consoante (não r/s/h)",
+              "—",
+              "antivírus, antibiótico, semipermeável"
+            ],
+            [
+              "Prefixos fixos / Clíticos",
+              "ex-presidente, telefonar-te",
+              "—"
+            ],
+            [
+              "Locuções com preposição",
+              "—",
+              "fim de semana, dia a dia"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "No fim de semana vou à autoestrada.",
+            "es": "El fin de semana voy a la autopista."
+          }
+        ]
+      }
+    },
+    {
+      "title": "Grafias de PT-PT após o Acordo (facto, projeto, ação)",
+      "slug": "acordo",
+      "level": "B1",
+      "sheets": [
+        {
+          "title": "Sheet 1: Consoantes mudas e consoantes pronunciadas em PT-PT",
+          "questions": [
+            {
+              "num": 1,
+              "type": "multiple-choice",
+              "sentence": "É um ___ que a língua portuguesa tem milhões de falantes.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "fato",
+                    "facto",
+                    "fácto",
+                    "factto"
+                  ]
+                }
+              ],
+              "answers": [
+                "facto"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "En PT-PT la «c» de «facto» se pronuncia, por lo que se mantiene tras el Acordo de 1990 (en PT-BR es «fato»)."
+            },
+            {
+              "num": 2,
+              "type": "multiple-choice",
+              "sentence": "Estamos a trabalhar num novo ___ de arquitetura.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "projecto",
+                    "projeto",
+                    "projetto",
+                    "proieto"
+                  ]
+                }
+              ],
+              "answers": [
+                "projeto"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "La «c» de «projeto» es muda en PT-PT y se elimina tras el Acordo de 1990."
+            },
+            {
+              "num": 3,
+              "type": "multiple-choice",
+              "sentence": "O governo anunciou um plano de ___ para a educação.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "acção",
+                    "ação",
+                    "acão",
+                    "assaõ"
+                  ]
+                }
+              ],
+              "answers": [
+                "ação"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "La primera «c» de «ação» era muda y se suprime tras el Acordo."
+            },
+            {
+              "num": 4,
+              "type": "multiple-choice",
+              "sentence": "Fiquei muito satisfeito com a ___ do apartamento.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "recepção",
+                    "receção",
+                    "recesão",
+                    "recepçao"
+                  ]
+                }
+              ],
+              "answers": [
+                "receção"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "En PT-PT la p de «receção» era muda y se elimina (en PT-BR se pronuncia y se mantiene «recepção»)."
+            },
+            {
+              "num": 5,
+              "type": "multiple-choice",
+              "sentence": "O filme teve um grande ___ nas bilheteiras.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "impacto",
+                    "impato",
+                    "impácto",
+                    "impaccto"
+                  ]
+                }
+              ],
+              "answers": [
+                "impacto"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "La «c» de «impacto» se pronuncia, por lo que se conserva."
+            },
+            {
+              "num": 6,
+              "type": "multiple-choice",
+              "sentence": "O médico disse que não há nenhuma ___ grave.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "infecção",
+                    "infeção",
+                    "infecão",
+                    "infessão"
+                  ]
+                }
+              ],
+              "answers": [
+                "infeção"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "En PT-PT la c era muda y pasa a «infeção»."
+            },
+            {
+              "num": 7,
+              "type": "multiple-choice",
+              "sentence": "A ___ da festa ficou a cargo dos estudantes.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "direcção",
+                    "direção",
+                    "direcão",
+                    "diressão"
+                  ]
+                }
+              ],
+              "answers": [
+                "direção"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Se elimina la c muda: «direção»."
+            },
+            {
+              "num": 8,
+              "type": "multiple-choice",
+              "sentence": "Tenho uma ___ muito importante às dez horas.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "reunião",
+                    "reuniom",
+                    "reuniao",
+                    "reunhã"
+                  ]
+                }
+              ],
+              "answers": [
+                "reunião"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 9,
+              "type": "multiple-choice",
+              "sentence": "O ___ da peça de teatro foi aplaudido de pé.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "actor",
+                    "ator",
+                    "attor",
+                    "acttor"
+                  ]
+                }
+              ],
+              "answers": [
+                "ator"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "La c de «ator» era muda y se elimina tras el Acordo."
+            },
+            {
+              "num": 10,
+              "type": "multiple-choice",
+              "sentence": "Ela tem uma ___ enorme de livros antigos.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "colecção",
+                    "coleção",
+                    "colecão",
+                    "colessão"
+                  ]
+                }
+              ],
+              "answers": [
+                "coleção"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Se elimina la c muda: «coleção»."
+            },
+            {
+              "num": 11,
+              "type": "multiple-choice",
+              "sentence": "O ___ do hotel foi muito amável connosco.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "recepcionista",
+                    "rececionista",
+                    "recesionista",
+                    "recepconista"
+                  ]
+                }
+              ],
+              "answers": [
+                "rececionista"
+              ],
+              "level": "B1",
+              "variant": "pt",
+              "note": "En PT-PT: «rececionista» (sin p)."
+            },
+            {
+              "num": 12,
+              "type": "multiple-choice",
+              "sentence": "O ___ principal do curso é melhorar a fluência oral.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "objectivo",
+                    "objetivo",
+                    "obietivo",
+                    "obgetivo"
+                  ]
+                }
+              ],
+              "answers": [
+                "objetivo"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "Se elimina la c muda: «objetivo»."
+            },
+            {
+              "num": 13,
+              "type": "multiple-choice",
+              "sentence": "Não houve qualquer ___ da nossa parte; foi um acidente.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "intencção",
+                    "intenção",
+                    "intenssão",
+                    "intençaõ"
+                  ]
+                }
+              ],
+              "answers": [
+                "intenção"
+              ],
+              "level": "B1",
+              "variant": "both"
+            },
+            {
+              "num": 14,
+              "type": "multiple-choice",
+              "sentence": "Este produto é ___ para peles sensíveis.",
+              "blanks": 1,
+              "options": [
+                {
+                  "options": [
+                    "óptimo",
+                    "ótimo",
+                    "óptimo / ótimo",
+                    "ottimo"
+                  ]
+                }
+              ],
+              "answers": [
+                "ótimo"
+              ],
+              "level": "B1",
+              "variant": "both",
+              "note": "La p de «ótimo» era muda y se suprime tras el Acordo de 1990."
+            }
+          ]
+        }
+      ],
+      "theory": {
+        "summary": "El Acordo Ortográfico de 1990 eliminó en PT-PT las consonantes mudas (c y p que no se pronuncian), pero mantuvo las que sí se pronuncian.",
+        "points": [
+          "Se eliminan cuando son mudas: projeto (antes projecto), ação (acção), direção (direcção), receção (recepção), ótimo (óptimo), ator (actor), objetivo (objectivo).",
+          "Se mantienen en PT-PT cuando se pronuncian: facto, impacto, contacto."
+        ],
+        "table": {
+          "headers": [
+            "Antes do Acordo",
+            "PT-PT atual (Acordo 1990)"
+          ],
+          "rows": [
+            [
+              "projecto / objectivo",
+              "projeto / objetivo"
+            ],
+            [
+              "acção / direcção / colecção",
+              "ação / direção / coleção"
+            ],
+            [
+              "recepção / óptimo / actor",
+              "receção / ótimo / ator"
+            ],
+            [
+              "facto / impacto (pronunciam-se)",
+              "facto / impacto (mantêm-se)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "pt": "É um facto que o novo projeto teve grande impacto.",
+            "es": "Es un hecho que el nuevo proyecto tuvo gran impacto."
+          }
+        ]
+      }
+    }
+  ]
+}
